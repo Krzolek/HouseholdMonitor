@@ -85,6 +85,8 @@ class SectionTitle extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.fromLTRB(4, 20, 4, 8),
     child: Semantics(
+      // Its own item for screen readers, not joined with what follows.
+      container: true,
       header: true,
       child: Text(text, style: Theme.of(context).textTheme.titleMedium),
     ),

@@ -93,6 +93,11 @@ void main() {
     await app.tapText('Remind on this device');
     await settle();
     expect(find.text('Allow exact times'), findsOneWidget);
+    // Screen readers must find the heading apart from the button below it.
+    final semantics = tester.ensureSemantics();
+    await tester.pumpAndSettle();
+    expect(find.bySemanticsLabel('Reminders'), findsOneWidget);
+    semantics.dispose();
     expect(notifications.planned, hasLength(14));
     expect(notifications.planned.first.at, DateTime(2026, 1, 10, 20));
     expect(notifications.planned.first.body, 'Ann: Iron 1 tablet');
