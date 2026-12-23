@@ -6,10 +6,12 @@ plugins {
 
 android {
     namespace = "io.github.krzolek.household_monitor"
-    compileSdk = flutter.compileSdkVersion
+    // Newer than Flutter's default because androidx.core needs it.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
+        isCoreLibraryDesugaringEnabled = true
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
@@ -46,4 +48,8 @@ kotlin {
 
 flutter {
     source = "../.."
+}
+
+dependencies {
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
 }
