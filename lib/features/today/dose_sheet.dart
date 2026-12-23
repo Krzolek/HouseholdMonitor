@@ -8,6 +8,7 @@ import '../../domain/on_demand.dart';
 import '../../domain/schedule.dart';
 import '../../providers.dart';
 import '../shared/format.dart';
+import '../shared/giver_field.dart';
 import '../shared/widgets.dart';
 
 /// Records or corrects one dose with its own amount, time and note.
@@ -45,23 +46,25 @@ class DoseSheet extends ConsumerStatefulWidget {
 class _DoseSheetState extends ConsumerState<DoseSheet> {
   final _form = GlobalKey<FormState>();
   late final _amount = TextEditingController();
-  late final _giver = TextEditingController(
-    text: widget.log?.givenBy ?? ref.read(settingsProvider).giverName,
-  );
+  late String _giver =
+      widget.log?.givenBy ?? ref.read(settingsProvider).giverName;
   late final _note = TextEditingController(text: widget.log?.note);
   late DoseUnit _unit = widget.log?.unit ?? widget.revision.unit;
   late int _minutes;
+
+  /// The moment suggested when the sheet opened, to the second.
+  DateTime? _suggested;
   bool _ready = false;
 
   @override
   void initState() {
     super.initState();
     final now = ref.read(repositoryProvider).clock();
-    final recorded = widget.log?.moment.toLocal();
-    _minutes = recorded != null
-        ? recorded.hour * 60 + recorded.minute
-        : Day.of(now) == widget.day
-        ? now.hour * 60 + now.minute
+    final suggested = _suggested =
+        widget.log?.moment.toLocal() ??
+        (Day.of(now) == widget.day ? now : null);
+    _minutes = suggested != null
+        ? suggested.hour * 60 + suggested.minute
         : widget.slot?.minutes ?? 12 * 60;
   }
 
@@ -80,16 +83,16 @@ class _DoseSheetState extends ConsumerState<DoseSheet> {
   @override
   void dispose() {
     _amount.dispose();
-    _giver.dispose();
     _note.dispose();
     super.dispose();
   }
 
-  /// Keeps the exact recorded moment unless the time was changed.
+  /// Keeps the exact suggested moment unless the time was changed.
   DateTime get _moment {
-    final recorded = widget.log?.moment.toLocal();
-    if (recorded != null && recorded.hour * 60 + recorded.minute == _minutes) {
-      return recorded;
+    final suggested = _suggested;
+    if (suggested != null &&
+        suggested.hour * 60 + suggested.minute == _minutes) {
+      return suggested;
     }
     return widget.day.at(_minutes);
   }
@@ -120,7 +123,7 @@ class _DoseSheetState extends ConsumerState<DoseSheet> {
           amount: Amount.parse(_amount.text),
           unit: _unit,
           moment: _moment,
-          givenBy: _giver.text.trim(),
+          givenBy: _giver,
           note: _note.text.trim(),
         );
     if (mounted) Navigator.pop(context);
@@ -175,9 +178,10 @@ class _DoseSheetState extends ConsumerState<DoseSheet> {
                 child: Text(context.minutesText(_minutes)),
               ),
             ),
-            TextField(
-              controller: _giver,
-              decoration: InputDecoration(labelText: l10n.givenBy),
+            GiverField(
+              label: l10n.givenBy,
+              value: _giver,
+              onChanged: (name) => setState(() => _giver = name),
             ),
             TextField(
               controller: _note,
@@ -266,24 +270,34 @@ class AmountFields extends StatelessWidget {
       if (showAmount) Expanded(flex: 2, child: AmountField(amount)),
       Expanded(
         flex: 3,
-        child: DropdownButtonFormField<DoseUnit>(
-          initialValue: unit,
-          isExpanded: true,
-          decoration: InputDecoration(labelText: context.l10n.unit),
-          items: [
-            for (final u in DoseUnit.values)
-              DropdownMenuItem(
-                value: u,
-                child: Text(
-                  context.unitText(u, Amount.one),
-                  overflow: TextOverflow.ellipsis,
-                ),
-              ),
-          ],
-          onChanged: (u) => onUnit(u!),
-        ),
+        child: UnitField(unit: unit, onUnit: onUnit),
       ),
     ],
+  );
+}
+
+class UnitField extends StatelessWidget {
+  const UnitField({super.key, required this.unit, required this.onUnit});
+
+  final DoseUnit unit;
+  final ValueChanged<DoseUnit> onUnit;
+
+  @override
+  Widget build(BuildContext context) => DropdownButtonFormField<DoseUnit>(
+    initialValue: unit,
+    isExpanded: true,
+    decoration: InputDecoration(labelText: context.l10n.unit),
+    items: [
+      for (final u in DoseUnit.values)
+        DropdownMenuItem(
+          value: u,
+          child: Text(
+            context.unitText(u, Amount.one),
+            overflow: TextOverflow.ellipsis,
+          ),
+        ),
+    ],
+    onChanged: (u) => onUnit(u!),
   );
 }
 

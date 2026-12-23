@@ -101,11 +101,7 @@ class TimesEditor extends StatelessWidget {
             }
           },
         ),
-        if (error != null)
-          Text(
-            error!,
-            style: TextStyle(color: Theme.of(context).colorScheme.error),
-          ),
+        if (error != null) ErrorLine(error!),
       ],
     );
   }

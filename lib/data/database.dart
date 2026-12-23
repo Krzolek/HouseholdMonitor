@@ -93,6 +93,14 @@ class Medicines extends Table with Synced {
   TextColumn get defaultUnit => textEnum<DoseUnit>()();
   BoolColumn get defaultOnDemand => boolean()();
   TextColumn get defaultTimes => text().map(const MinutesConverter())();
+
+  /// How much there was at [stockAt], or null when stock is not followed.
+  /// Doses taken later are subtracted when reading, so that devices which
+  /// recorded doses separately still agree after a sync.
+  RealColumn get stock => real().nullable()();
+  TextColumn get stockUnit => textEnum<DoseUnit>().nullable()();
+  IntColumn get stockAt => integer().map(const MomentConverter()).nullable()();
+  TextColumn get expires => text().map(const DayConverter()).nullable()();
 }
 
 class Plans extends Table with Synced {
@@ -146,5 +154,17 @@ class AppDatabase extends _$AppDatabase {
       );
 
   @override
-  int get schemaVersion => 1;
+  int get schemaVersion => 2;
+
+  @override
+  MigrationStrategy get migration => MigrationStrategy(
+    onUpgrade: (m, from, to) async {
+      if (from < 2) {
+        await m.addColumn(medicines, medicines.stock);
+        await m.addColumn(medicines, medicines.stockUnit);
+        await m.addColumn(medicines, medicines.stockAt);
+        await m.addColumn(medicines, medicines.expires);
+      }
+    },
+  );
 }

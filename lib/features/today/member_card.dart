@@ -7,6 +7,7 @@ import '../../domain/on_demand.dart';
 import '../../domain/schedule.dart';
 import '../../providers.dart';
 import '../medicines/plan_editor.dart';
+import '../members/members_screen.dart';
 import '../shared/format.dart';
 import '../shared/widgets.dart';
 import 'day_view.dart';
@@ -37,6 +38,7 @@ class MemberCard extends ConsumerWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           ListTile(
+            onTap: () => openPage(context, MemberScreen(member.id)),
             leading: MemberAvatar(member),
             title: Text(
               member.name,

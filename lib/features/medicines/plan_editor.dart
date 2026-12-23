@@ -118,7 +118,7 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
         _timesError != null ||
         _weekdaysMissing ||
         _endInvalid) {
-      return;
+      return showFirstError(_form);
     }
     final repo = ref.read(repositoryProvider);
     final old = widget.plan?.schedule;
@@ -183,7 +183,6 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final plan = widget.plan;
-    final error = Theme.of(context).colorScheme.error;
     final medicine = ref.watch(medicineNamesProvider).value?[_medicineId];
     final started =
         plan != null && plan.schedule.start <= ref.watch(todayProvider);
@@ -213,6 +212,7 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
       body: Form(
         key: _form,
         child: PageBody(
+          form: true,
           children: [
             Card.outlined(
               child: ListTile(
@@ -221,7 +221,7 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
                     : MedicineIcon(medicine.kind),
                 title: Text(medicine?.name ?? l10n.chooseMedicine),
                 subtitle: _submitted && _medicineId == null
-                    ? Text(l10n.required, style: TextStyle(color: error))
+                    ? ErrorLine(l10n.required)
                     : null,
                 trailing: plan == null ? const Icon(Icons.chevron_right) : null,
                 onTap: plan == null ? _choose : null,
@@ -343,11 +343,7 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
               ),
           ],
         ),
-        if (_submitted && _weekdaysMissing)
-          Text(
-            l10n.needWeekday,
-            style: TextStyle(color: Theme.of(context).colorScheme.error),
-          ),
+        if (_submitted && _weekdaysMissing) ErrorLine(l10n.needWeekday),
       ],
       if (_recurrence == Recurrence.interval) ...[
         const SizedBox(height: 16),

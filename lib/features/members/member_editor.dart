@@ -59,6 +59,7 @@ class _MemberEditorState extends ConsumerState<MemberEditor> {
       body: Form(
         key: _form,
         child: PageBody(
+          form: true,
           children: [
             const SizedBox(height: 8),
             TextFormField(

@@ -23,7 +23,14 @@ void main() {
         hours: [8, 9, 20],
       );
       await app.device.take(plan, slotId: 'slot8');
-      await app.device.plan(ann, 'Syrop', onDemand: true, minGapMinutes: 60);
+      final syrup = await app.device.plan(
+        ann,
+        'Syrop',
+        onDemand: true,
+        minGapMinutes: 60,
+      );
+      await app.device.count(plan, 3);
+      await app.device.count(syrup, 1);
       await app.device.repo.saveMember(
         id: ann.id,
         name: ann.name,
@@ -54,6 +61,13 @@ void main() {
         if (page == 'Osoby' || page == 'People') {
           await app.tapText(ann.name);
           await app.tapText('Syrop');
+          await back();
+          await back();
+        }
+        if (page == 'Apteczka' || page == 'Medicine bank') {
+          await app.tapText('Syrop');
+          await app.scrollTo(pl ? 'Dodaj opakowanie' : 'Add a package');
+          await app.tapText(pl ? 'Dodaj opakowanie' : 'Add a package');
           await back();
           await back();
         }

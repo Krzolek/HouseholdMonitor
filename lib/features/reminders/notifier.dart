@@ -4,11 +4,19 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:timezone/timezone.dart' as tz;
 
 class PlannedNotification {
-  const PlannedNotification(this.at, this.title, this.body);
+  const PlannedNotification(
+    this.at,
+    this.title,
+    this.body, {
+    this.supply = false,
+  });
 
   final DateTime at;
   final String title;
   final String body;
+
+  /// About stock or expiry, not a dose.
+  final bool supply;
 }
 
 /// The device's notifications. Replaced in tests.
@@ -20,6 +28,7 @@ abstract interface class Notifications {
   Future<void> replaceAll(
     List<PlannedNotification> planned, {
     required String channel,
+    required String supplyChannel,
   });
 }
 
@@ -63,6 +72,7 @@ class DeviceNotifications implements Notifications {
   Future<void> replaceAll(
     List<PlannedNotification> planned, {
     required String channel,
+    required String supplyChannel,
   }) async {
     await _start();
     // Only those still to come. One already showing stays until it is read.
@@ -72,18 +82,20 @@ class DeviceNotifications implements Notifications {
         : AndroidScheduleMode.inexactAllowWhileIdle;
     for (final n in planned) {
       await _plugin.zonedSchedule(
-        // The same minute always has the same id.
-        id: n.at.millisecondsSinceEpoch ~/ 60000,
+        // The same minute always has the same id, apart for each kind.
+        id: n.at.millisecondsSinceEpoch ~/ 60000 + (n.supply ? 1000000000 : 0),
         scheduledDate: tz.TZDateTime.from(n.at, tz.UTC),
         title: n.title,
         body: n.body,
         androidScheduleMode: mode,
         notificationDetails: NotificationDetails(
           android: AndroidNotificationDetails(
-            'doses',
-            channel,
-            importance: Importance.high,
-            priority: Priority.high,
+            n.supply ? 'supplies' : 'doses',
+            n.supply ? supplyChannel : channel,
+            importance: n.supply
+                ? Importance.defaultImportance
+                : Importance.high,
+            priority: n.supply ? Priority.defaultPriority : Priority.high,
             category: AndroidNotificationCategory.reminder,
             // Hides names and medicines on a locked screen.
             visibility: NotificationVisibility.private,

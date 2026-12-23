@@ -25,6 +25,7 @@ class NoNotifications implements Notifications {
   Future<void> replaceAll(
     List<PlannedNotification> planned, {
     required String channel,
+    required String supplyChannel,
   }) async {}
 }
 
@@ -79,6 +80,16 @@ class AppHarness {
     await tester.ensureVisible(finder);
     await tester.pumpAndSettle();
     await tester.tap(finder);
+    await tester.pumpAndSettle();
+  }
+
+  /// Long pages only build what is near the screen.
+  Future<void> scrollTo(String text) async {
+    await tester.scrollUntilVisible(
+      find.text(text),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     await tester.pumpAndSettle();
   }
 

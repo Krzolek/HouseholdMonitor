@@ -58,7 +58,7 @@ of a household took, and to keep their weight and other measurements.
 | Sharing | One household Google account | Drive's narrow permission does not expose files shared by other accounts |
 | Sync | One file per device, merged locally | Devices never overwrite each other |
 | Encryption | Optional household passphrase for Drive | Losing it means losing the Drive copy, so it is a choice |
-| Bank | A list, not stock tracking | Stock and expiry can be added later |
+| Bank | A list with optional stock and one expiry date | Several packages can be added later |
 | Licence | MIT | Simple, compatible with app stores |
 | Distribution | GitHub Releases | Free; Play Store remains possible |
 

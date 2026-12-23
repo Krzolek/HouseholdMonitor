@@ -6,6 +6,7 @@ import 'package:household_monitor/domain/amount.dart';
 import 'package:household_monitor/domain/body.dart';
 import 'package:household_monitor/domain/day.dart';
 import 'package:household_monitor/domain/schedule.dart';
+import 'package:household_monitor/domain/stock.dart';
 
 /// A household device with its own database and clock. All data is fictional.
 class TestDevice {
@@ -71,6 +72,7 @@ class TestDevice {
       amount: Amount.one,
       unit: DoseUnit.tablet,
       onDemand: onDemand,
+      times: onDemand ? const [] : [for (final h in hours) h * 60],
     );
     final id = await repo.savePlan(
       memberId: member.id,
@@ -90,6 +92,27 @@ class TestDevice {
       ]),
     );
     return (db.select(db.plans)..where((p) => p.id.equals(id))).getSingle();
+  }
+
+  /// Counts what is left of a plan's medicine. Null stops following it.
+  Future<void> count(
+    Plan plan,
+    double? amount, [
+    DoseUnit unit = DoseUnit.tablet,
+  ]) async {
+    final m = await repo.medicine(plan.medicineId);
+    await repo.saveMedicine(
+      id: m.id,
+      name: m.name,
+      kind: m.kind,
+      amount: m.defaultAmount,
+      unit: m.defaultUnit,
+      onDemand: m.defaultOnDemand,
+      times: m.defaultTimes,
+      stock: Value<Stock?>(
+        amount == null ? null : (amount: amount, unit: unit),
+      ),
+    );
   }
 
   Future<String> take(Plan plan, {String? slotId, DoseStatus? status}) =>

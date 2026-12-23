@@ -50,9 +50,12 @@ extension Texts on BuildContext {
         decimalDigits: decimals,
       ).format(value);
 
-  String unitText(DoseUnit unit, Amount amount) {
+  String unitText(DoseUnit unit, Amount amount) =>
+      unitTextFor(unit, amount.value);
+
+  String unitTextFor(DoseUnit unit, double amount) {
     // English says "½ tablet", which its plural rule alone would not give.
-    final n = _locale.startsWith('en') && amount.value < 1 ? 1 : amount.value;
+    final n = _locale.startsWith('en') && amount > 0 && amount < 1 ? 1 : amount;
     return switch (unit) {
       DoseUnit.tablet => l10n.unitTablet(n),
       DoseUnit.capsule => l10n.unitCapsule(n),

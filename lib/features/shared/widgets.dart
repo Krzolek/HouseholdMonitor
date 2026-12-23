@@ -31,9 +31,12 @@ class MemberAvatar extends StatelessWidget {
 
 /// Keeps lines readable on a wide PC window.
 class PageBody extends StatelessWidget {
-  const PageBody({super.key, required this.children});
+  const PageBody({super.key, required this.children, this.form = false});
 
   final List<Widget> children;
+
+  /// Builds everything at once. A form checks only fields that are built.
+  final bool form;
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
@@ -42,12 +45,54 @@ class PageBody extends StatelessWidget {
         12.0,
         double.infinity,
       );
-      return ListView(
-        padding: EdgeInsets.fromLTRB(side, 8, side, 96),
-        children: children,
+      final padding = EdgeInsets.fromLTRB(side, 8, side, 96);
+      if (!form) return ListView(padding: padding, children: children);
+      return SingleChildScrollView(
+        padding: padding,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: children,
+        ),
       );
     },
   );
+}
+
+/// An error that does not belong to a single field.
+class ErrorLine extends StatelessWidget {
+  const ErrorLine(this.text, {super.key});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) =>
+      Text(text, style: TextStyle(color: Theme.of(context).colorScheme.error));
+}
+
+/// Scrolls to the first error in [form], which may be out of sight.
+void showFirstError(GlobalKey<FormState> form) {
+  WidgetsBinding.instance.addPostFrameCallback((_) {
+    Element? first;
+    void visit(Element element) {
+      if (first != null) return;
+      final widget = element.widget;
+      if (widget is ErrorLine ||
+          (widget is InputDecorator && widget.decoration.errorText != null)) {
+        first = element;
+      } else {
+        element.visitChildren(visit);
+      }
+    }
+
+    form.currentContext?.visitChildElements(visit);
+    if (first case final found?) {
+      Scrollable.ensureVisible(
+        found,
+        alignment: 0.3,
+        duration: const Duration(milliseconds: 250),
+      );
+    }
+  });
 }
 
 class EmptyHint extends StatelessWidget {

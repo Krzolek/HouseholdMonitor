@@ -40,6 +40,7 @@ class Day implements Comparable<Day> {
   bool operator <(Day other) => compareTo(other) < 0;
   bool operator <=(Day other) => compareTo(other) <= 0;
   bool operator >(Day other) => compareTo(other) > 0;
+  bool operator >=(Day other) => compareTo(other) >= 0;
 
   @override
   int compareTo(Day other) => _utc.compareTo(other._utc);

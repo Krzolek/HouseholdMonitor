@@ -1,0 +1,8855 @@
+# Medicine names selected from "Rejestr Produktów Leczniczych" by Centrum e-Zdrowia, https://dane.gov.pl/pl/dataset/397, data of 2026-12-24, licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed: only names, without duplicates, veterinary and hospital-only products.
+0,9% Sodium Chloride-BRAUN
+1% Spirytusowy roztwór fioletu gencjanowego Gemi
+1% Wodny roztwór fioletu gencjanowego Gemi
+2% Spirytusowy roztwór fioletu gencjanowego Gemi
+2% Wodny roztwór fioletu gencjanowego gemi
+4Flex PureGel
+5-Fluorouracil-Ebewe
+Abacavir
+Abacavir + Lamivudine Accord
+Abacavir + Lamivudine Sandoz
+Abacavir Accord
+Abagat
+Abasaglar
+Abatixent
+Abavalex
+ABE
+Abecma
+Abevmy
+Abilify
+Abilify Maintena
+Abilium
+Abiral
+Abirateron SUN
+Abirateron Zentiva
+Abiraterone
+Abiraterone Accord
+Abiraterone Ariti
+Abiraterone AshCure
+Abiraterone Eugia
+Abiraterone Exeltis
+Abiraterone Fresenius Kabi
+Abiraterone G.L. Pharma
+Abiraterone Glenmark
+Abiraterone Krka
+Abiraterone Medical Valley
+Abiraterone MSN
+Abiraterone Olpha
+Abiraterone Pharmascience
+Abiraterone Richter
+Abiraterone Sandoz
+Abiraterone STADA
+Abiraterone Vipharm
+Ablymico
+Abmetfina XR
+Aboxoma
+Abraxane
+Abrea
+Abrix
+Abrotanum
+Abrysvo
+Abseamed
+Absenor
+Acarbose Aurovitas
+Acard
+Acard 150 mg
+Acard 300 mg
+Acard Cor
+Acard PRO
+Acarizax
+Acatar Acti Form
+Acatar Acti-Tabs
+Acatar Allergy
+Acatar Care
+Acatar Care Kids
+Acatar Control
+Acatar Zatoki
+Acatar Zatoki Tabs
+ACC
+ACC classic
+ACC mini
+ACC optima
+ACC Optima Active
+Accofil
+Accordeon
+ACEBIS
+Acebutolol Gedeon Richter
+Acecardin
+Aceclofenac Holsten
+Acecor
+Aceflucil
+Aceklik
+Acenocumarol WZF
+Acerin
+acerin brodawki
+Acesan
+Acetylcysteine Sandoz
+Acetylcysteinum Flegamina
+Achillea Millefolium
+Aciclovir
+Aciclovir Accord
+Aciclovir Aurovitas
+Aciclovir Hikma
+Aciclovir Noridem
+Aciclovir Polpharma
+Aciclovir Ziaja
+Acidum
+Acidum ascorbicum Aga Kommerz
+Acidum ascorbicum Delfarma
+Acidum folicum Hasco
+Acidum folicum Richter
+Aciprex
+Acitren
+Aclasta
+Aclexa
+Aclotin
+Acnatac
+Acnelec
+Acodin
+Acodin 150 Junior
+Acodin Duo
+Aconitum Napellus
+Acopair
+Act-HiB
+Actaea Racemosa
+Actair
+Actelsar
+Actelsar HCT
+ACTI-trin
+Actifed
+Actigra
+Actigra Forte
+Actikerall
+Actimodan
+Actisept MED
+Activelle
+Actrapid InnoLet
+Actrapid Penfill
+Actusept
+Acurenal
+Acyclovir Biofarm
+Acyklowir Promedo
+Adablix
+Adablok
+Adacel
+Adacel Polio
+Adadox
+Adadut
+Adalain
+Adalift
+Adaring
+Adarostin
+Adartrel
+Adaster
+Adatam
+Adatam Duo
+Adatam XR
+Adcetris
+Adcirca
+Adehader
+Adeksa
+Adempas
+Adenuric
+Adepend
+Adifemu
+Adimuplan
+Adin
+Adipine
+Adnamil
+Adoben
+Adproctin
+Adrenalina
+Adrenalina Aguettant
+Adrenalina WZF
+Adrenalina WZF 0,1%
+Adtralza
+Advagraf
+Advantan
+Advate
+Adynovi
+Adzynma
+Aerinaze
+Aerius
+Aerox
+Aescin
+Aesculan
+Aesculan żel
+Aesculus Hippocastanum
+Aethoxysklerol 0,5%
+Aethoxysklerol 1%
+Aethoxysklerol 1% F
+Aethoxysklerol 2%
+Aethoxysklerol 3%
+Aethusa cynapium
+Aethylum chloratum Filofarm
+Afastural
+Afenix
+Afinitor
+Aflegan
+Afloderm
+Afobam
+Afqlir
+Afrin ND
+Afrin ND Mentol
+Afronis
+Afstyla
+Agapurin
+Agapurin SR 400
+Agapurin SR 600
+Agaricus Muscarius
+Agastin 20 mg
+Agen 10
+Agen 5
+Aglan
+Aglan 15
+Agnis
+Agnus Castus
+Agolek
+Agomelatine +pharma
+Agomelatine G.L. Pharma
+Agomelatyna Egis
+Agraphis Nutans
+Agregex
+Agrocia
+Agrypin
+Aidee
+Ailanthus Glandulosa
+Aimovig
+Airbufo Forspiro
+AirFluSal
+AirFluSal Forspiro
+Airiam
+Ajovy
+Akantior
+Akeega
+Akineton
+Akineton SR 4 mg
+Akis
+Akistan
+Akistan Duo
+Aklief
+Aknemycin
+Aknemycin Plus
+Aknenormin 10 mg
+Aknenormin 20 mg
+Akneroxid 10
+Akneroxid 5
+Akortor
+Aksoderm
+Aksoderm Forte
+Akupaxon
+AkusToneLEK
+Akvir
+AKVIR FORTE o smaku truskawkowym
+AKVIR o smaku truskawkowym
+Akynzeo
+Akyris
+Alacare
+Alantan
+Alantan-Plus
+Alatic
+Alax
+Albaliva
+Albicansan D5
+Albothyl
+Albunorm 20%
+Albunorm 5%
+Alcaine
+Alcetyr
+Alchinal
+Aldactone
+Aldan
+Aldan Combo
+Aldara
+Aldurazyme
+Alecensa
+Alendrogen
+Alendronat Bluefish
+Alepton
+Alergimed
+Alergoftin
+AlergoTeva
+Aleric Deslo Active
+Aleric Deslo Pro
+Aleric Lora
+Aleric Spray
+Aleric Żel
+Alermed
+Alerzina
+Aleve
+Alexan
+Alfabax
+Alfadiol
+Alfurion
+Alhemo
+Aliflusin
+Alikval
+Alikval Duo
+Alimta
+Alka-Seltzer
+Alkeran
+Allefin
+Allefin Allergy
+Allegra
+Allegra Telfast 180
+AlleMax
+Allerduo
+Allergo-Comod
+Allergocrom
+Allergodil
+Allergodil SPRINT
+Allergovit
+Allertec
+Allertec Effect
+ALLERTEC Fexo
+ALLERTEC FOXILL
+Allertec Kids
+Allertec WZF
+Allestin
+Alli
+Alliofil
+Alliomint
+Allium Cepa
+Allopurinol Aurovitas
+Allopurinol Medreg
+Allospes
+Allupol
+Alluzience
+Almozen
+Alneta
+Alocutan
+Alocutan Forte
+Aloe
+Alofisel
+Alopexy
+Alortia
+Alotendin
+Aloxi
+Alphagan
+Alpicort
+Alpicort E
+Alpragen
+Alpraxil
+Alprazolam Aurovitas
+Alprazolam Grindeks
+Alprolix
+Alprox
+Altabactin
+Altacet
+Altaria
+Altaziaja
+Altażel Oceanic
+Alte forte z miodem
+Althyxin
+Alti-Sir
+Aludran
+Alugastrin
+Alumina
+Alunbrig
+Alurazen
+Alutard SQ
+Alventa
+Alvesco 160
+Alvesco 80
+Alvia Zaparcia
+Alyftrek
+Alymsys
+Alyostal
+Amantix
+Amaplantis
+Amaryl 1
+Amaryl 2
+Amaryl 3
+Amaryl 4
+Ambirix
+AmBisome liposomal
+Ambra Grisea
+Ambrisentan Accord
+Ambrisentan AOP
+Ambroksol APTEO MED
+Ambroksol Hasco
+Ambroksol Hasco Junior
+Ambroksol Hasco Max
+Ambroksol Orifarm
+Ambrolytin max
+Ambrosan
+Ambrosia Artemisiaefolia
+Ambrosol Teva
+Ambroxol Aflofarm
+Ambroxoli hydrochloridum Fontane
+Ameluz
+Amertil
+Amertil Bio
+Amgevita
+AMIDIL AmiHaler
+Amidil Combo AmiHaler
+Amifampridine Medical Valley
+Amifampridine SERB
+Amikacin B.Braun
+Amikacin Kabi
+Aminomix 1 Novum
+Aminoplasmal 15%
+Aminoplasmal B. Braun 10%
+Aminoplasmal B. Braun 10% E
+Aminoplasmal Paed 10%
+Aminoven Infant 10%
+Amipryd
+Amisan
+Amisulpryd Holsten
+Amitriptylinum VP
+Amizepin
+Amlator
+Amlessa
+Amlessini
+Amlodipine
+Amlodipine + Valsartan + Hydrochlorothiazide Polpharma
+Amlodipine + Valsartan+ Hydrochlorothiazide Polpharma
+Amlodipine Bluefish
+Amlodipine Medreg
+Amlodipine PharmSol
+Amlodipine Vitabalans
+Amlomyl
+Amlonor
+Amlopin 10 mg
+Amlopin 5 mg
+Amlozek
+Ammonaps
+Ammonium Carbonicum
+Ammonium Muriaticum
+Ammorro
+Amoclan
+Amoksiklav
+Amoksiklav ES
+Amoksiklav Quicktab 1000 mg
+Amoksiklav Quicktab 625 mg
+Amol
+Amolisa HCT
+Amorolak
+Amotaks
+Amotaks Dis
+Amoxicillin
+Amoxicillin + clavulanic acid AptaPharma
+Amoxicillin + Clavulanic Acid Aurovitas
+Amoxicillin Aurovitas
+Amoxicillin MIP Pharma
+Amoxicillin/Clavulanic Acid Kabi
+Amoxil
+Ampicilin + Sulbactam AptaPharma
+Ampicillin
+Ampicillin Adamed
+Ampicillin Sulbactam Delfarma
+Ampicillin Sulbactam Inpharm
+Ampicillin Sulbactam Polpharma
+Ampicillin Sulbactam TZF
+Ampicillin TZF
+Ampicillin/Sulbactam Bausch Health
+Ampitar
+Ampres
+Ampril 10 mg tabletki
+Ampril 2,5 mg tabletki
+Ampril 5 mg tabletki
+Ampril HD
+Ampril HL
+Amylan
+Amylan ES
+Amyvid
+Anacard medica protect
+Anacard protect
+Anacardium Orientale
+Anafranil
+Anafranil SR 75
+Anagallis Arvensis
+Anagrelid Aurovitas
+Anagrelid Nordic
+Anagrelide
+Anagrelide Accord
+Anagrelide Bluefish
+Anagrelide Glenmark
+Anagrelide Sandoz
+Anagrelide Stada
+Anagrelide Viatris
+Anagrelide Vipharm
+Anapran
+Anapran EC
+Anastrozol Bluefish
+Anastrozol Teva
+Anastrozole Amarox
+Anastrozole Eugia
+Andembry
+Andepin
+Androcur
+Androstatin
+Androster
+Androtop
+Anesderm
+Anesteloc
+Anesteloc 40 mg
+Anesteloc Max
+Angeliq
+Angin - Heel SD
+Angusta
+Anidulafungin PHARMLINE
+Anidulafungin Sandoz
+Anidulafungina Accord
+ANNEXXO
+Anopyrin
+Anoro Ellipta
+Anosin
+Ansifora
+Ansifora Duo
+Anticol
+Antidol 15
+Antidral
+Antimonium Arsenicosum
+Antimonium Crudum
+Antimonium Tartaricum
+Antinervinum
+Antiprost
+Antixara
+Anturin
+AntyGrypin
+AntyGrypin COMPLEX
+Antypot
+Antytoksyna jadu żmij
+Anubes
+Anvildis
+Anvildis Duo
+Anzorin
+Anzupgo
+Apap
+APAP 325 mg
+Apap ból i gorączka C plus
+APAP caps
+Apap Direct
+Apap Direct Max
+APAP dla dzieci FORTE
+APAP dla dzieci FORTE smak malinowy
+Apap Extra
+APAP intense
+Apap Junior
+APAP migrena
+Apap NBG
+Apap Noc
+Apap przeziębienie
+Apap Przeziębienie CAPS
+Apap przeziębienie junior
+APAP przeziębienie MAX
+Aparxon PR
+Apenal
+Apetiherb
+Apexelsin
+Aphtin
+Aphtin Aflofarm
+Apidra
+Apidra SoloStar
+Apinoptim
+Apiolin
+Apiprax
+Apipulmol
+Apis Mellifica
+Apitussic
+Apixaban
+Apixaban +pharma
+Apixaban Accord
+Apixaban Adamed
+Apixaban Aurovitas
+Apixaban Cipla
+Apixaban Gedeon Richter
+Apixaban LEK-AM
+Apixaban Medical Valley
+Apixaban OLIMP
+Apixaban Olpha
+Apixaban Orion
+Apixaban Reddy
+Apixaban Sandoz
+Apixaban Teva
+Apixabanum Teva
+Apixil
+Apo-Atorva
+Apo-Doxan 1
+Apo-Doxan 2
+Apo-Doxan 4
+Apo-Fina
+Apo-Flutam
+Apo-Napro
+Apo-Napro Fast
+Apo-Napro Forte
+Apo-Nastrol
+Apo-Pentox 400 SR
+Apo-Simva 10
+Apo-Simva 20
+Apo-Simva 40
+Apo-Tamis
+Apo-Zolpin
+ApoAmlo
+ApoBetina
+APOD3 Med
+ApoDream
+ApoEscitaxin ORO
+ApoMigra
+ApoNapro ACTIVE
+ApoRami
+ApoRopin
+Aporoza
+ApoSerta
+ApoSuprid
+ApoTiapina
+ApoTiapina PR
+ApoZolpin
+Apra
+Apra-swift
+Apremilast
+Apremilast Aristo
+Apremilast Farmaprojects
+Apremilast Krka
+Aprepitant
+Aprepitant Accord
+Aprepitant Aurovitas
+Aprepitant Sandoz
+Aprepitant Stada
+Aprepitant Viatris
+Apretude
+Aprokam
+Apropol
+Aprovel
+Apselan
+Apselan Plus
+Aptivus
+Aqua pro iniectione Kabi
+Aqua pro injectione Noridem
+Aqua pro injectione Polpharma
+Aquipta
+Aralia Racemosa
+Aramlessa
+Aranesp
+Arava
+Arbicen
+Arcalen
+Arcoxia
+Arechin
+Aregalu
+Areleptan
+Areplex
+Arexvy
+Argadopin
+Argentum Metallicum
+Argentum Nitricum
+Argol Essenza Balsamica
+Argosulfan
+Aribit
+Aribit ODT
+Aricept
+Aricogan
+Aridya
+Arilin Rapid
+Arimidex
+Aripilek
+Aripiprazole
+Aripiprazole +pharma
+Aripiprazole Accord
+Aripiprazole Aurovitas
+Aripiprazole Medical Valley
+Aripiprazole Mylan Pharma
+Aripiprazole Orion
+Aripiprazole Sandoz
+Aripiprazole Zentiva
+Arixtra
+Arketis tabletki 20 mg
+Arlevert
+Arnica Montana
+Arnica montana Boiron
+Arnigel
+Arnithei
+Aroma-Activ
+Aromatol
+Aromatol Hot żel
+Aromek
+Aropilo
+Aropilo SR
+Arpixor
+Arprenessa
+Arsenic trioxide Accord
+Arsenic trioxide Tillomed
+Arsenicum Album
+Arsenicum Iodatum
+Arsifast
+Artelac
+Artemisol
+Arthrokehlan "U" D6
+Arthrokehlan A D6
+Arthrotec
+Arthrotec Forte
+Arthryl
+Arthryl Fast
+Artigo
+Artilla
+Arum Triphyllum
+Arundo Donax
+Aryfrenix
+Aryzalera
+Asa Foetida
+Asamax 250
+Asamax 500
+Asanix PPH
+Asaris
+ASARIS pMDI
+Asbima
+Ascofer
+Ascorgem
+Ascorvita
+Asduter
+Asentra
+Asertin 100
+Asertin 50
+Asigefort
+Asil
+Asitalip Combo
+Asmag
+Asmag B6
+Asmag B6 Forte
+Asmag forte
+Asmenol
+Asmenol PPH
+Asmetic
+Asolfena
+Aspar Espefa Premium
+Asparaginian lek
+Aspargin
+Aspaveli
+Aspicam
+Aspicam Bio
+ASPIGOLA smak miodowo‐cytrynowy bez cukru
+ASPIGOLA smak miętowy bez cukru
+ASPIGOLA spray smak miętowy
+Aspimag
+Aspirin
+Aspirin Antigrip Hot
+Aspirin C
+Aspirin C Forte
+Aspirin Cardio
+Aspirin Complex Hot
+Aspirin musująca
+Aspirin Pro
+Aspulmo
+Astepro
+Asterdan
+Asterias Rubens
+Astexana
+Astha
+Astmodil
+Astorid
+Asubtela
+Atacand
+Atarax
+Atazanavir Viatris
+Atecortin
+Atectura Breezhaler
+Atenativ
+Atenza
+Atimos
+Atinepte
+Atirabo
+Atixarso
+Atmina
+Atofab
+Atomoksetyna Medice
+Atomoxetinum Amarox
+Atoris
+Atorvagen
+Atorvastatin
+Atorvastatin Aurovitas
+Atorvastatin Bluefish AB
+Atorvastatin Genoptim
+Atorvastatin Genoptim MED
+Atorvastatin Krka
+Atorvastatin Medical Valley
+Atorvastatin Medreg
+Atorvastatin Teva Pharmaceuticals Polska
+Atorvastatin US Pharmacia
+Atorvasterol
+Atorvox
+Atosiban Mercapharm
+Atosiban SUN
+Atossa
+Atram 12,5
+Atram 25
+Atram 6,25
+Atriance
+Atrodil
+Atrodil Combo
+Atropine Accord
+Atropinum
+Atropinum Sulfuricum Delfarma
+Atropinum sulfuricum WZF
+Atropinum sulfuricum WZF 1%
+Atrovent
+Atrovent N
+Atrox
+Atrox 10
+Atrox 20
+Atrox 40
+Atrozol
+Atussan
+Atywia
+Atywia Daily
+Aubagio
+Aucilak
+Auglavin PPH
+Auglavin PPH Extra
+Augmentin
+Augmentin ES
+Augmentin MFF
+Augtyro
+Aulin
+AulinDol
+Aurex 20
+Aurex 40
+Auricid
+Auroamoxi DUO
+Auroarmida combo
+AuroBetina
+AuroBlock Fast
+Auroclasa
+Aurodisc
+AuroDulox
+AuroFena
+AuroGastro
+AuroGo
+AuroMemo
+AuroMirta ORO
+Auropect
+Auropect COMFORT
+Aurorix
+Aurosolin
+Aurospira
+Aurostop
+AuroUrso
+AuroValsart
+AuroValsart HCT
+Auroverin MR
+Auroxetyn
+Aurum Iodatum
+Aurum Metallicum
+Aurum Muriaticum
+Aurum Muriaticum Natronatum
+Austedo
+Autnami
+Autokila
+Autostrzykawka Morfina Przeciwko Bólowi
+Auxilen
+Avamina
+Avamina SR
+Avamys
+Avasart
+Avasart Plus
+Avasart Trio
+AVASSAN
+Avastin
+Avaxim 160 U
+Avedol
+Avena Sativa
+Avenalax
+Avenoc
+Aviaire
+Aviomarin
+Aviorexan
+Avoclod
+Avodart
+Avonex
+Avortaxo
+Avtozma
+Awiqli
+Axaltra
+Axhidrox
+Axia
+Axia Conti
+Axia Forte
+Axia Forte Plus
+Axia Plus
+Axipio
+Axitinib Accord
+Axonalgin
+Axopirox
+Axoprofen
+Axoprofen Forte
+Axoprofen Max
+Axotonil Max
+Axotret
+Axoviral
+Axtil
+Axura
+Axyven
+Ayupil
+AYVAKYT
+Azacitidine
+Azacitidine Accord
+Azacitidine Auxilia
+Azacitidine Betapharm
+Azacitidine Delfarma
+Azacitidine Eugia
+Azacitidine Glenmark
+Azacitidine Kabi
+Azacitidine MSN
+Azacitidine Mylan
+Azacitidine Onko
+Azacitidine Pharmascience
+Azacitidine Sandoz
+Azacitidine STADA
+Azacitidine Zentiva
+Azalia
+Azaneson
+Azarga
+Azathioprine VIS
+Azculem
+Azecort
+Azel-Drop Alergia
+Azel-Drop Free
+Azelamed
+Azelastin COMOD
+Azelastin POS
+Azelin
+Azibiot
+Azilect
+Azimycin
+Azithromycin
+Azithromycin Aurovitas
+Azithromycin Genoptim
+Azithromycin Krka
+Azithromycin Teva
+Azithromycin ZIM
+AzitroLEK
+AzitroLEK 250
+AzitroLEK 500
+Azitrox 500
+Azomyr
+Azoneurax
+Azopt
+Azucalen
+Azulan
+Azurvig
+Azycyna
+Azyter
+Azzalure
+Babyfen
+Babyfen Forte
+Baclofen Polpharma
+Bactrazol
+Bactrim
+Bactrim Forte
+Bactroban
+Badiaga
+Baikadent
+Baikaderm
+Baladex
+balance 1,5% z 1,5% glukozą i wapniem 1,25 mmol/l
+balance 1,5% z 1,5% glukozą i wapniem 1,75 mmol/l
+balance 2,3% z 2,3% glukozą i wapniem 1,25 mmol/l
+balance 2,3% z 2,3% glukozą i wapniem 1,75 mmol/l
+balance 4,25% z 4,25% glukozą i wapniem 1,25 mmol/l
+balance 4,25% z 4,25% glukozą i wapniem 1,75 mmol/l
+Baldivian Noc
+Balfumon
+Bals Sulphur żel
+Balsolan
+Balversa
+Banavin
+Banxiol
+Baptisia Tinctoria
+Baqsimi
+Baraclude
+Barnidipine Teva
+Baryta Carbonica
+Baryta Iodata
+Bascar
+Bavencio
+Baxiren
+Baxofort
+Bazdygor
+Bazetham Retard
+BCG - medac
+BCG Szczepionka AJVaccines
+BDS N
+Beclocomb
+Beclonasal Aqua
+Bedicort G
+Bedicort salic
+Bedufora
+Beduo
+Befoair
+Begirax
+Bekemv
+Belakne Combi
+Belara
+Belara CONTI
+Belaristo
+Belbital
+Belkyra
+Belladonna
+Bellapan
+Bellergot
+Bellis Perennis
+Bellix
+Bellix Allergy
+Belnifrem
+Beloderm
+Beloflow
+Belogent
+Belosalic
+Bemfola
+Benalapril 10
+Benalapril 20
+Benalapril 5
+Bendamustine
+Bendamustine Accord
+Bendamustine Eugia
+Bendamustine Glenmark
+Bendamustine Kabi
+Bendamustine Zentiva
+Bendamustyna medac
+BeneFix
+Benepali
+Benfogamma
+Benfogamma Forte
+Bengay Maść Przeciwbólowa
+Benlek
+Benlysta
+Benodil
+Benosen
+Benoxam
+Benzacne
+Benzacne Duo
+Benzoicum Acidum
+Benzydamine
+Benzydamine neo-angin
+Benzydamine neo-angin forte
+Benzydamine neo-angin smak cytrynowy
+Benzydamine neo-angin smak miodowo-pomarańczowy
+Beovu
+Bepanthen Plus
+Beplasot
+Berberis Complexe Lehning Nr 83
+Berberis Vulgaris
+Beriate 2000
+Berinert 1500
+Berinert 2000
+Berinert 3000
+Berinert 500
+Beriplex P/N 1000
+Beriplex P/N 250
+Beriplex P/N 500
+Berodual
+Berodual N
+Beromun
+Berotec N 100
+Besoltin
+Besponsa
+Bespres
+Besremi
+Beta-Karoten Amara
+Betacal
+Betadine
+Betadine VAG
+Betadrin
+Betafact 1000 IU
+Betafact 250 IU
+Betafact 500 IU
+Betaferon
+Betahistine dihydrochloride Accord
+Betahistine Medreg
+Betahistyna Bluefish
+Betaloc
+Betaloc ZOK 100
+Betaloc ZOK 25
+Betaloc ZOK 50
+Betanerv
+Betanil forte
+Betaserc
+Betaserc ODT
+Betaxolol Medreg
+Betaxolol PMCS
+Betaxomyl
+Betesda
+Betmiga
+Betnovate
+Betnovate C
+Betnovate N
+Beto 100 ZK
+Beto 150 ZK
+Beto 200 ZK
+Beto 25 ZK
+Beto 50 ZK
+Betoptic 0,5%
+Betoptic S
+Bevimlar
+Bewim
+Bexon
+Bexsero
+Beyfortus
+Beyonttra
+Bi-Profenid
+Bibloc
+Bibrocathol POS
+Bicalutamide Accord
+Bicardef 10 mg
+Bicardef 5 mg
+bicaVera z 1,5% glukozą i wapniem 1,25 mmol/l
+bicaVera z 2,3% glukozą i wapniem 1,25 mmol/l
+bicaVera z 4,25% glukozą i wapniem 1,25 mmol/l
+Biflown
+Bigetra
+Bijuva
+Biktarvy
+Bilabella
+Bilagra
+Bilagra ORO
+Bilant
+Bilant Control
+BILARGENA
+Bilastine Dr. Max
+Bilastine Medreg
+Bilastinum Pharmalab
+Bilastyna
+Bilastyna Amertil
+Bilastyna Hitaxa
+Bilastyna Hitaxa Junior
+Bilastyna Nasometin
+Bilaxten
+Bilobil Forte
+Bilobil Intense
+Bilomag
+Bimaroz Duo
+Bimatoprost + Timolol Genetic
+Bimatoprost Indoco
+Bimican
+Bimifree
+Bimifree Combi
+Bimzelx
+Binabic
+Binatta
+Binocrit
+Bioaron SYSTEM
+Biodacyna ophthalmicum 0,3%
+Biofazolin
+Biofenac
+Biofibrat
+Biofuroksym
+Biohemoril (Czopki przeciw hemoroidom)
+Biomentin
+Bioprazol
+Bioprazol Bio Control
+Bioprazol Bio Max
+Bioracef
+Biosotal 40
+Biosotal 80
+Biosteron
+Biostrepta
+Biostymina
+Biotebal
+Biotebal Max
+BioThrax
+Biotifem
+Biotifem MAX
+Biotin Polpharma
+BiotinoZin
+Biotinum APTEO MED
+Biotrakson
+BioTrombina 400
+Biotropil 1200
+Biotropil 800
+Biotylek
+Biotylek Max
+Biotyna OLIMP MAX
+Biotynox
+Biotynox Forte
+Bioxetin
+Biprolast
+Bisacodyl GSK
+Bisacodyl VP
+Biseptol
+Biseptol 120
+Biseptol 480
+Biseptol 960
+Bisocard
+BisoHEXAL 10
+BisoHEXAL 5
+Bisoprolol
+Bisoprolol Aurovitas
+Bisoprolol Vitabalans
+Bisoprolol VP
+Bisopromerck 10
+Bisopromerck 5
+Bisoratio
+Bisoratio 10
+Bisoratio 5
+Bisoratio ASA
+Biwalirudyna Accord
+Bixebra
+Bizmutu galusan zasadowy Hasco
+Blatta Orientalis
+Blenrep
+Blincyto
+Blissel
+Blitzima
+Blobet ZOK
+Blocard
+Bloctil
+Bloxazoc
+Bobodent
+Bobotic
+Bocheńska lecznicza sól jodowo-bromowa
+Bocouture
+Boey
+Boldaloin
+Boldovera
+Bomyntra
+Bonacard
+Bonadea
+Bonapiryna
+Bonaxon
+Boncel 100 000 j.m.
+Boncel 25 000 j.m.
+Bondronat
+bonevum
+Bonjesta
+Bonogren
+Bonogren SR
+Bonviva
+Boostrix
+Boostrix Polio
+Bopaho
+Borasol
+Borax
+Borez
+Bortezomib
+Bortezomib Accord
+Bortezomib Adamed
+Bortezomib Eugia
+Bortezomib EVER Pharma
+Bortezomib Fresenius Kabi
+Bortezomib Glenmark
+Bortezomib medac
+Bortezomib MSN
+Bortezomib Reddy
+Bortezomib SUN
+Bortezomib TZF
+Bortezomib Zentiva
+Bosentan
+Bosentan Accord
+Bosentan Polpharma
+Bosentan Ranbaxy
+Bosentan Sandoz GmbH
+Bosulif
+Bosutinib
+Bosutinib MSN
+Bosutinib Onkogen
+Bosutinib Sandoz
+Bosutinib Stada
+Bosutinib Zentiva
+Botox
+Boxarid
+Bozilos
+Brabela
+Braftovi
+Braltus
+Bramitob
+Brastib
+Bratek fix
+Bratiti
+Braunoderm zabarwiony
+Braunol 7,5%, roztwór na skórę
+Braunovidon
+Bravera Control
+Brazier
+Brazoflamin
+Breluncol
+Bremisolan
+Bretaris Genuair
+Breyanzi
+Bridion
+Briglau Free
+Briglau PPH
+Brilique
+Brimica Genuair
+Brimogen
+Brinavess
+Brineura
+Brintellix
+Brinzolamide Accord
+Brinzolamide Genoptim
+Briumvi
+Brivaracetam
+Brivaracetam +pharma
+Brivaracetam Accord
+Brivaracetam Aristo
+Brivaracetam Holsten
+Brivaracetam Orion
+Brivaracetam Teva
+Briviact
+Brodacid
+Brofestill
+Broftyal
+Bromiduo
+Bromocorn
+Bromox
+Bronchicum T
+Bronchipret Forte
+Bronchipret TE
+Bronchipret Tymianek
+Bronchisan fix
+Bronchitabs
+Bronchitol
+Broncho-Vaxom
+Broncho-Vaxom dla dzieci
+Bronchosol
+Bronchosol Maxipuren
+Bronchosol Solid
+Bronchostop Duo na kaszel
+Bronchostop na kaszel
+Bronchostop Noc
+Brukinsa
+Bryonia
+Buccolam
+Bucidar
+Budenofalk
+Budesonide
+Budesonide + Formoterol Cipla
+Budesonide Easyhaler
+Budesonide TZF
+Budezonid LEK-AM
+Budiair
+Budipulmi
+Budixon Neb
+Bufomix Easyhaler
+Bulgaplin
+Bunondol
+Bunorfin
+Bupivacainum hydrochloricum WZF 0,5%
+Bupropion
+Bupropion Accord
+Bupropion Biofarm
+Bupropion Hasco Lek
+Bupropion Neuraxpharm
+Buscolysin
+Buscopan
+Buscopan Forte
+Busulfan
+Busulfan Accord
+Busulfan Fresenius Kabi
+Busulfan Zentiva
+Butapirazol
+Buventol Easyhaler
+Byesilor
+Byfavo
+Byfonen
+Bylvay
+Bympero
+Cabazitaxel
+Cabazitaxel Accord
+Cabazitaxel Ever Pharma
+Cabazitaxel Fresenius Kabi
+Cabazitaxel G.L.
+Cabazitaxel Medical Valley
+Cabazitaxel MSN
+Cablivi
+Cabometyx
+Cabozantinib Ranbaxy
+Cachexan
+Cactus Grandiflorus
+Caelyx pegylated liposomal
+Cagynol
+Caladium Seguinum
+Calcarea Carbonica Ostrearum
+Calcarea Fluorica
+Calcarea Iodata
+Calcarea Phosphorica
+Calcarea Sulfurica
+Calcifar
+Calcium + Cholecalciferol Béres
+Calcium Aflofarm (o smaku bananowym)
+Calcium Aflofarm (o smaku truskawkowym)
+Calcium chloratum WZF
+Calcium chloride DEMO
+Calcium dobesilate Galena
+Calcium dobesilate Hasco
+Calcium Folinate Kabi
+Calcium folinate Kalceks
+Calcium folinate Sandoz
+Calcium Gluconate hameln
+Calcium gluconicum Farmapol
+Calcium Hasco
+Calcium Hasco (o smaku malinowym)
+Calcium Hasco (o smaku pomarańczowym)
+Calcium Hasco (o smaku truskawkowym)
+Calcium Hasco Allergy
+Calcium pantothenicum Jelfa
+Calcium Polfarmex
+Calcium Polfarmex (o smaku truskawkowym)
+Calcium Sandoz + Vitamin C
+Calcium Sandoz + Vitamin D3
+Calcium-Sandoz Forte
+Caldermin
+Calendula Officinalis
+Calfos
+Calgel
+Calipra
+Calperos 1000
+Calperos 500
+Calperos Osteo
+Calperos Vita-D3
+Calpol 6 Plus
+Calquence
+Calrecia
+Calsiosol
+Calsus
+Camcevi
+Camilia
+Camlocor
+Camphora
+Campral
+Camzyos
+Cancidas
+Candepres
+Candepres HCT
+Candesartan
+Candesartan cilexetil + Amlodipine + HCT +pharma
+Candesartan cilexetil + Amlodipine + HCT Sandoz
+Candesartan Cilexetil + Amlodipine + Hydrochlorothiazide Adamed
+Candezek Combi
+Candifluc
+Canephron
+Canephron N
+Canespor
+Canespor Onychoset
+Canesten
+Canesten Control
+Cantharis
+Capecitabine
+Capecitabine Accord
+Capecitabine Glenmark
+Capecitabine medac
+Capecitabine Teva
+Capecitabinum Glenmark
+Caprelsa
+Capsagamma
+Capsicum Annuum
+Capsigel N
+Captopril Jelfa
+Captopril Polfarmex
+Capvaxive
+Caramlo
+Carbaglu
+Carbo Activ Aflofarm
+Carbo Animalis
+Carbo Medicinalis MF
+Carbo Medicinalis VP
+Carbo Vegetabilis
+Carboplatin-Ebewe
+Cardiacol C
+Cardilopin
+Cardiobonisol
+Cardiol C
+Cardiopirin
+Cardioxane
+Carditrat
+Cardura
+Cardura XL
+Carduus Marianus
+Carident
+Carmustine
+Carmustine Accord
+Carmustine Accordpharma
+Carmustine medac
+Carmustine Waymade
+Carmustine Zentiva
+Carteol LP 2%
+Carteol LP 2% Preservative Free
+Cartexan
+Carvedilol-ratiopharm
+Carvetrend
+Carvykti
+Carzap
+Carzap HCT
+Casaro
+Casaro HCT
+Caspofungin
+Caspofungin Adamed
+Caspofungin DEMO
+Caspofungin Fresenius Kabi
+Caspofungin Neupharm
+Caspofungin Viatris
+Caspofungin Zentiva
+Castagnus
+Cataflam 50
+Catalet C
+Catalet D
+Catalet T
+Catalin
+Catiolanze
+Caulophyllum Thalictroides
+Causticum
+Cavinton
+Cavinton Forte
+Cazacombi
+Cazaprol
+Cebion
+Ceclor
+Ceclor MR
+Ceel
+Cefaleksyna TZF
+Cefalgin Migraplus
+Cefazolin
+Cefazolin AptaPharma
+Cefazolin Dali Pharma
+Cefazolin MIP Pharma
+Cefazolin Noridem
+Cefazolin Phagecon
+Cefazolin Sandoz
+Cefazolin TZF
+Cefepim MIP Pharma
+Cefepime
+Cefepime Accord
+Cefepime AptaPharma
+Cefepime Kabi
+Cefepime Panpharma
+Cefepime Polpharma
+Cefepime TZF
+Cefox
+Ceftazidim MIP Pharma
+Ceftriaxon AptaPharma
+Ceftriaxon Kabi 1 g
+Ceftriaxon-MIP i.v. 2 g
+Ceftriaxon-MIP i.v./i.m 1 g
+Ceftriaxone
+Ceftriaxone Kabi
+Ceftriaxone Kalceks
+Ceftriaxone TZF
+Cefuroxim Kabi
+Cefuroxim-MIP 1500 mg
+Cefuroxim-MIP 750 mg
+Cefuroxime
+Cefuroxime Alliance Pharma
+Cefuroxime Aristo
+Cefuroxime Axetil Aurovitas
+Cefuroxime Dali Pharma
+Cefuroxime Kalceks
+Cefuroxime TZF
+Ceglar
+Cejemly
+Celebrex
+Celecoxib Accord
+Celestone
+Celipres 100
+Celipres 200
+Celiprolol Vitabalans
+CellCept
+Celsentri
+Cenrifki
+Cepan
+Cepasmel
+Cepastil
+Ceprotin
+Cerazette
+Cerdablan
+Cerdelga
+Cerebrolysin
+Cerezyme
+Cernevit
+Ceroxim
+Certican
+Cerutin
+Cervarix
+Cetigran
+Cetip
+Cetirizine Genoptim SPH
+Cetix
+Cetoalergedd
+Cetraxal
+Cetraxal Plus
+Cetririzinum US Pharmacia
+Cetrix
+Cetrotide
+Cetyryzyna Promedo
+Cetyryzyna Pure Medic
+Ceurolex SR
+Cezarius
+Cezera
+Chamomilla Vulgaris
+Champix
+Chantico
+Chelidonium Majus
+Chibroxin
+Chimaphila Umbellata
+China Rubra
+Chininum Sulfuricum
+Chlorchinaldin
+Chlorchinaldin H
+Chlorchinaldin o smaku czarnej porzeczki
+Chlorchinaldin VP
+Chlorocyclinum 3%
+Chloropernazinum
+Chlorprothixen Hasco
+Chlorprothixen Zentiva
+Cholecalciferol IBSA
+Cholecalciferol mibe
+Cholestagel
+Cholesterinum
+Cholestil
+Cholestil Max
+Cholib
+Choligrip
+Choligrip Menthol Active
+Cholinex
+Cholinex Direct
+Cholinex Direct smak cytrynowy
+Cholinex Intense
+Cholitol
+Chorapur
+Chordyna
+Chronadamed
+Cialis
+Cibinqo
+Ciclolack
+Ciclopirox Ziaja
+Cicuta Virosa
+Cidimus
+Cidofovir Tillomed
+Cilan
+Cilostazol LEK-AM
+Cilostop
+Ciloxan
+Cilozek
+Cimzia
+Cina
+Cinacalcet
+Cinacalcet Accordpharma
+Cinacalcet Aurovitas
+Cinacalcet Devatis
+Cinacalcet Polpharma
+Cinacalcet Sandoz
+Cinacalcet Viatris
+Cinie 100
+Cinie 50
+Cinnabaris
+Cinnarizinum Aflofarm
+Cinnarizinum Hasco
+Cinqaero
+Cinryze
+Ciphin 500
+Cipramil
+Ciprinol
+Ciprofloxacin
+Ciprofloxacin Kabi 100 mg/50 ml roztwór do infuzji
+Ciprofloxacin Kabi 200 mg/100 ml roztwór do infuzji
+Ciprofloxacin Kabi 400 mg/200 ml roztwór do infuzji
+Cipronex
+Cipronex 0,3%
+Cipropol
+Ciprotic
+Circadin
+Cirrus
+Cirrus Duo
+Cisplatin - Ebewe
+Cisplatinum Accord
+Citabax 10
+Citabax 20
+Citabax 40
+Cital
+Citalopram
+Citalopram BIJON
+Citalopram Medreg
+Citalopram Vitabalans
+Citaxin
+Citocartin 100
+Citocartin 200
+Citogla
+Citonerv
+CitraFleet
+Citrokehl
+Citrolyt
+Citronil
+Clabilla
+Clabilla Gem
+Clarelux
+Clariscan
+Clarithromycin Genoptim
+Claritine
+Claritine Active
+Claritine Allergy
+Claritine Duo
+Clarzole
+Clatexo
+Clatra
+Clatra Allergy
+Clatra Allergy Fast
+Clazicon
+Clefirem
+Clemastinum
+Clemastinum Aflofarm
+Clemastinum Hasco
+Clemastinum WZF
+Clematis Erecta
+Clensia
+Clexane
+Clexane forte
+Clindacne
+Clindalin
+Clindamycin
+Clindamycin hameln
+Clindamycin Kabi
+Clindamycin Mylan
+Clindamycin Noridem
+Clindamycin-MIP
+Clindamycin-MIP 150 mg/ml
+Clindamycin-MIP 300
+Clindamycin-MIP 600
+Clindanea
+Clindavag
+Cliovelle 1 mg/0,5mg tabletki
+Clizay
+Clobederm
+Clobetasol Propionate Belupo
+Clobetaxon
+Clobex
+Clodivac
+Clofarabine
+Clofarabine Accord
+Clofarabine Norameda
+Clofarabine Vivanta
+Clonazepamum TZF
+Clopamid VP
+Clopidix
+Clopidogrel
+Clopidogrel Aurovitas
+Clopidogrel Bluefish
+Clopidogrel Genoptim
+Clopidogrel Krka
+Clopidogrel Medreg
+Clopidogrel Ranbaxy
+Clopidogrel ratiopharm
+Clopidogrel Teva
+Clopidogrel Viatris
+Clopixol
+Clopixol-Depot
+Clopizam
+Cloranxen
+Clostilbegyt
+Clotidal
+Clotidal MAX
+Clotrimazolum
+Clotrimazolum Aflofarm
+Clotrimazolum Amara
+Clotrimazolum GSK
+Clotrimazolum Hasco
+Clotrimazolum Medana
+Clotrimazolum Promedo
+Clotrimazolum Ziaja
+Cloxacillin Eugia
+Clozapine Hasco
+Cluvot 1250 j.m.
+Cluvot 250 j.m.
+Co-Amlessa
+Co-amoxiclav Bluefish
+Co-Bespres
+Co-Diovan
+Co-Dipper
+Co-Olimestra
+Co-Prenessa
+Co-Prenessa 2 mg/0,625 mg tabletki
+Co-Prenessa 4 mg/1,25 mg tabletki
+Co-Prestarium
+Co-Prestarium Initio
+Co-Valsacor
+CoAprovel
+CoAramlessa
+CoArprenessa
+Coatoris
+Coaxil
+Cobalaxin
+Cocculine
+Cocculus Indicus
+Coccus Cacti
+Codaxor
+Coffea Cruda
+Coffea Tosta
+Coffecorn forte
+Coffecorn mite
+Coffeini citras Neupharm
+Coffepirine Tabletki od bólu głowy
+Cogiton 10
+Cogiton 5
+Cogiton ODT
+Cognimentin LA
+Cognomem
+Colchianova
+Colchican
+Colchicine RPH
+Colchicum Autumnale
+Colchicum dispert
+Coldrex Complex Grip
+Coldrex Junior C
+Coldrex MaxGrip
+Coldrex MaxGrip C
+Coldrex o smaku cytrynowym
+Colecalciferol Polpharma
+Colistimethate Accord
+Colistimethatum natricum Noridem
+Colistin TZF
+Colivia
+Collinsonia Canadensis
+Colobreathe
+Coloclear
+Colocynthis
+Coltowan
+Columvi
+Combigan
+Combivir
+Combodiab
+Comboterol
+Cometriq
+Comfortin
+Comirnaty
+COMIRNATY JN.1
+Comirnaty Original/Omicron BA.1
+Comirnaty Original/Omicron BA.4-5
+Comtan
+Comtess
+Conaret
+Conbriza
+Concerta
+Concor 10
+Concor 5
+Concor Cor 1,25
+Concor Cor 10
+Concor Cor 2,5
+Concor Cor 3,75
+Concor Cor 5
+Concor Cor 7,5
+Concoram
+Condromed
+Condyline
+Conexxence
+Conium Maculatum
+Constella
+Contix
+Contix ZRD
+Contractubex
+Contrahist
+Contrahist Allergy
+Contril
+Controloc
+Controloc 20
+Controloc 40
+Controloc Control
+Convival Chrono
+Convulex
+Convulex 150
+Convulex 300
+Copalia
+Copaxone
+Corallium Rubrum
+Cordarone
+Corectin
+Corectin 10
+Corectin 5
+Corhydron 100
+Corhydron 25
+Corneregel
+Coronal 10
+Coronal 5
+Coroswera
+Corr 20
+Corr 40
+Corsib
+Corsodyl
+Cortiment MMX
+Cortineff
+Cortineff ophtalm. 0,1%
+Coryol 12,5 mg
+Coryol 25 mg
+Coryol 3,125 mg
+Coryol 6,25 mg
+Coryzalia
+Cosentyx
+Cosopt
+Cosopt PF
+Cosopt PF Multi
+Cotellic
+Covexan
+Coxitex
+Coxydyna
+Cozaar
+Crataegus Oxyacantha
+Cravisol
+Cresemba
+Crestor
+Crinone
+Crocus Sativus
+Crohnax
+CromoHexal
+Crondex
+Crosuvo
+Crosuvo Plus
+Crotalus Horridus
+Crotamiton Farmapol
+Croton Tiglium
+Crusia
+CRYSVITA
+Cubicin
+Culbista
+Cuprenil
+Cuprior
+Cuprum Aceticum
+Cuprum Arsenicosum
+Cuprum Metallicum
+Cuprum Oxydatum Nigrum
+Curacne 10 mg
+Curacne 20 mg
+Curacne 40 mg
+Curacne 5 mg
+Curare
+Curatoderm
+Cusi Erythromycin 0,5%
+Cusimolol 0,5%
+Cutaquig
+Cutivate
+Cuvitru
+Cyanokit
+Cyclaid
+Cyclamen Europaeum
+Cyclo 3 Fort
+Cyclo-Progynova
+Cyclodynon
+Cyclogest
+Cyclolux
+Cyclolux multidose
+Cyclonamine
+Cyclonamine 12,5%
+Cycloreg
+Cykloftyal
+Cymbalta
+Cynacholin
+Cynarex
+Cyprodiol
+Cyramza
+Cyrdanax
+Cystadane
+Cystadrops
+Cystagon
+Cystinol
+Cytisinicline Adamed
+Cytisinicline Uni-Pharma
+Cytisiniclinum Zentiva
+Cytisinum Aflofarm
+Cyto-Protectin MR
+Cytotec
+Cyxezon
+Cyxodil
+Czopki glicerolowe
+Czopki glicerolowe ENEMA
+Czopki glicerolowe GEMI
+Czopki glicerynowe GEMI
+d-Szczepionka błonicza adsorbowana
+Dabigatran
+Dabigatran Eteksylan Leon Farma
+Dabigatran eteksylan Polpharma
+Dabigatran Eteksylan Stada
+Dabigatran etexilate +pharma
+Dabigatran Etexilate Accord
+Dabigatran Etexilate Adamed
+Dabigatran etexilate G.L.
+Dabigatran Etexilate Laboratorios Liconsa
+Dabigatran etexilate Medical Valley
+Dabigatran etexilate Medreg
+Dabigatran etexilate Orion
+Dabigatran etexilate Polpharma
+Dabigatran etexilate Reddy
+Dabigatran Etexilate Viatris
+Dabigatran SaneXcel
+Dacepton
+Dacogen
+Dafiro
+Dafnegin
+Daforbis
+Dafurag
+Dafurag max
+Dagetia
+Dagraduo
+Dagrafors
+Dailiport
+Daivobet
+Daktarin
+Daktarin-oral
+Dalacin
+Dalacin C
+Dalacin T
+Dalfaz SR 5
+Dalfaz Uno
+DALZIOR
+DALZIOR Plus
+Dampiryna
+Danazol Polfarmex
+Daneb
+Danengo
+Dapagliflozin Aurovitas
+Dapagliflozin Stada
+Dapazyna
+Dapheria
+Daplemsen
+Daptomycin
+Daptomycin Accord Healthcare
+Daptomycin Accordpharma
+Daptomycin Fosun Pharma
+Daptomycin Polpharma
+Daptomycin Reddy
+Darazur
+Daroxomb
+Darunavir
+Darunavir Accord
+Darunavir Aurovitas
+Darunavir Krka
+Darunavir Sandoz
+Darunavir Viatris
+Daruph
+Darzalex
+Dasatinib
+Dasatinib Accord Healthcare
+Dasatinib Eugia
+Dasatinib Krka
+Dasatinib Sandoz
+Dasatinib Stada
+Dasatinib SUN
+Dasatinib Viatris
+Dasatinib Zentiva
+Dasergin
+Dasselta
+Datroway
+DaTSCAN
+Daurismo
+Davercin
+Davoster
+Dawnzera
+Daxanlo
+Daxas
+Daylette
+Debecylina
+Debelizyna
+Debretin
+Debretin Forte
+Debretin Neo
+Debridat
+Deca-Durabolin
+Decaldol
+Decapeptyl 0,1 mg
+Decapeptyl Depot
+Decilosal
+Dectova
+Deferasirox Accord
+Deferasirox MSN
+Defitelio
+Deflegmin Baby
+Deflegmin EFFECT
+Deflegmin Effect Long
+Deflegmin KIDS
+Defur
+Degevma
+Dekenor
+Dekristol
+Dekristol Forte
+Dekristol Pro
+Deksametazon Accord
+Dektac
+Delacet
+Delanxara
+Delianda
+Delmuno 2,5
+Delmuno 5
+Delortan
+Delprofex
+Delstrigo
+Demezon
+Denepra
+Denicit
+Denofix
+Dentinox N
+Dentocaine
+Dentosept
+Dentosept A
+Depakine
+Depakine Chrono 300
+Depakine Chrono 500
+Depakine Chronosphere 100
+Depakine Chronosphere 1000
+Depakine Chronosphere 250
+Depakine Chronosphere 500
+Depakine Chronosphere 750
+Depepsit Met
+Depo-Medrol
+Depo-Medrol z Lidokainą
+Depo-Provera
+Deporium
+Deporium Comfort
+Depralin
+Depralin ODT
+Depratal
+Depremin 612 mg
+Deprexolet
+Depulol
+Derhotill
+Dermafusin
+Dermatol Aflofarm
+Dermatol APTEO MED
+Dermatol Gemi
+Dermatol LGO
+Dermisil
+Dermitopic
+Dermocort
+Dermopanten
+Dermosavit
+Dermovate
+Dermovit F
+Dernilan
+Dervatan
+Descovy
+desderman
+Desferal
+Deslodyna
+Deslodyna fast
+Deslodyna fast junior
+Desloratadine
+Desloratadine +pharma
+Desloratadine Actavis
+Desloratadine Aurovitas
+Desloratadine ratiopharm
+Desloratadine Sopharma
+Desloratadine Teva
+Desloratadyna Doppelherz
+Desmopressin Aristo
+Desmoxan
+Dessette mono
+Detimedac 100 mg
+Detimedac 1000 mg
+Detimedac 200 mg
+Detimedac 500 mg
+Detreomycyna 1%
+Detreomycyna 2%
+DETRICAL
+Detriol
+Detritin
+Devikap
+Devipasta
+Devir
+Devisol-25
+DexaCaps
+Dexadent
+Dexafree
+Dexak
+Dexak 50
+Dexak SL
+Dexamethason WZF 0,1%
+Dexamethasone
+Dexamethasone Farmak
+Dexamethasone hameln
+Dexamethasone Kalceks
+Dexamethasone Krka
+Dexamethasone phosphate SF
+Dexamethasone Zentiva
+Dexamethsone Krka
+Dexamytrex
+DEXApico
+Dexapini
+Dexapolcort
+Dexapolcort N
+Dexaprotect
+Dexaven
+Dexdor
+Dexibuprofen Strides
+Dexilant
+Dexketoprofen
+Dexketoprofen Adamed
+Dexketoprofen Ketoflix
+Dexketoprofen Sopharma
+Dexmedetomidine
+Dexmedetomidine Altan
+Dexmedetomidine EVER Pharma
+Dexmedetomidine Farmak
+Dexmedetomidine Kabi
+Dexmedetomidine Kalceks
+Dextin
+Dezaftan med
+DezaftanLek
+Dezamigren
+DHC Ennogen
+DHEA Aflofarm
+Diabetofort
+Diabrezide
+Diabufor XR
+Diacomit
+Diafer
+Diaflix
+Diaflix Combo
+Diagen
+Dialginum
+Diane - 35
+Diaprel MR
+Diaril
+DIAVIC
+Diazepam Genoptim
+Diazepam Grindeks
+DIAZEPAM Ravimed
+Diazidan
+Dichlorowodorek oktenidyny + Fenoksyetanol Lavipharm
+Diclac
+Diclac 100
+Diclac 150 Duo
+Diclac 50
+Diclac 75 Duo
+Diclac Lipogel
+Dicloabak
+Dicloberl 100 mg
+Dicloberl 50
+Dicloberl 75 mg/3 ml
+Dicloberl retard
+DicloDuo
+DicloDuo Combi
+DicloDuo gel
+Diclofenac
+Diclofenac APTEO MED
+Diclofenac diethylamine Teva
+Diclofenac Dr.Max
+Diclofenac Teva
+Diclofenacum Sandoz
+Diclogel
+Diclomax
+Dicloratio retard 100
+Dicloreum
+Dicloreum retard
+Diclostim
+Diclotica
+Diclovit
+Dicloziaja
+Dicortineff
+Dicuno
+Diemono
+Dienogest Stragen
+Difadol 0,1%
+Differin
+Dificlir
+Difortan
+Difortan tabs
+Difortan tabs Max
+Digavar
+Digestiol
+Digestonic
+Digoxin
+Digoxin ENEO
+Digoxin Teva
+Digoxin WZF
+DIH
+DIH MAX COMFORT
+Dihydroergotaminum Filofarm
+Diklofenak Perrigo
+Diklofenak Viatris
+DIKY 4%
+Dilatrend
+Dilzem 120 retard
+Dilzem 180 retard
+Dilzem retard
+Dimastin
+Dimelan
+Dimethyl
+Dimethyl fumarate Accord
+Dimethyl fumarate Aurovitas
+Dimethyl Fumarate Cipla
+Dimethyl Fumarate Frontier
+Dimethyl fumarate G.L. Pharma
+Dimethyl Fumarate Gedeon Richter
+Dimethyl fumarate Glenmark
+Dimethyl fumarate Medical Valley
+Dimethyl fumarate MSN
+Dimethyl Fumarate Olpha
+Dimethyl fumarate Polpharma
+Dimethyl fumarate Ranbaxy
+Dimethyl fumarate Reddy
+Dimethyl fumarate Sandoz
+Dimethyl fumarate STADA
+Dimethyl fumarate STADA Arzneimittel AG
+Dimethyl fumarate Teva
+Dimethyl fumarate Teva GmbH
+Dimethylis fumaras Qilu
+Dimforda
+Dimtelzo
+Dimtruzic
+Diohespan
+Diohespan Max
+Dionelle
+Dioscorea Villosa
+DiosMax
+Diosmina Colfarm Max
+Diosminex
+Diosminex Max
+Diosminum Aflofarm
+Diovan
+Diovemin
+Dip Hot Rozgrzewający
+Dip Rilif
+Diphereline 0,1 mg
+Diphereline SR 11,25 mg
+Diphereline SR 22,5 mg
+Diphereline SR 3,75
+Diphergan
+Dipper-Mono
+Dipperam
+Dipperam HCT
+Diprogenta
+Diprolene
+Diprophos
+Diprosalic
+Diptivil
+Diptivil Duo
+Dironorm
+Disocor
+Dissenten
+DISTREPTAZA
+Disulfiram WZF
+Ditropan
+Diuramid
+Diured
+Diuresin SR
+Diuver
+Divascan
+Divigel 0,1%
+Divina
+Diwleiz
+Dnaxal
+Dnor
+Dobenox
+Dobenox Forte
+Dobroson
+Docetaxel Accord
+Docetaxel Kabi
+Docetaxel-Ebewe
+Doksylamina Geiser
+Dolcur
+Dolenio
+Dolgit
+Dolgivert
+Dolichos Pruriens
+Dolofest
+Dololibre
+Dolomit VIS
+DoloMobilat
+DoloMobilat patch
+Doloxib
+Domilgan
+Donatine
+Donecept
+Donectil
+Donectil ODT
+Donepex
+Donepezil Bluefish
+Donepezil SaneXcel
+Donesyn
+Dopegyt
+Doppelherz Energovital Tonik K
+DoppelSept Gardło
+DoppelSil
+Doppelsil Max
+Dopsytar
+Doptelet
+Doreta
+Doreta SR
+Dorin
+DoriTri mięta
+DoriTri smak owoców leśnych
+Dormicum
+Dorminox
+Dorzolamid + Timolol Brown & Burk
+Dorzolamid BIJON
+Dorzolamidum Timololum Stulln
+Dorzolamidum+Timololum Misom Labs
+Dorzostill
+Dostinex
+Dotagraf
+Dotagraf multidose
+Dotarem
+Dotarem multidose
+Dovato
+Dovequa
+Dovprela
+Doxafin duo
+Doxanorm
+Doxar
+Doxar XL
+Doxazosin
+Doxazosin Aurobindo
+Doxazosin Aurovitas
+Doxazosin XR Genoptim
+Doxepin Teva
+Doxium 500
+Doxonex
+Doxorubicin-Ebewe
+Doxycycline Genoptim
+Doxycyclinum Polfarmex
+Doxycyclinum TZF
+Doxylamina Polpharma
+Doxylamine Biofarm
+Doxypat
+Dozox
+Driptane
+Drixen
+Droglycan
+Dromyc
+Drosera
+Drosetux
+Drosfemine
+Drosfemine forte
+Drosfemine mini
+Drotafemme
+Drotafemme Forte
+DROTAMAX
+Drotapil
+Drotapil Forte
+Drovelis
+DT-Szczepionka błoniczo-tężcowa adsorbowana
+DTP-Szczepionka błoniczo-tężcowo-krztuścowa adsorbowana
+Duac
+Ducressa
+Duexon
+Duexon Pro
+Duitam
+Dukoral
+Dulcamara
+Dulcobis
+Dulofor
+Duloxetine
+Duloxetine +pharma
+Duloxetine Lilly
+Duloxetine Medical Valley
+Duloxetine Sandoz
+Duloxetine Viatris
+Duloxetine Zentiva
+Dulsevia
+Dultavax
+Dulxetenon
+Duocutan
+Duodart
+Duodopa
+Duokopt
+DUOLA
+Duomox
+DuoPlavin
+DuoResp Spiromax
+Duosone
+DuoTrav
+Duozinal
+Duphagol
+Duphalac
+Duphalac Fruit
+Duphaston
+Dupixent
+Duracef
+Durogesic
+Dursea
+Dusalm
+Duspatalin Gastro
+Duspatalin retard
+Dutafin
+Dutamsol
+Dutamsol Mono
+Dutasteride
+Dutasteride + Tamsulosin hydrochloride Olpha
+Dutasteride Medreg
+Dutasteride Olpha
+Dutazyr
+Dutilox
+Dutrozen
+Dutrys
+DX2LEK
+DX2LEK max
+Dydrogesterone Polpharma
+Dymista
+Dymol
+Dynastat
+Dynexan
+Dynid
+Dynid Gem
+Dysport
+Dziurawiec fix
+Ebetrexat
+Ebglyss
+Ebilfumin
+Ebivol
+Ebixa
+Ebozan
+Ebromen
+Ecalta
+Ecansya
+Echinacea Angustifolia
+Echinacea Complexe Nr 40
+Echinapur
+Echinasal
+Echinerba
+Ecomer
+Ecugra
+Edelan
+Edoflusio
+Edolox
+Edoxaban +pharma
+Edoxaban TAD
+Edronax
+Edurant
+Efavirenz + Emtricitabine + Tenofovir disoproxil Aurovitas
+Efavirenz Teva
+Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan
+Efectin ER 150
+Efectin ER 37,5
+Efectin ER 75
+Efektan
+Efektan Max
+Eferox
+Effentora
+Efferalgan
+Efferalgan Codeine
+Efferalgan Forte
+Effortil
+Effox long 50
+Effox long 75
+Efient
+Efigalo
+Efluelda
+Efluelda Tetra
+Efracea
+Efrinol 1%
+Efrinol 2%
+Efudix
+Egidon
+EGILL
+Egiramlon
+Egistrozol
+Egolanza
+Egoropal
+Egzysta
+Ejulir
+Eklira Genuair
+Elahere
+Elaprase
+Eldefab
+Eleber
+Elebrato Ellipta
+Elecoxel
+Elenium
+Elestar
+Elestar HCT
+Eleveon
+Elfabrio
+Elicea
+Elicea Q-Tab
+Elidel
+Eligard 22,5 mg
+Eligard 45 mg
+Eligard 7,5 mg
+Elihib
+Elin
+Eliquis
+Elitasone
+ellaOne
+Elliade
+Elmetacin
+Elmex
+elmex Duraphat
+Elmiron
+Elocom
+Elocta
+Elonva
+Eloprine
+Eloprine Forte
+Elosone
+Elrexfio
+Eltrombopag
+Eltrombopag Accord
+Eltrombopag Aurovitas
+Eltrombopag Glenmark
+Eltrombopag Krka
+Eltrombopag MSN
+Eltrombopag Olpha
+Eltrombopag Polpharma
+Eltrombopag Sandoz
+Eltrombopag Stada
+Eltrombopag TZF
+Eltrombopag Viatris
+Eltrombopag Viatris Pharma
+Eltrombopag Vipharm
+Eltrombopag Zentiva
+Eltroxin
+Elucirem
+Elvanse
+Elymbus
+Emadine
+Emanera
+Embavi
+Emblaveo
+Emend
+Emgality
+EMLA
+Emla Plaster
+Emoclot
+emoliumLEK
+Emoxen
+Empagliflozin Aurovitas
+Empagliflozin Reddy
+Empelic
+Empliciti
+Emselex
+Emtricitabine + Tenofovir disoproxil Aurovitas
+Emtricitabine + Tenofovir disoproxil Tillomed
+Emtricitabine/Rilpivirine/Tenofovir Alafenamide Viatris
+Emtricitabine/Tenofovir
+Emtricitabine/Tenofovir alafenamide Viatris
+Emtricitabine/Tenofovir disoproxil Krka
+Emtricitabine/Tenofovir disoproxil Mylan
+Emtricitabine/Tenofovir disoproxil Zentiva
+Emtriva
+Enalapril Vitabalans
+Enarenal
+Enbrel
+Encepur Adults
+Encepur K
+Encortolon
+Encorton
+Endofemine
+EndolucinBeta
+Endovelle
+Endoxan
+Enema
+Energamma
+Enerzair Breezhaler
+Enflonsia
+Engerix B
+Engystol
+Enhertu
+Enjaymo
+Enoxaparin sodium Ledraxen
+Enplerasa
+Enspryng
+Enstilar
+Entacapone Teva
+Entecavir
+Entecavir Accord
+Entecavir Aurovitas
+Entecavir Polpharma
+Entecavir Ranbaxy
+Entecavir SaneXcel
+Entecavir Viatris
+Entecavir Zentiva
+Entekavir Adamed
+Enterol
+Enterol Forte
+Entocort
+Entonox
+Entresto
+Entus Junior
+Entus Max
+Entyvio
+Envarsus
+Envil gardło
+Envil kaszel
+Envil kaszel junior
+Envil katar
+Enwylma
+Enyglid
+Enzalutamid Sandoz
+Enzalutamide
+Enzalutamide Accord
+Enzalutamide Ranbaxy
+Enzalutamide Sandoz
+Enzalutamide Sandoz Polska
+Enzalutamide STADA
+Epclusa
+Ephedrine Kabi
+Ephedrinum
+Ephedrinum Hydrochloricum Aguettant
+Ephedrinum hydrochloricum WZF
+Ephedrinum Hydrochloridum Aguettant
+Epicocillin
+Epiduo
+Epiduo forte
+Epidyolex
+Epigapent
+Epilantin
+Epimedac 2 mg/ml roztwór do wstrzykiwań
+EpiPen Jr.
+EpiPen Senior
+Epistatus
+Epitrigine 100 mg tabletki
+Epitrigine 50 mg tabletki
+Epivir
+Eplenocard
+Eplerenon Medical Valley
+Eplerenon Medreg
+Eplerenonum + Furosemidum LEK-AM
+Epoetin alfa Hexal
+Eporatio
+Eprocliv
+Eptifibatide Accord
+Epysqli
+Equisetum Hiemale
+Equoral
+Erazaban 10% krem
+Erbitux
+Erdomed
+Erdomed Muko
+Erdosol
+Erdosol Muco
+Erdosol Respiro
+Erelzi
+Erfin
+Ergotaminum Filofarm
+Eribulin Accord
+Eribulin EVER Pharma
+Erimpox
+Erivedge
+Erleada
+Erlis
+Erlotinib
+Erlotinib Krka
+Erlotinib SUN
+Erlotinib Zentiva
+Eronavis
+Ertapenem
+Ertapenem AptaPharma
+Ertapenem Eugia
+Ertapenem Fresenius Kabi
+Ertapenem SUN
+Ervasil
+Ervasil Max
+Erythromycinum TZF
+Esberitox N
+Esbriet
+Escapelle tabletka 1500 mikrogramów
+Esceven
+Escipram
+Escitalopram
+Escitalopram Actavis
+Escitalopram Aurovitas
+Escitalopram Bluefish
+Escitalopram Genoptim
+Escitalopram Grindeks
+Escitalopram LEK-AM
+Escitalopram Medreg
+Escitil
+ESEMINT
+Eslibon
+Esmocard 100 mg/10 ml
+Esmya
+Esogasec
+Esogno
+Esomeprazol
+Esomeprazol Accord
+Esomeprazol Alugastrin
+Esomeprazol Ortanol
+Esomeprazol Towa
+Esomeprazole
+Esomeprazole Adamed
+Esomeprazole Genoptim
+Esomeprazole Medical Valley
+Esomeprazole Polpharma
+Esomeprazole SUN
+Esomeprazole Tillomed
+ESONALGEN
+Esopol
+Esotkaleno
+Esperoct
+Espiro
+Espumisan
+Espumisan 100 mg/ml
+Espumisan FORTE
+Espumisan L
+Esputicon
+Esscitaxin
+Esseliv forte
+Esseliv Max
+Essentiale forte
+Essentiale Max
+Estazolam
+Estazolam Espefa
+Estazolam Polfarmex
+Estazolam TZF
+Estreva
+Estrofem
+Estrofem mite
+Etadron
+Etafry
+Etcamah
+Etform
+Etform 500
+Etform 850
+Etform SR
+Ethambutol Teva
+Etiagen
+Etibax
+Etodal
+Etopiryna
+Etopiryna Extra
+Etopiryna Kontrol
+Etopiryna PRO
+Etoposid Ebewe
+Etopro
+Etoricoxib Teva
+Etoxam
+Etraga
+Etruzil
+Etuxor
+Eubiocard
+Eucreas
+Eugenia Jambolana
+Eugenia Jambosa
+Eupatorium Perfoliatum
+Euphorbium S
+Euphrasia Officinalis
+Euphyllin long
+Eupirin
+Eupirin Cardio
+EURneffy
+Euthyrox N 100
+Euthyrox N 112 mcg
+Euthyrox N 125
+Euthyrox N 137 mcg
+Euthyrox N 150
+Euthyrox N 175
+Euthyrox N 200
+Euthyrox N 25
+Euthyrox N 38 mcg
+Euthyrox N 50
+Euthyrox N 63 mcg
+Euthyrox N 75
+Euthyrox N 88 mcg
+Euvax B
+Evastix
+Evenity
+Everolimus
+Everolimus Accord
+Everolimus Stada
+Everolimus Synthon
+Everolimus Vipharm
+Evertas
+Eviplera
+Evista
+Evoltra
+Evotaz
+Evra
+Evrenzo
+Evrysdi
+Exablok
+Exacyl
+Exbol
+Excedrin Duo
+Excedrin Extra
+Excedrin MigraStop
+Excedrin Sprint
+Exdensur
+Exelon
+Exferana
+Exforge
+Exforge HCT
+Exicyt
+Exjade
+Exmykehl D4
+Exoderil
+Explemed
+Extavia
+Eydenzelt
+Eylea
+Ezehron
+Ezehron Duo
+Ezen
+Ezetimibe
+Ezetimibe + Atorvastatin Sandoz
+Ezetimibe Aurovitas
+Ezetimibe Genoptim
+Ezetimibe Medreg
+Ezetimibe Olpha
+Eziclen
+Ezoleta
+Eztom
+Fabhalta
+Fabrazyme
+Falcimar
+Famenita
+Famiflux
+Famogast
+Famotydyna APTEO MED
+Famotydyna Ranigast
+Fampridine
+Fampridine Sandoz
+Fampridine Teva
+Fampridine Zentiva
+Fampyra
+FANHDI
+Fanipos
+Fanipos Plus
+Fanipos PLUS ALLERGY
+Fareston
+Farfaron
+Faringan
+Faringo INTENSIV
+Faringo Sept
+Farydak
+Fasenra
+Faslodex
+Fastum
+Fasturtec
+Faxigen XL 150 mg
+Faxigen XL 37,5 mg
+Faxigen XL 75 mg
+Faxolet ER
+FCH
+Febrisan
+Febrisan Zatoki
+Febrofen
+Febuxostat
+Febuxostat Accord
+Febuxostat Aurovitas
+Febuxostat Krka
+Febuxostat Laboratorios Liconsa
+Febuxostat Solinea
+Feiba NF
+Feldene
+Felogel neo
+Felogel Мax
+Fem 7
+Fem 7 Combi
+Femimeno
+Femiraya
+Femoden
+Femoston
+Femoston conti
+Femoston mini
+Femoston mite
+Fenactil
+Fenardin
+Fendrix
+Fenirex
+Fenistil
+Fenoxa
+Fentanyl Actavis
+Fentanyl Kalceks
+Feraccru
+Ferinject
+Feroplex
+Ferrum Lek
+Ferrum Metallicum
+Ferrum Phosphoricum
+Ferrum-Lek
+Fervex
+Fervex bez cukru
+Fervex ból i gorączka
+Fervex ból i gorączka baby
+Fervex ból i gorączka C Plus
+FERVEX ból i gorączka EXPRESS
+FERVEX ból i gorączka EXPRESS FORTE
+FERVEX ból i gorączka EXTRA
+Fervex ból i gorączka Forte
+FERVEX ból i gorączka FORTE CAPS
+FERVEX ból i gorączka INSTANT
+FERVEX ból i gorączka INSTANT FORTE
+Fervex ból i gorączka kids
+Fervex cytrynowy
+Fervex D
+Fervex ExtraTabs
+Fervex Junior
+Fervex malinowy
+Fetcroja
+Fevarin
+Feverinex
+Fevio
+Fexabogard
+Fexahist
+Fexahist Allergy
+Fexofast 120 mg
+Fexofast 180 mg
+Fexomed
+Fiasp
+Fibralipid
+Fibrovein
+Fidaxomicin Ranbaxy
+Figozap
+Figura 1
+Filgrastim Hexal
+Filomag B6
+Filomag Uno
+Filspari
+Filsuvez
+Fimodigo
+Finahit
+Finamef
+Finapil
+Finaran
+Finaride
+Finaster
+Finasteride Medreg
+Finasteride SaneXcel
+Finasteridum Bluefish
+Findarts
+Findarts Duo
+Fingolimod
+Fingolimod +pharma
+Fingolimod Adamed
+Fingolimod Alvogen
+Fingolimod Aristo
+Fingolimod Aurovitas
+Fingolimod Bluefish
+Fingolimod Fresenius Kabi
+Fingolimod MSN
+Fingolimod Olpha
+Fingolimod Reddy
+Fingolimod Richter
+Fingolimod Solinea
+Fingolimod Stada
+Fingolimod SUN
+Fingolimod Symphar
+Fingolimod Teva
+Fingolimod Zentiva
+Finjuve
+Finlepsin
+Finlepsin 200 retard
+Finlepsin 400 retard
+Finomel
+Finomel Peri
+Finospir
+Finpros 5 mg
+Fintepla
+Finxta
+Fiordatussi
+Firazyr
+Firdapse
+Firmagon
+Fitolizyna
+Fitoprost
+Fivotta
+Fixapost
+Fladios
+Flamexin
+Flarex
+Flavamed
+Flavamed max
+Flazena
+Flebogamma DIF
+Flecainide acetate Holsten
+Flector Patch
+Flectorgo
+Flegafortan
+Flegamax
+Flegamax Erdo
+Flegamina Baby
+Flegamina Classic
+Flegamina Classic Junior o smaku truskawkowym
+Flegamina Classic o smaku malinowym
+Flegamina Classic o smaku miętowym bez cukru
+Flegamina Fast
+Flegamina Fast Junior
+Flegamina MAX
+Flegatussin
+Flegmax Forte
+Flegtac Kaszel
+Flegtac ORO
+Flexbumin 200 g/l
+Flexove tabletki 625 mg
+Flixabi
+Flixodil Combo
+Flixonase
+Flixonase Nasule
+Flixotide
+Flixotide Dysk
+Flomixa
+Flonidan
+Floroglucyna Velit
+Floxal
+Floxamic Neo
+FLT(18F) Synektik
+Fluanxol
+Fluanxol Depot
+Fluarix
+Fluarix Tetra
+Flucinar
+Flucinar N
+Flucofast
+Flucon
+Fluconazin
+Fluconazole
+Fluconazole Aurovitas
+Fluconazole B. Braun 2 mg/ml
+Fluconazole Genoptim
+Fluconazole Hasco
+Fluconazole Kabi
+Fluconazole Polfarmex
+Fluconazole PPH
+Fluconazolum Aflofarm
+Flucontrol Hot
+FluControl Max
+FluControl Symptom
+Flucorta
+Fludara
+Fludarabine Accord
+Fludeoksyglukoza Euro-PET
+Fludeoxyglucose (18F) UJV
+Fludrocortisone acetate RIA
+Fludrocortisone Adamed
+Fludrokortyzonu octan Novumgen
+Fluenz Tetra
+Fluimucil forte
+Fluimucil Muko
+Fluimucil Muko Junior
+Flukofemin One
+Flukonazol Actavis
+Flukonazol roztwór do infuzji 2 mg/ml
+Flumazenil
+Flumazenil B.Braun 0,1 mg/ml roztwór do wstrzykiwań
+Flumazenil Kabi 0,1 mg/ml roztwór do wstrzykiwań
+Flumazenil Pharmaselect 0,1 mg/ml
+Flumycon
+Flunarizinum WZF
+Fluoksetyna EGIS
+Fluomizin
+Fluorescite 100 mg/ml roztwór do wstrzykiwań
+Fluoricum Acidum
+Fluormex
+Fluorocholine (18F) Synektik
+Fluorouracil Accord
+Fluorouracil medac
+Fluoxetin Polpharma
+Fluoxetine Aurovitas
+Fluoxetine Vitabalans
+Flurbiprofen Farmak
+Flurbiprofen Naiax
+Flurhinal
+Flutamid Egis
+Fluticomb
+Flutixon
+Flutixon Nasal
+Fluxazol
+Fluxemed
+Fluxin
+Fokusin
+Fokusin SR
+Folacid
+Folacid 0,4 mg
+Folik
+Folliculinum
+Foradil
+Foramed
+Forastmin
+Fordiab
+Forlax 10 g
+Formetic
+Formetic SR
+Formodual
+Formoterol Easyhaler
+Forsteo
+Fortakehl D4
+Fortakehl D5
+Fortiven Activ Gel
+Fortiven Gel
+Fortrans
+Forxiga
+Fosavance
+Foscan
+Foscarnet sodium hexahydrate Tillomed
+Fosfomycin Aurovitas
+Fosfomycin US Pharmacia
+Fosfomycyna Aflofarm
+Fostex
+Fostex Nexthaler
+Fostimon
+Fotivda
+Fragmin
+Framasnoa
+Fraxiparine
+Fraxodi
+Frehemgo
+Frimig
+Frimig Duo
+Frimig Neo
+Frisium 10
+Fromilid
+Fromilid 250
+Fromilid 500
+Fromilid Uno
+Fruzaqla
+FSME-IMMUN 0,25 ml Junior
+FSME-IMMUN 0,5 ml
+Fucibet Lipid
+Fucidin
+Fucus Complexe Lehning Nr 111
+Fucus Vesiculosus
+Fullhale Ciphaler
+Fulphila
+Fultium-D3
+Fulvestrant
+Fulvestrant Cipla
+Fulvestrant Eugia
+Fulvestrant EVER Pharma
+Fulvestrant Fresenius Kabi
+Fulvestrant Glenmark
+Fulvestrant Medical Valley
+Fulvestrant Mylan
+Fulvestrant Pharmascience
+Fulvestrant Reddy
+Fulvestrant Sandoz
+Fulvestrant Stada
+Fulvestrant SUN
+Fulvestrant Teva
+Fulvestrant Vipharm
+Fulvestrant Zentiva
+Fulwestrant Accord
+Fumaran Dimetylu Adamed
+Fumatyl
+Fungotac
+Funtrol
+Furagina APTEO MED
+Furagina FORTE APTEO MED
+Furaginum Adamed
+Furaginum Hasco
+Furaginum Hasco Forte
+Furaginum Hasco Max
+Furaginum MAX US Pharmacia
+FURAGINUM SEMA
+Furaginum Teva
+Furaginum US Pharmacia
+Furazek
+Furocef
+Furocort
+Furosemid
+Furosemid hameln
+Furosemid Laboratórios Basi
+Furosemid Medreg
+Furosemid Promedo
+Furosemide Kabi
+Furosemide Kalceks
+Furosemidum
+Furosemidum Aurovitas
+Furosemidum Delfarma
+Furosemidum Neupharm
+Furosemidum Polfarmex
+Furosemidum Polpharma
+Fusacid
+Fusacid H
+Fusicutan plus
+Fuzeon
+Fydoco
+Fylrevy
+Fypalan
+Fyremadel
+Gabacol
+Gabapentin
+Gabapentin Aurovitas
+Gabapentin BIJON
+Gabapentin Teva
+Gabapentyna Teva Pharmaceuticals
+Gabitril
+Gadobutrol Farmak
+Gadoteric Acid Farmak
+Gadovist 1,0
+Galafold
+Galliad
+GalliaPharm
+Galpent
+Galvenox
+Galvenox Veno
+Galvus
+Gamma anty-D 150
+Gamma anty-D 50
+GAMMA anty-HBs 200
+Gamunex 10%
+Ganfort
+Ganirelix Gedeon Richter
+Garamycin
+Gardasil
+Gardasil 9
+GARDIFEN Direct
+Gardimax Medica
+Gardimax medica lemon
+Gardimax medica lemon spray
+Gardimax Medica Spray
+Gardimax medica truskawkowy
+Gardlox Med smak cytrynowy
+Gardlox Med smak pomarańczowo-miodowy
+Gardum Vox
+Gargarin
+Gargarisma prophylacticum
+Gargarisma prophylacticum Amara
+Gartior
+Gasec-20 Gastrocaps
+Gasprid
+Gastrobonisol
+Gastrocynesine
+Gastrografin
+Gastrolit
+Gastropret
+Gastrosan fix
+Gastrovit MultiActive
+Gastrovit TraviComplex
+Gaviscon Duo
+Gaviscon duo o smaku mięty
+Gaviscon duo o smaku owoców leśnych
+Gaviscon duo tab o smaku mięty
+Gaviscon duo tab o smaku owoców leśnych
+Gaviscon o smaku mięty
+Gaviscon o smaku mięty Saszetki
+Gaviscon o smaku mięty TAB
+Gavreto
+Gaxenim
+Gazyvaro
+Gebetil
+Gefitinib
+Gefitinib Accord
+Gefitinib Mylan
+Gefitinib Sandoz
+Gefitinib Synthon
+Gefitinib Zentiva
+Gelaspan
+Gelatum Aluminii phosphorici
+Gelatum Aluminii phosphorici Aflofarm
+Gelsemium Sempervirens
+Gemgerta
+Gemiderma
+Gemipar 125
+Gemipar 50
+Gemipar 500
+Gencebok
+Gencjana 0,5% roztwór wodny
+Gencjana 1% roztwór spirytusowy
+Genotropin 12
+Genotropin 5,3
+Gensulin M30 (30/70)
+Gensulin M40 (40/60)
+Gensulin M50 (50/50)
+Gensulin N
+Gensulin R
+Gentamicin
+Gentamicin B.Braun
+Gentamicin Bialmed
+Gentamicin Noridem
+Gentamicin WZF 0,3%
+Gentamycin KRKA
+Genvoya
+Gerdin 20 mg
+Gerdin 40 mg
+Gerdin Max
+Gerocilan
+Gerodaza
+Geroladut
+Gexiro
+Gexiro FC
+Giapreza
+Gilenya
+Ginkgofol
+Ginkgoherb
+Ginkofar
+Ginkofar Extra
+Ginkofar forte
+Ginkofar Intense
+Ginkoflav Med
+Ginoring
+Giotrif
+Gisartan
+Givlaari
+Glandex
+Gliatilin
+Glibenese GITS
+Glibetic 1 mg
+Glibetic 2 mg
+Glibetic 3 mg
+Glibetic 4 mg
+Gliceryna
+Gliceryna 85%
+Gliclada
+Gliclazide Medreg
+Gliclazide Zentiva
+Glimbax
+GlimeHexal 1
+GlimeHexal 2
+GlimeHexal 3
+GlimeHexal 4
+GlimeHexal 6
+Glimepiride Aurovitas
+Gliolan
+Glipizide BP
+Gliptivil
+Gliptivil Combo
+Glivec
+Glonoinum
+GlucaGen 1 mg HypoKit
+Glucardiamid
+Gluco test
+Glucobay 100
+Glucobay 50
+Glucophage 1000 mg
+Glucophage 500 mg
+Glucophage 850 mg
+Glucophage XR
+Glucosum
+Glucosum 10% Fresenius
+Glucosum 20% Fresenius
+Glucosum 5% Fresenius
+Glucosum Teva
+Glukoza
+Glukoza Laboratorium Galenowe Olsztyn
+Glurenorm
+Glypressin
+Glypvilo
+Glyxambi
+Gnak
+Gobivaz
+Goldesin alerstop
+Golpimec
+Gonal-f
+Gonapeptyl Daily
+Goprazol 20 mg
+Goprazol Max
+Gopten 0,5
+Gopten 2,0
+Gopten 4,0
+Gotenfia
+Granmesa
+Granpidam
+Granupas
+Graphites
+Grasustek
+Grazax
+Grepid
+Gribero
+Gripblocker
+Gripblocker Express
+Gripblocker Zatoki
+Gripex
+Gripex Control
+Gripex Control Duo
+Gripex Duo
+Gripex DZIEŃ i NOC
+Gripex FORTE
+Gripex Hot
+Gripex Hot Intense
+Gripex Hot Max
+Gripex Hot Zatoki
+Gripex Max
+Gripex Noc
+Gripex Pro Mucus
+GripexPro
+GripexPro Optima
+Gripp-Heel
+Griptavir Med
+Grofibrat
+Grofibrat 200
+Grofibrat M
+Grofibrat S
+Groprinosin
+Groprinosin Baby
+Groprinosin Forte
+Grumabix
+Grypolek
+Grypostop
+Guaiacum
+Guajazyl
+Gutron
+Gynalgin
+Gynazol
+Gyno-Femidazol
+Gyno-Pevaryl 150
+Gyno-Pevaryl 50
+Gynoflor
+Gynoxin
+Gynoxin Optima
+Gynoxin Uno
+Hadmuliv
+Haemate P 1000 j.m. FVIII/2400 j.m. VWF
+Haemate P 250 j.m. FVIII/600 j.m. VWF
+Haemate P 500 j.m. FVIII/1200 j.m. VWF
+Haemoctin 1000
+Haemoctin 250
+Haemoctin 500
+Haixa
+HAL Allergy Prick Test
+Halaven
+Halidor
+Halixherb
+Haloperidol
+Haloperidol Delfarma
+Haloperidol UNIA
+Haloperidol WZF
+Haloperidol WZF 0,2%
+Halset
+Hamamelis Virginiana
+Harmonet
+Harpagophytum Procumbens
+Harvoni
+Hasceral
+Hascofungin
+Hascosept
+Hascosept Dental
+Hascosept Forte
+Hascosept Intensive smak pomarańczowo-cytrynowy
+Hascosept smak cytrynowo-miodowy
+Hascosept smak miętowy
+Hascovir
+Hascovir Control
+Hascovir control MAX
+Hascovir LIPOŻEL
+Hascovir pro
+Hastina 21
+Hastina 21+7
+Hastina 24+4
+Havrix 720 Junior
+Havrix Adult
+HBVaxPRO
+Hedecton
+Hedelix
+Hederasal
+Hederasal MAX
+Hederoin
+Hedussin
+Hedussin o smaku owocowym
+Hekla Lava
+HELICID
+Helicid 20
+Helicid Control
+Helicid Forte
+Helicid Max
+Helicid Rapid
+Helides
+Heligen Neo
+HeliPico
+Helituspan APTEO MED
+Helonias Dioica
+Help4Skin SEPTI-SPRAY
+Hemangiol
+Heminevrin
+Hemisylat
+Hemkortin-HC
+Hemlibra
+Hemocal
+Hemorigen
+Hemorol
+Hepa-Merz 3000
+Hepadetox Intense
+Hepar Sulfur
+Heparegen
+Heparin-Hasco
+Heparin-Hasco forte
+Heparinum WZF
+Heparizen 1000
+Hepatect CP
+Hepatosan fix
+Herbapect
+HERBAPini
+Herbion na kaszel
+Herbion na kaszel mokry
+Herbion Porost Islandzki
+Herceptin
+Herdripsan
+Herpex
+Herwenda
+Herzuma
+Hetronifly
+HEVASCOL
+HeviPoint
+Heviran
+Heviran Comfort
+Heviran Comfort MAX
+Heviran PPH
+Hexacima
+Hexvix
+Hexyon
+Hiconcil
+Hiconcil combi
+Hidrasec 10 mg
+Hidrasec 30 mg
+Hiposem
+Hirobriz Breezhaler
+Hirudoid
+Histaminum
+Histigen
+Histin
+Hitaxa
+HITAXA EYE ALLERGY
+Hitaxa Fast
+Hitaxa fast junior
+Hitaxa Fast Kids
+HITAXA METMIN-SPRAY
+Hizentra
+Holoclar
+Homeogene 9
+Homeomag
+Homeoplasmine
+Homeoptic
+Homeovox
+Hotlec
+Hova
+Hukyndra
+Hulio
+Humalog
+Humalog BASAL
+Humalog BASAL KwikPen
+Humalog KwikPen
+Humalog Mix 25
+Humalog Mix 25 KwikPen
+Humalog Mix 50
+Humalog Mix 50 KwikPen
+Human Albumin 200 g/l Takeda
+Humira
+Humulin M3 (30/70)
+Humulin N
+Humulin R
+Hyalgan
+Hyaluroprol
+Hycamtin
+Hydrastis Canadensis
+Hydrex S
+Hydrochlorothiazide Aurovitas
+Hydrochlorothiazidum Polpharma
+Hydrocort CHEMA
+Hydrocortison VUAB
+Hydrocortisone
+Hydrocortisone Panpharma
+Hydrocortisone Pharmis
+Hydrocortisone PHARMLINE
+Hydrocortisonum
+Hydrocortisonum Aflofarm
+Hydrocortisonum AFP
+Hydrocortisonum Amara
+Hydrocortisonum Jelfa
+Hydrocortisonum oceanic
+Hydrocortisonum Ziaja
+Hydrocortisonum Ziaja MAX
+Hydrocortisonum-SF
+Hydrokortyzon Allefin
+Hydrokortyzon Allefin Max
+Hydroquenin
+Hydroxycarbamid Eugia
+Hydroxycarbamid Teva
+Hydroxychloroquine
+Hydroxychloroquine Adamed
+Hydroxychloroquine sulfate Accord
+Hydroxychloroquine sulfate Edest
+Hydroxyurea medac
+Hydroxyzine Orion
+Hydroxyzinum
+Hydroxyzinum Adamed
+Hydroxyzinum Aflofarm
+Hydroxyzinum Amara
+Hydroxyzinum Bluefish
+Hydroxyzinum Espefa
+Hydroxyzinum Hasco
+Hydroxyzinum Polfarmex
+Hydroxyzinum PPH
+Hydroxyzinum Teva
+Hydroxyzinum VP
+Hygroton
+Hylosept
+Hympavzi
+Hyoscyamus Niger
+Hyperherba
+Hypericum Perforatum
+HYPERIS
+Hyplafin
+Hypnogen
+Hypoten
+HyQvia
+Hyrimoz
+Hytrin
+Hyzaar
+Hyzaar Forte
+Ibandronic acid Accord
+Ibandronic Acid Aurovitas
+Ibandronic Acid Mylan
+Ibandronic Acid Noridem
+Ibandronic Acid Sandoz
+Ibandronic acid Synthon
+Ibandronic Acid Teva
+Ibandronic Acid Viatris
+Ibenal
+Ibenal Forte
+Ibenal Max
+Iberogast
+Iberogast Balance
+Iberogast Classic
+Ibrance
+IBU-SPA
+IBUFAST Forte
+Ibufen
+Ibufen Baby
+Ibufen dla dzieci FORTE o smaku malinowym
+Ibufen dla dzieci FORTE o smaku truskawkowym
+Ibufen dla dzieci o smaku malinowym
+Ibufen Dla Dzieci o smaku truskawkowym
+Ibufen Junior
+Ibufen mini Junior
+Ibum
+Ibum COMFORT minicaps
+IBUM dla dzieci
+Ibum Express Forte
+Ibum Femina
+Ibum Forte
+Ibum Forte (o smaku bananowym)
+Ibum Forte Pure
+IBUM Forte SR
+Ibum Grip
+Ibum Max
+Ibum Med
+Ibum Sport
+Ibum Sprint
+Ibum Supermax
+Ibum Zatoki
+Ibum Zatoki Max
+Ibumax 200 mg
+Ibumax 400 mg
+Ibumax Forte 600 mg
+Ibument
+Ibunid dla dzieci Forte
+Ibunoven ZATOKI
+Ibupar
+Ibupar forte
+Ibupar Ultra
+Ibupar Ultramax
+Ibuprex
+IBUPREX MAX
+Ibuprofen
+Ibuprofen + Kofeina Hermes
+Ibuprofen AFL
+Ibuprofen Aflofarm
+Ibuprofen Alkaloid - INT
+Ibuprofen Alkaloid-INT
+Ibuprofen Altan
+Ibuprofen APTEO MED
+Ibuprofen Aurovitas
+Ibuprofen B. Braun
+Ibuprofen Banner
+Ibuprofen Catalent
+Ibuprofen Dermogen
+Ibuprofen Dr. Max
+Ibuprofen Dr. Max Pharma
+IBUPROFEN eubioco
+Ibuprofen Farmalider
+Ibuprofen Forte APTEO MED
+Ibuprofen Forte DOZ
+Ibuprofen Hasco
+Ibuprofen HWI pharma services GmbH
+Ibuprofen Kabi
+Ibuprofen Lysine InnFarm
+Ibuprofen MAX Aurovitas
+Ibuprofen Medicinae
+Ibuprofen MODAFEN
+Ibuprofen TZF
+Ibuprofen Zentiva
+Ibuprofen-Lysin Fairmed Healthcare
+Ibuprofen/Paracetamol Mylan
+Ibuprofen/Paracetamol Sandoz
+Ibuprom
+Ibuprom dla dzieci
+Ibuprom dla dzieci forte
+Ibuprom Effect żel
+Ibuprom Forte
+Ibuprom Max
+Ibuprom Max Express
+Ibuprom Max Rapid
+Ibuprom Max Sprint
+Ibuprom Rapid
+Ibuprom Regular
+Ibuprom RR MAX
+Ibuprom Sport spray
+Ibuprom Sprint
+Ibuprom Ultramax
+Ibuprom Ultramax Sprint
+Ibuprom Zatoki
+Ibuprom Zatoki Max
+Ibuprom Zatoki Sprint
+Ibuprom Zatoki Tabs
+Iburapid
+Ibured
+Ibured Forte
+Ibutact
+Ibutop Gel
+Ibutrixen
+Ibutrixen Fast
+Ibuvit C
+Ibuvit D3
+Ibuvit D3 2000 IU
+Ibuvit D3 4000 IU
+Ibuvit D3 Active 10
+Ibuvit D3 Active 20
+Ibuvit D3 Baby
+Ibuxal Forte
+Ibuxal Forte Dla Dzieci
+Ibuxal Max
+Ibuxal Plus
+Icalziss
+Icandra
+Icatibant
+Icatibant Accord
+Icatibant Fresenius
+Icatibant Medical Valley
+Icatibant Zentiva
+Iclusig
+Iczill
+Idacio
+Idanuz
+Idelvion
+Idemo
+Ifirmasta
+Igantet 250
+Igantet 500
+Ignatia Amara
+Igzelym
+Ikatybant Ranbaxy
+Ikervis
+iladiamed
+Ilaris
+Iloprost Zentiva
+Ilumetri
+Iluvien
+Imaavy
+Imatenil
+Imatilek
+Imatinib
+Imatinib Accord
+Imatinib LEK-AM
+Imatinib Teva
+Imatinib Zentiva
+Imazol
+Imazol plus
+Imbruvica
+IMDYLLTRA
+Imfinzi
+Imigran
+Imikeraderm
+Imipenem + Cilastatin Steriscience
+Imipenem + Cylastatyna Ranbaxy
+Imipenem/Cilastatin Kabi
+Imjudo
+Imlygic
+Immunate 1000 IU FVIII/750 IU VWF
+Immunate 250 IU FVIII/190 IU VWF
+Immunate 500 IU FVIII/375 IU VWF
+Immunine 1200 IU
+Immunine 600 IU
+Immunofort
+IMMUVI Forte
+Imnovid
+Imodium Instant
+Imovane
+Imovax Polio
+Implanon NXT
+Imraldi
+Imuldosa
+Imupret
+Imupret N
+Imuran
+INALDIN Gardło
+INALDIN Gardło Max
+Inbrija
+Increlex
+Incruse Ellipta
+Indap
+Indapamide SR Genoptim
+Indapen
+Indapen SR
+Indapres
+Indix Combi
+Indix SR
+Indocollyre 0,1%
+InductOs
+Indywidualny Zestaw Autostrzykawek przeciwko Bojowym Środkom Trującym IZAS-05
+Infacetamol
+Infacol
+Infanrix - IPV + Hib
+Infanrix hexa
+Infanrix-IPV
+Infectoscab 5% krem
+Infex Zatoki
+Infilea
+Infladrop
+Inflanor Plus
+Inflectra
+Influvac
+Influvac Tetra
+Inhalol
+Inhibace
+Inhibace Plus
+Inhixa
+Inj. Magnesii Sulfurici 20% Polpharma
+Inj. Natrii chlorati 10% Polpharma
+Injectio Glucosi 10% Baxter
+Injectio Glucosi 5 % + Natrii Chlorati 0,9 % 2:1 Viaflo
+Injectio Natrii chlorati isotonica Polpharma
+Inlyta
+INOmax
+Inovox Express Active smak miodowo-cytrynowy
+Inovox Express Active smak miętowy
+Inovox Express smak miodowo-cytrynowy
+Inovox Express smak miętowy
+Inovox Express smak pomarańczowy
+Inovox Junior smak truskawkowy bez cukru
+Inovox na kaszel smak miodowo-cytrynowy
+Inovox Ultra
+Inovox Ultra bez cukru smak pomarańczowy
+INOVOX Ultra smak miętowy
+Inrebic
+Inspra
+Instanyl
+Instillido
+Insulatard
+Insulatard Innolet
+Insulatard Penfill
+Insulin aspart Sanofi
+Insulin lispro Sanofi
+Insuman Basal
+Insuman Basal SoloStar
+Insuman Comb 15
+Insuman Comb 15 SoloStar
+Insuman Comb 25
+Insuman Comb 25 SoloStar
+Insuman Comb 30
+Insuman Comb 30 SoloStar
+Insuman Comb 50
+Insuman Comb 50 SoloStar
+Insuman Implantable
+Insuman Infusat
+Insuman Rapid
+Insuman Rapid SoloStar
+Integrilin
+Intelence
+Intensil
+Intensil MAX
+Intractum Crataegi Phytopharm
+Intractum Hippocastani PhytoPharm
+Intractum Hyperici Phytopharm
+Intractum Melissae Phytopharm
+Intractum Visci PhytoPharm
+Intrarosa
+Intratect
+Inuprin
+Inuprin Forte
+inVag
+Invanz
+Invega
+Inventum
+Inventum 100
+Inventum Max
+inVirum
+Invitaxon
+Invokana
+Iodum
+Iomeron 250
+Iomeron 300
+Iomeron 350
+Iomeron 400
+IPAM
+Ipeca
+Ipertrofan 40
+Ipidacrine hydrochloride Grindeks
+Ipinzan
+Iporel
+Ipozumax
+IPP
+IPP 20
+IPP 40
+Ipratropium + Fenoterol Farmak
+Ipratropium /Salbutamol Cipla
+Ipravent Inhaler
+Ipres long 1,5
+Iprixon Neb
+Iqirvo
+Irbesartan
+Irbesartan Aurovitas
+Irbesartan Hydrochlorothiazide Zentiva
+Irbesartan Teva
+Irbesartan Zentiva
+Irbesartan/Hydrochlorothiazide Teva
+Ircolon
+Ircolon Forte
+Iressa
+Iretig
+Irinotecan Eugia
+Irinotecan Kabi
+Iris Versicolor
+Irprestan
+Irsamla
+IRUKA
+Iruxol Mono
+Isamuxal
+Isentress
+Ismigen
+Isoprinosine
+Isoptin 40
+Isoptin 80
+Isoptin SR
+Isoptin SR-E 240
+Isotretinoin Aristo
+Isovurex
+Isovurex Duo
+Ispazin
+Ispazin forte
+Isturisa
+Itami
+Itopryd Bausch Health
+Itovebi
+Itrax
+Itulazax
+Itvisma
+Ivabradine
+Ivabradine Accord
+Ivabradine Anpharm
+Ivabradine Aurovitas
+Ivabradine Genoptim
+Ivabradine Ranbaxy
+Ivabradine Viatris
+Ivabradine Zentiva
+Ivacaftor
+Ivacaftor Accord
+Ivacaftor Ranbaxy
+Ivacaftor STADA
+Ivemend
+Ivermectin
+Ivermectin Medical Valley
+Ivermectin Orion
+Ivermectin STADA
+Ivineb
+Ivohart
+Ivoxel
+Ixiaro
+Izamby
+Izba
+Izotek 10 mg
+Izotek 20 mg
+Izotziaja
+Izovag
+Jakavi
+Jalra
+Jamesi
+Jamesi Novum
+Jansitin
+Jansitin Duo
+Janumet
+Januvia
+Jardiance
+Jascayd
+Javlor
+Jaxteran
+Jaypirca
+Jazeta
+Jazeta Novum
+JCOVDEN
+Jeanine
+Jeligo
+Jemperli
+Jentadueto
+Jesoxade
+Jevtana
+Jext
+Jinarc
+Jodek potasu G.L. Pharma
+Jodek potasu SERB
+Jodek Potasu TZF
+Jodi Gel 10%
+Jodid 100
+Jodid 200
+Jodyna
+Jorveza
+Jospiten
+Jovesto
+Jubbonti
+Jubereq
+Juluca
+Junod
+Juvinelle
+Juvit C
+Juvit D3
+Juvit D3 2000 IU
+Juvit D3 4000 IU
+Juvit D3 Max
+Juvit Multi
+Juzimette
+Juzina
+Jylamvo
+Jyseleca
+Kadcyla
+Kaftrio
+Kaldyum
+Kaletra
+Kalii chloridum 0,15% + Natrii chloridum 0,9% Kabi
+Kalii chloridum 0,3% + Natrii chloridum 0,9% Kabi
+Kalinox
+Kalipoz prolongatum
+Kalium Arsenicosum
+Kalium Bichromicum
+Kalium Bromatum
+Kalium Carbonicum
+Kalium chloratum 15% Kabi
+Kalium effervescens bezcukrowy
+Kalium hypermanganicum Galena
+Kalium Iodatum
+Kalium Muriaticum
+Kalium Phosphoricum
+Kalium Polfarmex
+Kalium Sulfuricum
+Kalmia Latifolia
+Kalms
+Kalms Noc
+Kalydeco
+Kamaptin
+Kamiren
+Kamiren XL
+Kanavit
+Kandesar
+Kanjinti
+Kanpiduo
+Kanuma
+Kapizen
+Karbagen
+Karbamazepina Tillomed
+Karbicombi
+Karbis
+Kardatuxan
+Karnidin
+Kastel
+Kavigale
+Kayfanda
+Kefdensis
+Kefort
+Kefrenex
+Kelicardina
+Kelzy PR
+Kengrexal
+Keppra
+Kerendia
+Kesimpta
+Ketesse
+Ketesse 25
+Ketesse SL
+Ketilept 100 mg
+Ketilept 200 mg
+Ketilept 25 mg
+Ketilept 300 mg
+Ketilept retard
+Ketipinor
+Ketoangin
+Ketobilder
+Ketoconazole HRA
+Ketoflix
+Ketokaps
+Ketokaps Max
+Ketokaps Med
+Ketokonazol
+Ketolek
+Ketonal
+Ketonal Active
+Ketonal Duo
+Ketonal Fast
+Ketonal forte
+Ketonal forte SR
+Ketonal Sprint
+Ketonal Sprint Max
+Ketoprex FORTE
+Ketoprex MAX
+Ketoprofen
+Ketoprofen APTEO MED
+Ketoprofen Dompé
+Ketoprofen LGO
+Ketoprofen Ziaja
+Ketoprofen-SF
+Ketoprofenum Fastum
+Ketorolac trometamol Brown & Burk
+Ketospray forte
+Ketosteril
+Ketotifen
+Ketotifen Hasco
+Ketotifen Stulln
+Ketotifen WZF
+Ketrel
+KETREL XR
+Kevenix
+Kevzara
+Keytruda
+Kidofen
+Kidofen Duo
+Kidofen max
+Kigabeq
+KIMMTRAK
+Kimoks
+Kineret
+Kinpeygo
+Kiovig
+Kisqali
+Kisunla 350 mg
+Kivenul
+Kivexa
+Kivizidiale
+Klabax
+Klabax EC
+Klabion UNO
+Klacid
+Klacid Uno
+Klarmin
+Klean-prep
+Kleder
+Klertis
+Klimadynon
+Klimicin
+Klindacin T
+Kliogest
+Klivis
+Klonafen
+Klozapol
+Klygefa
+Kodan Tinktur Forte barwiony
+Kodan Tinktur Forte bezbarwny
+Koenzym Q10 forte
+Kofeiny cytrynian Neupharm
+Kogavant
+Komboglyze
+Konaten
+Kontracept
+Koper włoski fix
+Kopiryna - tabletki od bólu głowy
+Kora dębu
+Kora Kruszyny
+Kora Wierzby
+Kornam
+Korzeń Arcydzięgla
+Korzeń Cykorii Podróżnika
+Korzeń Goryczki
+Korzeń Kozłka
+Korzeń Lubczyka
+Korzeń Lukrecji
+Korzeń Mniszka
+Korzeń Pierwiosnki
+Korzeń Pokrzywy
+Korzeń Prawoślazu
+Korzeń Rzewienia
+Korzeń Wilżyny
+Korzeń Łopianu
+Koselugo
+Kostarox
+Koszyczek Arniki
+Koszyczek Rumianku
+Krazati
+Krem przeciwgrzybiczny do stóp
+Kreon 10 000
+Kreon 25 000
+Kreon 35 000
+Kreon Travix
+Kreon Travix Max
+Kreosotum
+Krople miętowe
+Krople miętowe Aflofarm
+Krople nasercowe
+Krople nasercowe Aflofarm
+Krople nasercowe Cardiacol
+Krople uspokajające
+Krople uspokajające spokojne
+Krople Venol
+Krople walerianowe
+Krople walerianowe GEMI
+Krople złożone Solidaginis
+Krople żołądkowe
+Krople żołądkowe Aflofarm
+Krople żołądkowe forte
+Krople żołądkowe T
+Krople żołądkowe z papaweryną (Fortestomachicae)
+Krusaxyl
+Krwawnik Fix
+Kuvan
+Kvelux SR
+Kventiax 100 mg tabletki powlekane
+Kventiax 200 mg tabletki powlekane
+Kventiax 25 mg tabletki powlekane
+Kventiax 300 mg tabletki powlekane
+Kventiax SR
+Kwas foliowy OLIMP
+Kwas kargluminowy Waymade
+Kwas traneksamowy Tillomed
+Kwetaplex
+Kwetaplex XR
+Kwetina
+Kwexyma
+Kwiat Bzu czarnego
+Kwiat Dziewanny
+KWIAT GŁOGU FIX
+Kwiat kocanek
+Kwiat Lawendy
+Kwiat Lipy
+Kwiat Nagietka
+Kwiat Rumianku
+Kwiat Wiązówki
+Kwiat Ślazu dzikiego
+Kwiatostan Głogu
+Kwiatostan Lipy
+Kwikaton
+Kyleena
+Kymbek
+Kymriah
+Kyprolis
+Kłącze Perzu
+Kłącze Pięciornika
+L52
+L72
+Laboratoria PolfaŁodź IBUPROFEN MAX
+Laboratoria PolfaŁódź Paracetamol
+Laboteqlek Anti-Red
+Lac Caninum
+Lachesis Mutus
+Lachnanthes Tinctoria
+Lacidofil
+Lacipil
+Lacosamide
+Lacosamide Accord
+Lacosamide Fresenius Kabi
+Lacosamide Neuraxpharm
+Lacosamide Teva
+Lacteol Fort 340 mg
+Lactovaginal
+Lactulose-MIP
+Lactulosum
+Lactulosum Aflofarm
+Lactulosum Espefa
+Lactulosum Forte Polfarmex
+Lactulosum Hasco
+Lactulosum Medicinae
+Lactulosum Orifarm
+Lactulosum Orifarm Forte
+Lactulosum Polfarmex
+Lacydyna
+Ladiazyl
+Ladinorm
+Ladiva
+Ladybon
+Lafactin
+Lagosa
+Lakcid
+Lakcid ENTERO
+Lakcid forte
+Lakcid Gastromed
+Lakcid Intima
+Laktomag B6
+Lambrinex
+Lamegom
+Lametta
+Lamilept
+Lamisil
+Lamisilatt
+Lamitrin
+Lamitrin S
+Lamivudine
+Lamivudine Aurovitas
+Lamivudine Teva
+Lamivudine Teva Pharma B.V.
+Lamotrix
+Lamzede
+Lancetan
+Landulosin
+Langromi
+Lanreotide Ranbaxy
+Lanreotide Zentiva
+Lantus
+Lantus SoloStar
+Lanvis
+Lanzul
+Lanzul S
+Lapis Albus
+Lapixen
+Lappoxo
+Lapress
+Laremid
+Larida
+Latacom
+Latalux
+Latanoprost
+Latanoprost BIJON
+Latanoprost Genetic
+Latanoprost Genoptim
+Latanoprost Horus Pharma
+Latanoprost Timolol Genoptim
+Latensin D4
+Latensin D6
+Laticort 0,1%
+Latuda
+Laventair Ellipta
+Lavistina
+Lawenol
+Laxantia Tea
+Laxol
+Lazcluze
+Lecalpin
+Lecardi
+Lecicarbon
+Lecicarbon Junior
+Lecigon
+LECIX
+Lecrolyn
+Ledaga
+Ledum Palustre
+Lefisyo
+Leflunomid Bluefish
+Leflunomid Egis
+Leflunomide
+Leflunomide Aurovitas
+Leflunomide medac
+Leflunomide Orion
+Leflunomide ratiopharm
+Leflunomide Sandoz
+Leflunomide Zentiva
+Legalon 140
+Legrex
+Lekoklar
+Lekoklar forte
+Lekoklar mite
+Lemena
+Lemtrada
+Lenalidomide
+Lenalidomide Accord
+Lenalidomide Eugia
+Lenalidomide Fresenius Kabi
+Lenalidomide G.L.
+Lenalidomide Gedeon Richter
+Lenalidomide Glenmark
+Lenalidomide Grindeks
+Lenalidomide Medical Valley
+Lenalidomide Mylan
+Lenalidomide Pharmascience
+Lenalidomide Ranbaxy
+Lenalidomide Sandoz
+Lenalidomide Teva
+Lenalidomide Zentiva
+Lentulil
+Lenvatinib STADA
+Lenvima
+Lenzetto
+Lepsitam
+Leqembi
+Leqvio
+Lerakta
+Lercan
+Lercanidipine Genoptim
+Lercanidipine Medreg
+Lercaprel
+Lerhasa
+Lerivon
+Lernidum
+Lesine
+Lesinelle
+Lesiplus
+Letizen
+Letrox 100
+Letrox 125 mikrogramów
+Letrox 150
+Letrox 25 mikrogramów
+Letrox 50
+Letrox 75 mikrogramów
+Letrozole
+Letrozole Accord
+Letrozole Bluefish
+Letrozole Eugia
+Letrozolum Genthon
+Letybo
+Leuject
+Leukeran
+Leuprostin
+Leuzek
+Levalox
+Levebon
+Levemir
+Leverette
+Levetiracetam
+Levetiracetam Accord
+Levetiracetam Actavis
+Levetiracetam Actavis Group
+Levetiracetam Aurovitas
+Levetiracetam Eugia
+Levetiracetam Kalceks
+Levetiracetam NeuroPharma
+Levetiracetam Polpharma
+Levetiracetam ratiopharm
+Levetiracetam Stada
+Levetiracetam Teva
+Levitra
+Levocetirizine Genoptim
+Levocetirizine Hasco
+Levocin
+Levodopa/Carbidopa/Entacapone Orion
+LevoDril
+Levofloxacin
+Levofloxacin AptaPharma
+Levofloxacin Aurovitas
+Levofloxacin Genoptim
+Levofloxacin Kabi
+Levofloxacin Noridem
+Levofloxacin Polpharma
+Levofloxacin Sandoz
+Levofolic 50 mg/ml roztwór do wstrzykiwań / do infuzji
+Levofree
+Levoftyal
+Levomentis
+Levomer
+Levomethadone Hydrochloride Molteni
+Levomine
+Levomine mini
+Levopront
+Levorex
+Levosert
+Levosert Easy
+Levosol
+Levothyroxine Accord
+Levoxa
+Lewocetyryzyna APTEO MED
+Lexapro
+Lexotan
+Liamell
+Libara
+Liberelle
+Libmeldy
+Librexa
+Libtayo
+Lidocain-Egis
+Lidocaine
+Lidocaine 1% Fresenius Kabi
+Lidocaine 2% Fresenius Kabi
+Lidocaine Accord
+Lidocaine Grindeks
+Lidocaini hydrochloridum Noridem
+Lidoposterin
+Liglinra
+Lignocain 2%
+Lignocainum 2% c. noradrenalino 0,00125% WZF
+Lignocainum hydrochloricum 1%
+Lignocainum hydrochloricum WZF 1%
+Lignocainum hydrochloricum WZF 2%
+Lignocainum Jelfa
+LIGNOSOL
+Lignox
+Lignox Spray
+Ligosan
+Lilium Tigrinum
+Limetic
+Limfodrenaż-Pascoe Basic
+Limfodrenaż-Pascoe Sensitiv
+Linagliptin
+Linagliptin + Metformin hydrochloride Stada
+Linagliptin Accord
+Linagliptin Bioton
+Linagliptin Macleods
+Linagliptin Olpha
+Linagliptin TZF
+Linatra
+Linatra Combo
+Lincocin
+Linefor
+Linezolid Krka
+Linezolid Polpharma
+Linola
+Linomag
+Linoseptic
+Lioresal Intrathecal 0,05 mg/1 ml
+Lioresal Intrathecal 10 mg/20 ml
+Lioresal Intrathecal 10 mg/5 ml
+Lioton 1000
+Lipa fix
+Lipancrea 16 000
+Lipancrea 8000
+Lipanor
+Lipanthyl 200M
+Lipanthyl 267M
+Lipanthyl NT 145
+Lipanthyl Supra 160
+Lipanthyl Supra 215 mg
+Lipegis
+Lipocynar
+Lipohep
+Lipomal
+Liprolog
+Liprolog Junior KwikPen
+Liprolog KwikPen
+Liprolog Mix25
+Liprolog Mix25 KwikPen
+Liprolog Mix50
+Liprolog Mix50 KwikPen
+Liprox
+Lipsanal
+Liraglutide STADA
+Lirra
+Lirra Gem
+Lisdexamfetamine Aristo
+LisiHEXAL 10
+LisiHEXAL 20
+LisiHEXAL 5
+Lisinopril Aurovitas
+Lisinopril/Amlodipine Holsten
+Lisinoratio
+Lisinoratio 10
+Lisinoratio 20
+Lisinoratio 5
+Lisiprol
+Lisiprol HCT
+Litfulo
+Lithium Carbonicum GSK
+Litocid
+Liv 52
+Livazo
+Livial
+Livmarli
+Livofortin
+Livopill
+Livtencity
+Lixiana
+Lixim
+Lizymax
+Liść Babki lancetowatej
+Liść Bobrka
+Liść Borówki brusznicy
+Liść Brusznicy
+Liść Brzozy
+Liść Jeżyny fałdowanej
+Liść Melisy
+Liść Mięty pieprzowej
+Liść Mącznicy
+Liść Ortosyfonu
+Liść Orzecha włoskiego
+Liść Podbiału
+Liść Pokrzywy
+Liść Porzeczki czarnej
+Liść Rozmarynu
+Liść Senesu
+Liść Szałwii
+Locametz
+Locatop
+Locoid
+Locoid Crelo
+Locoid Lipocream
+Logest
+Lojuxta
+Lokelma
+Lokomotiva
+Lokren 20
+Lonamo
+Lonamo Duo
+Lonquex
+Lonsurf
+Lopacut
+Loper
+Loperamid
+Loperamid APTEO MED
+Loperamid Dr. Max
+Loperamid Pure Medic
+Loperamid WZF
+Loperamide Aurovitas
+Loperamide Grindeks
+Lopinavir/Ritonavir Viatris
+Lorabex
+Lorafen
+Loratadyna Galena
+Loratadyna Pylox
+Loratan
+Loratan pro
+Lorazepam Orion
+Lorazepam TZF
+Lorinden A
+Lorinden C
+Lorinden N
+Lorista
+Lorista H
+Lorista HD
+Lorista HL
+Lortanda
+Lorviqua
+Losacor
+Losacor HCT
+Losartan
+Losartan Genoptim
+Losartan Hydrochlorothiazyd Krka
+Losartan Krka
+Losartic
+Losec
+Losmina
+Lotemax 0,5%
+Lotensin
+Lotriderm
+Lovasterol
+Lovastin
+Loxon 2%
+Loxon Max
+Lozap 50
+Lozap HCT
+Lucentis
+Lucetam
+Ludiomil
+Luffa Operculata
+Luivac
+Lumark
+Lumeblue
+Lumigan
+Luminalum
+Luminalum Unia
+Luminastil
+Lumobry
+Lumykras
+Lungamo
+Lunsumio
+Lupkynis
+Lurasidone
+Lurasidone +pharma
+Lurasidone G.L. Pharma
+Lurasidone Teva
+Lurobran
+Lustork
+Lutathera
+Lutavia
+Luteina
+Luteina 50
+Luteina Mikro
+Lutenyl
+Lutezin
+Lutinus
+Lutrate Depot
+Luveris
+Luxfen
+Luxturna
+Lycopodium Clavatum
+Lydagriks
+Lymerexo
+Lymphomyosot Heel
+Lynagex XR
+Lynkuet
+Lynparza
+Lynxaram
+Lyrica
+Lysmi
+Lysodren
+Lyvdelzi
+Lyxumia
+M-M-RvaxPro
+Maalox
+MabThera
+Macitentan
+Macitentan Olpha
+Macitentan Onkogen
+Macitentan Sandoz
+Macitentan Stada
+Macitentan Teva
+Macitentan TZF
+Macitentan Zentiva
+Macmiror
+Macmiror complex
+Macmiror complex 500
+Macrogol Aurovitas
+Macromax
+Macrosalb Medi-Radiopharma
+Madinette
+Madopar
+Madopar 125 mg
+Madopar 250 mg
+Madopar 62,5 mg
+Madopar HBS
+Maglek B6
+Maglek B6 Forte
+Magne B6
+Magne B6 forte
+Magne-Balans Plus
+Magnefar B6
+Magnefar B6 Bio
+Magnefar B6 Forte
+Magnesia Carbonica
+Magnesia Muriatica
+Magnesia Phosphorica
+Magnevist
+Magnez + wit. B6 Biofarm
+Magnezin
+Magnezu siarczan
+Magnezu siarczan GEMI
+Magnokal
+Magvit B6
+Majamil PPH
+Majamil prolongatum
+Malarone
+Malia Kaszel
+Manganum Aceticum
+Mannitol 15% Baxter
+Manti
+Manti Extra
+Mantreda
+Marelim
+Marixino
+Marumax
+Marvelon
+Maslempria
+Mastodynon
+Mastodynon N
+Masultab
+Matrifen
+Matrifen 100 mikrogramów/godzinę system transdermalny
+Matrifen 12 mikrogramów/godzinę system trandermalny
+Matrifen 25 mikrogramów/godzinę system transdermalny
+Matrifen 50 mikrogramów/godzinę system transdermalny
+Matrifen 75 mikrogramów/godzinę system transdermalny
+Mavenclad
+Maviret
+Maxibiotic
+Maxicortan
+Maxigra
+Maxigra Go
+Maxigra Max
+Maximaroll
+Maxipirin
+Maxipirin C
+Maxipulmon
+Maxiseptic
+Maxitrol
+Maxon
+Maxon Active
+Maxon forte
+Maymetsi
+Maysiglu
+Mayzent
+Maść arnikowa
+Maść arnikowa Arnimax
+Maść borna
+Maść borna Aflofarm
+Maść borowinowa
+Maść cynkowa
+Maść cynkowa Aflofarm
+Maść ichtiolowa
+Maść ichtiolowa Aflofarm
+MAŚĆ ICHTIOLOWA HASCO
+Maść ichtiolowa LGO
+Maść ichtiolowa Medicinae
+Maść kamforowa
+Maść kamforowa GEMI
+Maść majerankowa
+Maść majerankowa Aflofarm
+Maść majerankowa Apteo Med
+Maść majerankowa GEMI
+Maść majerankowa Medicinae
+Maść na odciski
+Maść na odciski Aflofarm
+Maść na odciski Gemi
+Maść na odleżyny
+Maść nagietkowa
+Maść nagietkowa Nagietex
+Maść nagietkowa Ziaja
+Maść ochronna z witaminą A
+Maść pięciornikowa złożona
+Maść przeciw odciskom i zgrubieniom skóry Rekord Łuszczy
+Maść rumiankowa
+Maść szałwiowa
+Maść Tormentiolowa Herbapol
+Maść tranowa
+Maść tranowa Aflofarm
+Maść z Ichtamolem GEMI
+Maść z tlenkiem cynku
+Maść z tlenkiem cynku GEMI
+Maść z witaminą A LGO
+MBE
+Meaxin
+Medazepam TZF
+Medelmex Duraphat
+Medi-MIBI
+Medikinet 10 mg
+Medikinet 20 mg
+Medikinet 5 mg
+Medikinet CR 10 mg
+Medikinet CR 20 mg
+Medikinet CR 30 mg
+Medikinet CR 40 mg
+Medikinet CR 5 mg
+Medikinet CR 50 mg
+Medikinet CR 60 mg
+Medispirant stepspray
+Medithyrox
+Meditonsin
+Medoxa
+Medrol
+Medulan
+Megace
+Megalia
+Megastril
+Mekinist
+Mektovi
+Mel
+MEL MAX
+Mel Max Actigel
+MEL MED
+Melabiorytm
+Melabiorytm B6
+Melabiorytm B6 MAX
+Meladine SR
+Melanoc PR
+Melatonin Senaxa
+Melatonin Vitabalans
+Melatonina
+Melatonina LEK-AM
+Melatonina Medicinae
+Melatonina Noctis
+Melatonina OLIMP
+Melatonina Pharma Nord
+Melatonina Polfarmex
+Melatonina Polski Lek
+Meldokar
+Melis-Tonic
+Melisa Fix
+Melisal Forte
+Melisana Klosterfrau
+Melisana Klosterfrau Original
+Melissed
+Melkart
+Melkart Duo
+Melodyn
+Melodyn Long
+Meloxicam APTEO MED
+Meloxicam Genoptim
+Meloxistad
+Melphalan Zentiva
+Memantine
+Memantine Accord
+Memantine Glenmark
+Memantine Grindeks
+Memantine Mylan
+Memantine Orion
+Memantine ratiopharm
+Memantine Vipharm
+Memigmin
+Memocit
+Memolek
+MemoniQ
+Memorion
+Memotropil
+Memotropil 20%
+Mempoglyn
+Menero
+Menopur
+MenQuadfi
+Mensil
+MENSIL MAX
+Mensil Med Max
+Mensinorm Set
+Mentho-Paraffinol Hasco
+Mentholaxin
+Menup
+Menup Forte
+Menup Max
+Menveo
+Mepact
+Mepidont 2% z adrenaliną 1:100.000
+Mepidont 3%
+Mepivastesin
+Meprelon
+Mercaptopurinum VIS
+Mercilon
+Mercurius Bi-Iodatus
+Mercurius Corrosivus
+Mercurius Cyanatus
+Mercurius Dulcis
+Mercurius Proto-Iodatus
+Mercurius Solubilis
+Mercurius Solubilis Complexe Lehning Nr 39
+Meropenem
+Meropenem AptaPharma
+Meropenem Genoptim
+Meropenem Kabi
+Meropenem Noridem
+Meropenem Polpharma
+Mesopral
+Mestinon
+Metafen
+Metafen Dexketoprofen
+Metafen IBU żel Forte
+Metafen Ibuprofen
+Metafen Ibuprofen Caps
+Metafen Ibuprofen Max
+Metafen MAX Diclo Spray
+Metafen Paracetamol
+Metafen Paracetamol MAX
+Metafen rozkurczowy
+Metafen Zatoki
+Metalyse
+Metamizol
+Metamizol Dr. Max
+Metamizol Krka
+Metamizol Promedo
+Metamizol-SF
+Metamizole Kabi
+Metamizole Kalceks
+Metazydyna
+Metcrean
+Metcrean XR
+Meteospasmyl
+Metex
+Metex PEN
+Metformax
+Metformax 1000
+Metformax 500
+Metformax 850
+Metformax Combi
+Metformax SR 1000
+Metformax SR 500
+Metformax SR 750
+Metformax SR Combi
+Metformin
+Metformin Bluefish
+Metformin hydrochloride Biofarm
+Metformin hydrochloride Interdos Pharma
+Metformin hydrochloride Inventia
+Metformin hydrochloride Sandoz
+Metformin hydrochloride Sandoz GmbH
+Metformin hydrochloride STADA
+Metformin hydrochloride Teva
+Metformin Medreg
+Metformin Vitabalans
+Methadone hydrochloride INN-FARM
+Methadone Hydrochloride Molteni
+Methocarbamol Espefa
+Methofill
+Methofill SD
+Methotrexat-Ebewe
+Methotrexate EVER Pharma
+Methylprednisolone Polpharma
+Methylprednisolone Sopharma
+Methylthioninium chloride Proveblue
+Metindol Retard
+Metizol
+Metmin
+Metocard
+Metocard ZK
+Metoclopramide hameln
+Metoclopramidi hydrochloridum Inpharm
+Metoclopramidi hydrochloridum Noridem
+Metoclopramidum 0,5% Polpharma
+Metoclopramidum Polpharma
+Metopirone
+Metoprolol
+Metoprolol Biofarm ZK
+Metoprolol Medreg
+Metoprolol VP
+Metotreksat Accord
+Metronidazol
+Metronidazol Aurovitas
+Metronidazol Chema
+Metronidazol Jelfa
+Metronidazol Polpharma
+Metronidazol Ziaja
+Metronidazole B. Braun
+Metsigletic
+Metypred
+Mexdagry
+Mezereum
+Miansec
+Miansec 30
+Miansegen
+Mibrex
+Micafungin
+Micafungin Accord
+Micafungin Day Zero
+Micafungin Pharmazac
+Micafungin PHARMLINE
+Micafungin Polpharma
+Micafungin Reig Jofre
+Micafungin Teva
+Micafungin TZF
+Micafungin Viatris
+Micafungin Zentiva
+Micalcet
+Micardis
+MicardisPlus
+Miconal
+Microgynon 21
+Microlax
+Midiana
+Miflonide Breezhaler
+Mifoglame
+Mifomet
+MIG
+MIG dla dzieci
+MIG dla dzieci Forte
+Migea
+Miglustat
+Miglustat Accord
+Miglustat Gen.Orph
+Miglustat Waymade
+Migrenofen
+Migromin
+MIGTAN
+Mildronate
+Milgamma 100
+Milgamma N
+Milukante
+Milurit
+Milvane
+Mimpara
+Mindetra
+MINGAST
+Mingerlan
+Minirin
+Minirin 0,1
+Minirin 0,2
+Minirin Melt
+Minjuvi
+Minorga
+Minovivax 2%
+Minovivax 5%
+Minoxidil
+Minoxidil Doppelherz Dla kobiet
+Minoxidil Doppelherz dla mężczyzn
+Minoxidil Medinfar
+Minoxidil Oeparolmed
+Minoxidilum Torrent
+Miofree
+Mirabegron
+Mirabegron +pharma
+Mirabegron Accord
+Mirabegron Teva
+Mirapexin
+Miravil
+Mircera
+Mirena
+Mirexan
+Mirgi
+Mirtagen
+Mirtazapine Bluefish
+Mirtor
+Mirvedol
+Mirzaten
+Mirzaten 30 mg
+Mirzaten 45 mg
+Mirzaten Q-Tab
+Misstala
+Misyo
+Mitomycin Accord
+Mitoxantron Sandoz
+Mituret
+Mixtard 30 Penfill
+Mixtard 40 Penfill
+Mixtard 50 Penfill
+Mizetam
+Mizodin
+Mięta Fix
+Mobemid
+Mobilat
+Mobillek
+Modafen Extra Grip
+Modafen Grip
+Modigraf
+Modylan
+Moilec
+Moklar
+Moloxin
+Molsidomina WZF
+Momecutan
+Momecutan Fettcreme
+Momester
+Momester Nasal
+Mometaxon
+Mometazon Doppelherz
+Monafox
+Monilia Albicans
+Monkasta
+Monobenzone VIS
+Mononit 10
+Mononit 100 Retard
+Mononit 20
+Mononit 40
+Mononit 60 Retard
+Monoprost
+Monover
+Montelukast
+Montelukast Aurovitas
+Montelukast Bluefish
+Montelukast Bluefish Pharma
+Montelukast LEK-AM
+Montelukast Medreg
+Montelukast Sandoz
+Montelukast Teva
+Monural
+Moreme
+Morfeo
+Morphine Kalceks
+Morphini sulfas
+Morphini sulfas WZF
+Moschus
+Motesin
+Mounjaro
+Mounjaro KwikPen
+Movalis
+Movatec
+Moventig
+Moviprep
+Movymia
+Moxifloxacin
+Moxifloxacin Accord
+Moxifloxacin Aurovitas
+Moxifloxacin Kabi
+Moxifloxacin MSN
+Moxifloxacinum Misom
+Moxifloxacinum Stulln
+Moxinea
+Mozarin
+Mozarin Swift
+Mozobil
+MST Continus
+Mubactin
+Muccosinal
+Mucedokehl D5
+MUCOATAC
+Mucodent
+Mucoflav
+Mucofortin
+Mucokehl D4
+Mucokehl D5
+Mucopect
+MUCOPECT CONTROL
+Mucopect Kids
+Mucoplant na kaszel bluszcz
+Mucoplant na kaszel bluszcz forte
+Mucosolvan
+Mucosolvan inhalacje
+Mucosolvan mini
+Mukolina
+Multaq
+Multi-Sanostol
+Multibiotic
+MultiHance
+Munipix
+Mupina
+Mupirox
+Mutopin
+Mvasi
+Myalepta
+Mybracin
+Mycamine
+Myclausen
+Mycofit
+Myconafine
+Myconafine 1%
+Myconolak
+Mycophenolate
+Mycophenolate mofetil Sandoz 250 mg kapsułki twarde
+Mycophenolate mofetil Sandoz 500 mg tabletki powlekane
+Mycophenolate mofetil Teva
+Mycosolon
+Mycosyst
+Myditin
+Mydocalm
+Mydocalm forte
+Mydrane
+Myfenax
+Myfortic
+Mykafungina Accordpharma
+Mykodermina
+Mykofenolan mofetylu Accord
+Myleran
+Mylotarg
+Mynzepli
+Myocet liposomal
+Myozyme
+Myrelez
+Myristica Sebifera
+Mysildecard
+Mysimba
+Mywy
+Nableran
+Nabuton VP
+Naclof
+Nagardlan
+Nagietek fix
+Naglazyme
+Naja Tripudians
+Naklofen
+Naklofen Duo
+Nakom
+Nakom Mite
+Nalewka bursztynowa
+Nalewka gorzka
+Nalewka kozłkowa
+Nalewka miętowa
+Nalewka z koszyczka arniki
+Nalewka z kwiatu arniki
+Nalgesin
+Nalgesin Forte
+Nalgesin Mini
+Nalgesin PRO
+Nalpain 10 mg/ml
+Naltex
+Namaxir
+Naphtalinum
+Napritum
+Naproxen
+Naproxen 250 Hasco
+Naproxen 500 Hasco
+Naproxen Aflofarm
+Naproxen Emo
+Naproxen Genoptim
+Naproxen Hasco
+Naproxen Polfarmex
+Naraya
+Naraya Plus
+Nasen
+Nasen ODT
+Nasic
+Nasic Kids
+Nasienie Kozieradki
+Nasienie Lnu
+Nasienie Płesznika
+Nasiona Lnu
+Nasivin Sinex Aloes i Eukaliptus
+Nasivin Vicks Aloes i Eukaliptus
+Nasivin Vicks Baby
+Nasivin Vicks Classic
+Nasivin Vicks Kids
+Nasivin Zatoki i Katar
+Nasometin
+Nasometin Alergia Lora
+Nasometin Control
+Nasonex
+Natrii fluoridum (18F) Synektik
+Natrii hyaluronas Medezin
+Natrium chloratum 0,9% Fresenius
+Natrium chloratum 0,9% Kabi
+Natrum Carbonicum
+Natrum Muriaticum
+Natrum Phosphoricum
+Natrum Sulfuricum
+Natussic
+Navelbine
+Naveruclif
+Navirel
+Navizan
+Naxalgan
+Naxii
+Nebbud
+Nebicard
+Nebido
+Nebilenin
+Nebilet
+Nebilet HCT
+Nebinad
+Nebispes
+NebivoLek
+Nebivolol
+Nebivolol Aurovitas
+Nebivolol Genoptim
+Nebivolol Krka
+Nebivolol Medreg
+Nebivor
+Nebulin
+Nedal
+Nefopam Holsten
+Nefopam Jelfa
+Nefrobonisol
+Nefrocitran
+Nefrol
+Neiraxin® B
+NeisVac-C
+Neladap
+Nelbrio
+Nemdatine
+Nemedan
+Neo-Angin
+Neo-Angin bez cukru
+Neo-Angin Spray
+Neo-angin szałwia
+Neo-angin wiśnia
+Neo-Capsiderm
+Neo-Cardiol
+Neo-Pancreatinum Forte
+Neo-Tormentil
+Neoazarina
+Neobiotic
+Neocardina
+Neocitec
+Neoclarityn
+neoFuragina
+neoFuragina Max
+NeomagB6
+Neomycinum Jelfa
+Neomycinum TZF
+Neoparin
+Neoparin Forte
+Neoparin Multi
+NeoRecormon
+Neorelium
+Neosine
+Neosine duo
+Neosine forte
+Neosine Plus
+Neospasmina
+Neospasmina Extra
+Neospasmina noc
+Neostreptaza
+Neosynephrin-Pos 10%
+Neotigason
+Nepexto
+Nerila
+Nerila Duo
+Nerlynx
+Nervinex-fix
+Nervoheel N
+Nervomix Forte
+Nervosan fix
+Nervosol
+Nervosol K
+Nervosol TABS
+Nerwobonisol
+Nesyrgy
+Netaxen
+Netenax
+Neuair Airmaster
+Neulasta
+Neupogen
+Neupro
+Neuraceq
+Neurapas
+Neurexan
+Neurobion Advance
+Neurol 0,25
+Neurol 1,0
+Neurol SR 0,5
+Neurolipon-MIP 600
+Neurontin 100
+Neurontin 300
+Neurontin 400
+Neurontin 600
+Neurontin 800
+Neurotop retard 300
+Neurotop retard 600
+Neurovit
+Neurovit Fast
+Nevanac
+Nevirapine Accord
+Nexavar
+NexoBrid
+Nexpram
+Nexviadyme
+Nezyr
+Ngenla
+Niapelf
+Nibix
+Nicergolin
+Nicerin
+Nicorama Fruitmint
+Nicorama Mint
+Nicorette Classic Gum
+Nicorette Cool Berry
+Nicorette Coolmint
+Nicorette FreshFruit Gum
+Nicorette Freshmint Gum
+Nicorette Fruit
+Nicorette Icy White Gum
+Nicorette Invisipatch
+Nicorette Spray
+Nidrazid
+Niebolix
+Nifuroksazyd
+Nifuroksazyd 200 Hasco
+Nifuroksazyd Aflofarm
+Nifuroksazyd Gedeon Richter
+Nifuroksazyd Hasco
+Nifuroksazyd Polfarmex
+Nifux
+Nigersan D5
+Niko-Lek Lemon
+Niko-Lek Mint
+Nikozipix
+Nilogrin
+Nilotinib
+Nilotinib Accord
+Nilotinib STADA
+Nilotinib Viatris
+Nilotinib Zentiva
+Nimefort
+Nimenrix
+Nimesil
+Nimotop S
+Nimvastid
+Ninlaro
+Nintedanib
+Nintedanib Accord
+Nintedanib Accordpharma
+Nintedanib Eugia
+Nintedanib Onkogen
+Nintedanib Sandoz
+Nintedanib STADA
+Nintedanib Teva
+Nintedanib Teva Pharmaceuticals
+Nintedanib Viatris
+Nintedanib Zentiva
+Nipas
+Niquitin
+NiQuitin Extra Fresh
+NiQuitin Fruit
+NiQuitin MINI
+NiQuitin MINI Citrus
+Niquitin przezroczysty
+Nironovo SR
+Nitrazepam GSK
+Nitrendypina Egis
+Nitresan 10 mg
+Nitresan 20 mg
+Nitricum Acidum
+Nitrocard
+Nitrofurazon
+Nitromint
+Nitroxolin forte
+Nivalin
+Nivestim
+Nizax Activ
+Nizoral
+NO-SPA
+NO-SPA ampułki
+NO-SPA Comfort
+NO-SPA forte
+NO-SPA Max
+Noacid
+Nobaxin
+Noclaud
+Noctis
+Noctis Forte
+Noctis Noc
+Noctofer
+Nodisen
+Nodofree
+Nodofree Combi
+Nodom
+Nodom Combi
+Nolicin
+Noliprel
+Noliprel Bi-Forte
+Noliprel Forte
+Nolpaza
+Nolpaza 20 mg tabletki dojelitowe
+Nolpaza 40 mg tabletki dojelitowe
+Nolpaza control
+Nomefren
+Nomigren
+Nonpres
+Nonpres Duo
+Nootropil
+Nootropil 20%
+Nopregy
+Noqturina
+Nordimet
+Norditropin FlexPro
+Norditropin NordiFlex
+Norifaz
+Normaclin
+Normalac
+Normatens
+Normeg
+Normodipine
+Normosan
+Normosan caps
+Normosan fix
+Normoton
+Noroplex
+Norprolac
+Norvasc
+Norvir
+Nosox Classic
+Nosox Junior
+Nossin
+Notakehl D5
+Novain
+Novate
+Noverban
+Novidin
+Novo-Helisen Depot
+NovoEight
+Novofem
+NovoMix 30 FlexPen
+NovoMix 30 Penfill
+NovoMix 50 Penfill
+NovoNorm
+NovoRapid
+NovoRapid FlexPen
+NovoRapid Penfill
+NovoSeven
+Novostella
+NovoThirteen
+Novothyral
+Novothyral 75
+Novynette
+Noxafil
+Noxap
+Noxizol
+Nplate
+NUBEQA
+Nucala
+Nulojix
+Numeta G13%E Preterm
+Numeta G16%E
+Nuodil
+Nuperal
+Nurofen
+Nurofen dla dzieci
+Nurofen dla dzieci forte pomarańczowy
+Nurofen dla dzieci forte truskawkowy
+Nurofen dla dzieci Junior
+Nurofen dla dzieci Junior pomarańczowy
+Nurofen dla dzieci Junior truskawkowy
+Nurofen dla dzieci o smaku truskawkowym
+Nurofen Duo Intense
+Nurofen Express
+Nurofen Express Forte
+Nurofen Express Forte Mini
+Nurofen Express Forte Tabs
+Nurofen Express Tabs
+Nurofen Forte
+Nurofen Mięśnie i Stawy
+Nurofen Mięśnie i Stawy Forte
+Nurofen Plus
+Nurofen Zatoki
+NutropinAq
+Nutryelt
+Nutryelt Pediatric
+NuvaRing
+Nuvaxovid
+Nuvaxovid XBB.1.5
+Nuwiq
+Nux Moschata
+Nux Vomica
+Nux vomica complexe Lehning Nr 49
+Nux vomica-Homaccord
+Nyscandin
+Nystapol
+Nystatin TZF
+Nystatyna Teva
+Nystatyna VP
+Obexorin
+Obizur
+Obsidan
+OC-35
+Ocrevus
+Octanate
+Octanate LV
+Octanine F 1000
+Octanine F 500
+octaplasLG
+Octaplex
+Octeangin
+Octeangin Lemon
+Octefortan
+Octeniderm
+Octenidini APC Instytut
+Octenidini APC Pharmlog
+Octenisept
+Octenisept oral mono
+octenisept Vaginalspray
+Oculosan
+Odefsey
+Odelniqva
+Odomzo
+Oekolp
+Oekolp forte
+OeparolMed Biotyna
+Oestrogel
+Ofev
+Oflodinex
+Ofloxacin-POS
+Ofloxamed
+Oftagel
+Oftahist
+Oftaquix
+Oftaquix sine
+Oftasteril
+Oftensin
+Oftidor
+Oftidorix
+Ogivri
+Ohecon
+Oilatum
+Ojemda
+Okedi
+Okitask
+Okitask ból
+Oksazepam TZF
+Oktaseptal
+Okteva
+Olamide
+Olanzapin Krka
+Olanzapina Viatris
+Olanzapine
+Olanzapine +pharma
+Olanzapine APC
+Olanzapine Apotex
+Olanzapine Aurovitas
+Olanzapine Bluefish
+Olanzapine Lekam
+Olanzapine Teva
+Olanzapine Viatris
+Olanzaran
+Olanzin
+Olazax
+Olazax Disperzi
+Olbas Oil
+Olej kamforowy
+Olej kamforowy Gemi
+Olej rycynowy
+Oleum Ricini PhytoPharm
+Olfen 100 SR
+Olfen 50
+Olfen 75
+Olfen 75 SR
+Olfen hydrożel
+Olfen MAX
+Olfen Patch
+Olfen UNO
+Olfen żel
+Olicard 40 retard
+Olicard 60 retard
+Oliglicor
+Olimel N12E
+Olimel N5E
+Olimel N7E
+Olimel N9
+Olimel N9E
+Olimel Peri N4E
+Olimestra
+Olmesartan LEK-AM
+Olmita
+Olodon Free
+Olopatadine Misom
+Olpinat
+Olumiant
+OlVit D3
+Olzapin
+Omacor
+Omeboix
+Omegaflex peri
+Omegaflex plus
+Omegaflex special
+Omegaflex special bez elektrolitów
+Omeprazol Biofarm
+Omeprazol Medreg
+Omeprazole
+Omeprazole APTEO MED
+Omeprazole Genoptim
+Omeprazole Noridem
+Omeprazole Sandoz
+OMI-TAM
+Omjjara
+Omlyclo
+Omnadren 250
+Omnic 0,4
+Omnic Ocas 0,4
+Omnicare
+Omnipaque
+Omniscan
+Omnitrope
+Omsal 0,4 mg kapsułki o przedłużonym uwalnianiu
+Omvoh
+Onbrez Breezhaler
+Oncaspar
+Ondansetron
+Ondansetron Accord
+Ondansetron Accord 2 mg/ml
+Ondansetron B. Braun
+Ondansetron B. Braun 2 mg/ml roztwór do wstrzykiwań
+Ondansetron Baxter
+Ondansetron Bluefish
+Ondansetron Kabi
+Ondansetron Kabi 2 mg/ml roztwór do wstrzykiwań
+Ondansetron Kalceks
+Ondemet
+Ondexxya
+Onglyza
+Onirex
+Onivyde pegylated liposomal
+Onko BCG 100
+Onko BCG 50
+Ontipria
+Ontozry
+Ontruzant
+Onureg
+Opacorden
+Opamid
+Opatanol
+Opdivo
+Opdualag
+Ophtesic
+Opium
+Opokan
+Opokan Actigel
+Opokan FAST
+Opokan max
+Opokan-keto
+Opral
+Oprymea
+Opsumit
+Optibetol 0,5%
+OptiHepan
+Optilamid
+Optilyte
+Optimum Tabletki uspokajające Labofarm powlekane
+Optiray 300
+Optiray 320
+Optiray 350
+Optison
+Optivate
+Optruma
+Opuviz
+Opventi
+Orabloc
+Oralair 100 IR & 300 IR
+Oralair 300 IR
+Oramorph
+Orebriton
+Orebriton Plus
+Orencia
+Orfadin
+Orgalutran
+Orgametril
+Orgovyx
+Oribion
+Original Tymianek i Podbiał
+Orilukast
+Orinox
+Orinox HA
+Orinox Junior
+Oritop
+Oriven
+Orizon
+Orkambi
+Orladeyo
+Orlifique
+Ornispar
+Orocal D3
+Orocal D3 Lemon
+Oroes
+Orofar Junior
+Orofar Max
+Orofar Total Action
+Orofar Ultra
+Orofar Ultra Spray
+Oropram 20 mg tabletki powlekane
+Orserdu
+Ortanol 20 Plus
+Ortanol 40 Plus
+Ortanol Max
+Orungal
+Osagrand
+Osaver
+Osaver HCT
+Oscillococcinum
+Oseltamivir Stada
+Oseltix
+Osenvelt
+Oslif Breezhaler
+Ospamox
+Ospamox 1000 mg
+Ospamox 500 mg
+Ospamox 750 mg
+Ospen 1000
+Ospen 1500
+Ospen 750
+Osporil
+Ossica
+Ossmiq
+Ostemax 70 comfort
+Ostenil 70
+Osteogenon
+Osteoteri
+Ostolek
+Osvyrti
+Otezla
+Otinum
+Ototalgin
+Otrex 600
+OtriAllergy Control
+Otrivin
+Otrivin Allergy
+Otrivin dla dzieci
+Otrivin Ipra Max
+Otrivin Katar i Zatoki
+Otrivin Menthol
+Otrivin Regeneracja
+Otulfi
+Ovaleap
+Ovamex
+Ovestin
+Oviderm
+Ovitrelle
+Ovixan
+Ovulan
+Ovulastan
+Ovulastan Forte
+Owix
+Owoc Anyżu
+Owoc Borówki czernicy
+Owoc Bzu czarnego
+Owoc Jałowca
+Owoc Kminku
+Owoc Kolendry
+Owoc Kopru włoskiego
+Owoc Róży
+OWOCNIA FASOLI
+Oxacilin Norameda
+Oxalin Baby
+Oxalin Junior
+Oxaliplatin Fosun Pharma
+Oxazepam Espefa
+Oxazepam GSK
+Oxepilax
+OXiN
+Oxis Turbuhaler
+Oxlumo
+Oxodil Combo
+Oxodil PPH
+Oxybutyninum Aflofarm
+Oxycardil 60
+Oxycodone
+Oxycodone Hydrochloride Hameln
+Oxycodone Kalceks
+Oxycodone Molteni
+Oxycodone Vitabalans
+OxyContin
+Oxycort
+Oxycort A
+Oxydolor
+Oxydolor Fast
+Oxyduo
+Oxylaxon
+OxyNorm
+Oxyrin Apteo Med
+Oyavas
+Ozased
+Ozempic
+Oziclide MR
+Ozlam
+Ozurdex
+Ozzion
+Pabi-Dexamethason
+Paclitaxel Kabi
+Paclitaxel-Ebewe
+Padcev
+Padma 28 Formuła
+Padolten
+Paduden Express
+Paduden Express Forte
+Paduden Forte dla dzieci
+Paeonia Officinalis
+Painvera
+Palbociclib Polpharma
+Palexia
+Palexia retard
+Palgotal
+Palifren Long
+Paliperidone +pharma
+Paliperidone Teva
+Palonosetron Accord
+Pamifos-30
+Pamifos-60
+Pamifos-90
+Pamyl 20 mg
+Pamyl 40 mg
+Panacit
+Panacit Extra
+Panadol dla dzieci
+Panadol Extra
+Panadol Femina
+Panadol Menthol Active
+Panadol Rapid
+Panaprex
+Pangrol 10 000
+Pangrol 25 000
+Panoprist
+Panprazox
+Panrazol
+Pantopraz 20 mg
+Pantopraz 40 mg
+Pantoprazol
+Pantoprazol Accord
+Pantoprazol Aurovitas
+Pantoprazol Krka
+Pantoprazol Noridem
+Pantoprazol PHARMLINE
+Pantoprazol SaneXcel
+Pantoprazol SUN
+Pantoprazol Teva
+Pantoprazol Towa Pharmaceutical Europe
+Pantoprazol Zentiva
+Pantoprazol Świat Zdrowia
+Pantoprazole
+Pantoprazole AptaPharma
+Pantoprazole APTEO MED
+Pantoprazole Bluefish
+Pantoprazole Eugia
+Pantoprazole Genoptim
+Pantoprazole Kalceks
+Pantoprazole Mercapharm
+Pantoprazole Reig Jofre
+Pantorena
+Pantozol Controloc
+Panzol
+Panzol Pro
+Papaverinum hydrochloricum WZF
+Paraceptin
+Paracetamol
+Paracetamol + Codeine APAP
+Paracetamol + Difenhydramina Hasco Noc
+Paracetamol + Methocarbamol APAP
+Paracetamol Accord
+Paracetamol Aflofarm
+Paracetamol Aristo
+Paracetamol Aurovitas
+Paracetamol B. Braun
+Paracetamol Baxter
+Paracetamol Biofarm
+Paracetamol DOZ
+Paracetamol Farmina
+Paracetamol Filofarm
+Paracetamol Forte Apteo Med
+Paracetamol Fresenius
+Paracetamol Galena
+Paracetamol Hasco
+Paracetamol Hasco Forte
+Paracetamol Hasco o smaku pomarańczowym
+Paracetamol Kabi
+Paracetamol MEDICINAE
+Paracetamol MODAFEN
+Paracetamol Nutra Essential
+Paracetamol OLIMP
+Paracetamol Polfa-Łódź
+Paracetamol Promedo
+Paracetamol Pure Medic
+Paracetamol Synoptis
+Paracetamol US Pharmacia
+Paracetamol Zentiva
+Paracetamol Ziaja
+Paracetamolum Farmalider
+Parafina ciekła - Avena
+Parafina ciekła Aflofarm
+Parafina ciekła LGO
+Paragrippe
+Paramax Comp
+Paramax Quick
+Paramax Rapid 500 mg
+Paramax-Cod
+PARAMIG Extra
+PARAMIG Fast
+PARAMIG Fast Junior
+Pareira Brava
+Parkador
+Parlodel
+Parnido
+ParoGen
+Paroxetine Aurovitas
+Paroxinor
+Pascofemin
+Pascoflair
+Pascolets
+Passiflora G.H.L.
+Passiflora Incarnata
+Passminum MED LUNIS
+Pasta borowinowa lecznicza
+Pasta cynkowa
+Pasta cynkowa z kwasem salicylowym
+Pasta cynkowa z kwasem salicylowym GEMI
+Pavblu
+Paxfydos
+Paxifar
+Paxlovid
+Paxneury
+Paxtin 20
+Paxtin 40
+Pazenir
+Pazopanib
+Pazopanib Accord
+Pazopanib Glenmark
+Pazopanib Reddy
+Pazopanib Sandoz
+Pazopanib STADA
+Pazopanib TZF
+Pazopanib Viatris
+Pazopanib Vipharm
+Pazopanib Zentiva
+PecFent
+Pecto Drill
+Pectobonisol
+Pectolvan
+Pectosol
+Pedea
+Pedicetamol
+Pedipur
+Pedismof Junior
+Pedismof Neo
+Pedismof Pre
+Peditrace Novum
+Pefrakehl D5
+Pegasys
+Pegorel
+Pelafen MED
+Pelavo Med
+Pelethrocin
+Pelgraz
+Pelmeg
+Pelogel
+Pemazyre
+Pemetreksed SUN
+Pemetrexed
+Pemetrexed Accord
+Pemetrexed Eugia
+Pemetrexed EVER Pharma
+Pemetrexed Fresenius Kabi
+Pemetrexed Glenmark
+Pemetrexed Sandoz
+Penester
+Penicillinum Crystallisatum TZF
+Penicillinum procainicum L TZF
+Penicryl
+Penlac
+Pentaerythritol compositum
+Pentaglobin
+Pentasa
+Pentaxim
+Pentegin
+Penthrox
+Pentohexal 600 retard
+Perampanel Orion
+Perazin
+Perazin 100 mg
+Perazin 200 mg
+Perazin 25 mg
+Perazin 50 mg
+Pergoveris
+Perindopril
+Perindopril + Amlodipine Teva Pharmaceuticals
+Perindopril + Indapamide Krka
+Perindopril Krka
+Perindopril Teva
+Perindopril/Amlodipine Krka
+Peritol
+Perjeta
+Perlid
+Permen Med
+Permen Med Forte
+Permetryna Scabinol
+Permetryna Scabinol Forte
+Pernazinum
+Perosall C
+Perosall D
+Perosall T13
+Peroxygel 3,0
+Persen forte
+Persen Noc
+Petinimid
+Petroleum
+Petroleum D4
+Petroleum D5
+Pevaryl
+Pevazol
+Pevisone
+Peyona
+Pharmavate
+Pheburane
+PHELINUN
+Phenazolinum
+Phenylephrine Aguettant
+Phenytoin Hikma
+Phenytoinum WZF
+Phesgo
+PHINGROUM
+Phlebodia
+Phosphoricum Acidum
+Phosphorus
+Physioneal 35 Clear-Flex
+Physioneal 40 Clear-Flex
+Physioneal 40 z glukozą 1,36 w/v 13,6 mg/ml
+Physioneal 40 z glukozą 2,27 w/v 22,7 mg/ml
+Physioneal 40 z glukozą 3,86 w/v 38,6 mg/ml
+Physiotens 0,2
+Physiotens 0,4
+Physostigma Venenosum
+Phytodolor
+Phytolacca Decandra
+Phytomenadione BB Pharma
+Phytotux Ipeca Complexe
+Piascledine
+Piasky
+Pifeltro
+Pigmentum Castellani
+Pikopil
+Pilocarpinum WZF 2%
+Piloxidil
+Pimafucin
+Pimafucort
+Pinexet 100 mg
+Pinexet 200 mg
+Pinexet 25 mg
+Pinexet 300 mg
+Pinexet SR
+PiniHelix
+Pioglitazone Accord
+Pioglitazone Bioton
+Piperacillin
+Piperacillin + Tazobactam Accord
+Piperacillin + Tazobactam AptaPharma
+Piperacillin + Tazobactam Eugia
+Piperacillin + Tazobactam Kalceks
+Piperacillin/Tazobactam
+Piperacillin/Tazobactam Kabi 2 g + 0,25 g
+Piperacillin/Tazobactam Kabi 4 g + 0,5 g
+Piperacillin/Tazobactam Noridem
+Piperacillin/Tazobactam Polpharma
+Piperacillin/Tazobactam Sandoz 4 g/0,5 g
+Piqray
+Piracetam Espefa
+Piracetam OLIMP
+Piramil
+Piramil 1,25 mg
+Piramil 10 mg
+Piramil 2,5 mg
+Piramil 5 mg
+Piramil Biso
+Pirfenidon
+Pirfenidon Cipla
+Pirfenidon Medical Valley
+Pirfenidon MSN
+Pirfenidon Stada
+Pirfenidon Zentiva
+Pirfenidone
+Pirfenidone Accord
+Pirfenidone Aurovitas
+Pirfenidone Sandoz
+Pirolam
+Pirolam Intima Vag
+Pirolam Lakier
+Pirolam MED
+Piroxicam Jelfa
+Pitamet
+Piteromib
+Pitipix
+Pixalzina
+Pixigan
+Pixoroso
+Pixuvri
+Pixxoscan
+Plantagis
+Plantago Major
+PlantagoPharm
+Plasmalyte
+Plaster na odciski
+Plaster nostrzykowy GEMI
+Platina
+Plavix
+Plavocorin
+Plegridy
+Plendil
+Plenvu
+Plerixafor
+Plerixafor Accord
+Plerixafor Biofar
+Plerixafor MSN
+Plerixafor Zentiva
+Pliaglis
+Pligant
+Plumbum Metallicum
+Pluscard
+Pluvicto
+Plyzari
+Pneumovax 23
+Podophyllum Peltatum
+Poherdy
+Pokrzywa fix
+Polalid
+Polamoklav
+PolaRing
+Polaro
+Polcortolon
+Polcortolon TC
+Polcrom
+Polcrom 2%
+Polcylin
+Poldanen
+Polfenon
+Polfergan
+Polfilin
+Polfilin prolongatum
+Polfungicid
+Polhumin MIX-2
+Polhumin MIX-3
+Polhumin MIX-4
+Polhumin MIX-5
+Polhumin N
+Polhumin R
+Polibiotic
+Polidia
+Polinail
+Polivy
+Polkepral
+Pollens
+Pollespot
+Polmatine
+Polocard
+Polocard PRO
+Polopiryna C
+Polopiryna Complex
+Polopiryna Gardło
+Polopiryna Gardło Spray
+Polopiryna Max
+Polopiryna S
+Polpanto
+Polpix SR
+Polprazol
+Polprazol Acidcontrol
+Polprazol Max
+Polprazol PPH
+Polpril
+Polpril Biso
+Polpril Nebi
+Polpril Plus
+Polsart
+Polsart Plus
+Polsen
+Polstigminum
+Poltixa
+Poltram
+Poltram 100
+Poltram 50
+Poltram Combo
+Poltram Combo Forte
+Poltram Retard 100
+Poltram Retard 150
+Poltram Retard 200
+Poltraxin
+POLTRIQ
+POLUR
+Polvertic
+Polyvaccinum forte Nieswoista szczepionka bakteryjna
+Polyvaccinum mite Nieswoista szczepionka bakteryjna
+Polyvaccinum submite Nieswoista szczepionka bakteryjna
+Pomalidomid Reig Jofre
+Pomalidomid SaneXcel
+Pomalidomide
+Pomalidomide Accord
+Pomalidomide Eugia
+Pomalidomide Glenmark
+Pomalidomide Grindeks
+Pomalidomide Krka
+Pomalidomide Olpha
+Pomalidomide PPH
+Pomalidomide Sandoz
+Pomalidomide Stada
+Pomalidomide Viatris
+Pomalidomide Zentiva
+Ponlimsi
+Ponvory
+Porost islandzki
+Posaconazole
+Posaconazole Accord
+Posaconazole AHCL
+Posaconazole Aurovitas
+Posaconazole Glenmark
+Posaconazole MSN
+Posaconazole Sandoz
+Posaconazole Stada
+Posaconazole Teva
+Posaconazole Viatris
+Posaconazole Zentiva
+Posela
+Posorutin
+Posterisan
+Posterisan H
+Potactasol
+Potassium Chloride 0,15% + Glucose 5% B. Braun
+Potassium Chloride 0,15% + Sodium Chloride 0,9% B. Braun
+Potassium Chloride 0,3% + Glucose 5% B. Braun
+Potassium Chloride 0,3% + Sodium Chloride 0,9% B. Braun
+Potasu nadmanganian
+Poteligeo
+Poumon Histamine
+Pozakonazol Altan
+Prabixan
+Pradaxa
+Pragiola
+Pralex
+Praluent
+Pram
+Pramatis
+Pramipexole Teva
+Pramolan
+Pranosin
+Pranosin forte
+Prattack
+Pratyria
+Praxbind
+Prazol
+Preato
+Precifit
+Pred-Ophtalene
+Predasol
+Predox
+Preductal MR
+Prefaxine
+Prefemin PMS
+Pregabalin
+Pregabalin Accord
+Pregabalin Aurovitas
+Pregabalin Medreg
+Pregabalin Pharmalab
+Pregabalin Reddy
+Pregabalin Sandoz
+Pregabalin Viatris
+Pregabalin Viatris Pharma
+Pregabalin Zentiva
+Pregamid
+Pregnyl
+Prenessa
+Prenome
+Presartan
+Presartan H
+Prestarium 10 mg
+Prestarium 2,5 mg
+Prestarium 5 mg
+Prestilol
+Prestozek Combi
+Prevenar 13
+Prevenar 20
+Prevymis
+Prezista
+Prialt
+Pricoron
+Pridinol Zentiva
+Priligy
+Primacor
+Primolut-Nor
+Primovist
+Princex
+Prinivil
+Priorix
+Priorix-Tetra
+Pritor
+PritorPlus
+Privigen
+Proaxon
+Probella
+Procoralan
+Procto Diosminex
+Procto-Glyvenol
+Procto-Hemolan
+Procto-Hemolan control
+Procto-Hemolan protect
+Proctomina
+Produodopa
+Prodywit
+Profenid
+Profitadal
+Progastim
+Progesteron Adamed
+Progesterone Besins
+Prograf
+ProHance
+Prohidna
+Prokit
+Proktosanol, maść przeciw hemoroidom
+Proktosedon
+Prolastin
+Prolia
+Prolutex
+Promanum pure
+Promazin Jelfa
+Promazine Hasco
+Prometax
+Promonta 10 mg
+Promonta 4 mg
+Promonta 5 mg
+Pronasal
+Pronasal Control
+Pronoran
+Propecia
+Propofol-Lipuro
+Propofol-Lipuro 2% (20 mg/ml) emulsja do wstrzykiwań lub infuzji
+Propranolol
+Propranolol Accord
+Propranolol Aurovitas
+Propranolol WZF
+Propycil 50 mg
+Proscar
+Prospan
+Prostalong Max
+Prostamnic
+Prostamol Uno
+Prostapol
+Prostavasin 60
+Protevasc SR
+Prothromplex Total NF
+Protopic
+Protrivagin
+Proursan
+Provera
+Proxacin 1%
+Proxacin 250
+Proxacin 500
+Prubdaq
+Pseudoephedrine Espefa
+Pseudovac
+PSMAtrace
+Psorinum
+Psotriol
+Psylipax
+Pterocyn
+Puder płynny
+Puder płynny Aflofarm
+Puder Płynny Dermopur
+Puder płynny wysuszający
+Puder płynny z anestezyną
+Pudroderm
+Pudrospan - Puder płynny
+Pulmicort
+Pulmicort Turbuhaler
+Pulmopect
+Pulmopect Effect
+PulmoProDiff
+Pulmoterol
+Pulmozyme
+Pulnozin
+Pulnozin Junior o smaku malinowym
+PULNOZIN MUCO Junior o smaku malinowym
+PULNOZIN MUCO o smaku czarnej porzeczki
+PULNOZIN MUCO o smaku limonki
+Pulnozin o smaku czarnej porzeczki
+Pulnozin o smaku limonki
+Pulsairis
+Pulsaren 20
+Pulsatilla
+Punkamlar
+Puregon
+Purethal
+PV Jod 10%
+Pylera
+Pyralgin
+Pyralgina
+Pyralgina Ból i Gorączka
+Pyralgina MAX
+Pyralgina Plus
+Pyrazinamid Farmapol
+Pyreox
+Pyreoxing
+Pyretolek
+Pyrogenium
+Pyrosal
+Pyzchiva
+Pączki Sosny
+Płyn burowa
+Płyn Burowa Coel
+Płyn Ringera Fresenius
+Qalsody 100 mg roztwór do wstrzykiwań
+Qarziba
+Qdenga
+Qlaira
+Qsiva
+Qtern
+Quadramet
+Quadrixam
+Quecor
+Quentakehl D5
+Quetiapine Aurovitas
+Quetiapine Orion
+Quinsair
+Quofenix
+Qutenza
+Qydaxer
+Qydaxer Duo
+RABADA
+Rabipur
+Racedryl
+Racedryl Go
+Radirex
+Radirex MAX
+Radirex PLUS
+Raenom
+Ralago
+Ralik
+Raloxifene Teva
+Raltegravir Viatris
+Ramicor
+Ramidilan HCT
+Ramipril
+Ramipril + Amlodipine + Hydrochlorothiazide Adamed
+Ramipril + Bisoprolol fumarate Aristo
+Ramipril Actavis
+Ramipril Genoptim
+Ramipril Krka
+Ramipril+Bisoprolol fumarate Sandoz
+Ramizek Combi
+Ramizek Inda
+Ramizek Plus
+Ramladio
+Ramlolan
+Ramoclav
+Ramve 10 mg
+Ramve 2,5 mg
+Ramve 5 mg
+Rana Bufo
+Ranacand
+Ranexa
+Ranigast
+Ranigast Fast
+Ranigast Max
+Ranigast Pro
+Ranloc
+Ranloc Med
+Ranlosin
+Ranlosin Duo
+Ranlosin XR
+RANMET XR
+Ranofren
+Ranolazine Aurovitas
+Ranolteril
+Ranopril
+Ranozek
+Rantudil Forte
+Rantudil Retard
+Ranunculus Bulbosus
+Rapamune
+Raphacholin C
+Raphacholin Forte
+Raphacholin plus
+Raphanus Sativus Niger
+Rapidentin
+Rapilysin
+Rasagilina Synthon
+Rasagiline
+Rasagiline Accord
+Rasagiline ratiopharm
+Rasagiline Vipharm
+Rasilez
+Ratiograstim
+Ravicti
+Rawel SR
+Raxone
+Razarxo
+Re-Algin
+Reagila
+Reasec
+Rebif
+Reblozyl
+Recarbrio
+Recarcin D4
+Recarcin D6
+Recenum Baby
+Recenum Junior
+Recigar
+Recigar Active
+Recodium
+Recodium max
+Recreol
+Rectanal Enema
+Rectodelt
+Red Senes Tea
+ReFacto AF
+Refastin
+Refixia
+Regulon
+REKAMBYS
+Rekiva
+Rekovelle
+Relacon
+Relakson
+Relanium
+Relenza
+Relestat
+Relfydess
+Relinex
+Relistor
+Relpax
+Relsed
+Reltebon
+Relumo
+Relvar Ellipta
+Remicade
+Remidia
+Remifemin
+Remirta Oro
+Remodulin
+Remolexam
+Remsima
+Remurel
+Renagel
+Renazol
+Rennie Antacidum
+Rennie Extra
+Rennie Fruit
+Renvela
+Repaglinide Accord
+Repaglinide Teva
+Reparil
+Reparil Gel N
+Repatha
+Repirol SR
+Replagal
+Requip
+Requip-Modutab
+Resbud
+Reseligo
+Resolor
+Respero Myrtol
+Respifortin
+RespiriScint
+Respreeza
+Restina
+Retacrit
+Retrovir
+Retsevmo
+Retusolv
+Reumaherb
+Reumaphyt
+Reumatol
+Reumogel
+Revatio
+Revestive
+Revival
+Revival Plus
+Revlimid
+Revolade
+Rexetin
+Rexorubia
+Reyataz
+Rezdiffra
+Rezolsta
+Rezurock
+Rhapsido
+Rhesonativ
+Rhophylac 300
+Rhus Toxicodendron
+Ricinus Communis
+Ricordo
+Ridlip
+Rifamazid
+Rifampicyna TZF
+Rifamycin Adalvo
+Rigevidon
+Rilmenidine Grindeks
+Rilutek
+Riluzol PMCS
+Riluzole SUN
+Riluzole Zentiva
+Rimal
+Rimmyrah
+Ringer
+Ringer Lactate
+Rinvoq
+Risendros 35
+Risperidon Vipharm
+Risperidone Grindeks
+Risperidone Teva
+Risperon
+Rispolept
+Rispolept Consta
+Ristaben
+Ristfor
+Ristidic
+Ritonavir
+Ritonavir Accord
+Ritonavir Aurovitas
+Ritonavir Viatris
+Riulvy
+Rivahib
+Rivaldo
+Rivanol 0,1%
+Rivanolum roztwór 0,1%
+Rivanoptim
+Rivaroxaban
+Rivaroxaban Accord
+Rivaroxaban APC
+Rivaroxaban Aurovitas
+Rivaroxaban Bluefish
+Rivaroxaban Farmak
+Rivaroxaban Frous
+Rivaroxaban G.L. Pharma
+Rivaroxaban Intas
+Rivaroxaban LEK-AM
+Rivaroxaban Medical Valley
+Rivaroxaban Medreg
+Rivaroxaban OLIMP
+Rivaroxaban Olpha
+Rivaroxaban Orion
+Rivaroxaban Polpharma
+Rivaroxaban Ranbaxy
+Rivaroxaban Reddy
+Rivaroxaban STADA
+Rivaroxaban Synoptis
+Rivaroxaban Teva GmbH
+Rivaroxabanum Teva
+Rivastigmin NeuroPharma
+Rivastigmin Orion
+Rivastigmine
+Rivastigmine 1 A Pharma
+Rivastigmine Actavis
+Rivastigmine Hexal
+Rivastigmine Mylan
+Rivastigmine Sandoz
+Rivaxar
+Rivel
+Rivertaxo
+Rixacam
+Rixathon
+Riximyo
+Rixubis
+Rizegmef
+Rizmoic
+RoActemra
+Robinia Pseudo-Acacia
+Robitussin Expectorans
+Roclanda
+Rocuronium Aguettant
+Rocuronium Kabi
+Rolicyn
+Rolpryna SR
+Rolufta Ellipta
+Romazic
+Romazic Plus
+Romilast
+Ronapreve
+Ropinirole SaneXcel
+Ropodrin
+Rosamera
+Rosesolute
+Rostil
+Rostil max
+Rosucard
+Rosulip Plus
+Rosutrox
+Rosuvastatin
+Rosuvastatin + Acetylsalicylic acid Rafarm
+Rosuvastatin + Ezetimibe Biodemada
+Rosuvastatin + Ezetimibe RAFARM
+Rosuvastatin Krka
+Rosuvastatin Medical Valley
+Rosuvastatin MSN
+Rosuvastatin/Acetylsalicylic acid Teva
+Rosuvastatin/Amlodipine Teva
+Rosuvastatin/Ezetimib Zentiva
+Rosuvastatin/Ezetimibe Teva
+Roswera
+Rotarix
+RotaTeq
+Roticox
+Rovamycine
+Rowachol
+Rowatinex
+Rowiren
+Roxan
+Roxiper
+Rozacom
+Rozaduo
+Rozalin
+Rozaprost
+Rozaprost Mono
+Rozesta
+Rozetic
+Rozex
+Rozlytrek
+Roztwory do testów prowokacyjnych Allergopharma
+Roztwory do testów punktowych
+Roztwór wodny jodu
+Rub-Arom
+Rubital
+Rubital Compositum
+Rubital Forte
+Rubraca
+Ruconest
+Rukobia
+Rumex Crispus
+Rumianek fix
+Runaplax
+Runaplax + ASA
+Runrapiq
+Rupafin
+Rupafin 10 mg
+Rupaller
+Rupatadine Bluefish
+Rupatadine Genoptim
+Rupatadinum Noucor
+Rupaxa
+Rupiron
+Rupurix
+Ruta graveolens
+Rutinosal C
+Rutinoscorbin
+Rutinoscorbin Witamina C Forte
+Rutoven
+Ruxience
+Ruxolitinib MSN
+RXULTI
+Ryaltris
+Rybelsus
+Rybrevant
+Rydapt
+Ryeqo
+Ryspolit
+Rystiggo
+Rytmonorm 150
+Rytmonorm 300
+Rywanol 0,1%
+Rywaroksaban TZF
+Ryzaron
+Ryzneuta
+Ryzodeg
+Sabadilla Officinarum
+Sabal Serrulata
+Sabina
+Sabril
+Sabumalin
+Sachodent
+Sachol żel stomatologiczny
+Sacubitril + Valsartan Teva
+Sacubitril/Valsartan Gedeon Richter
+Sademlip
+Sagalix
+Sal Ems factitium
+Sal Vichy factitium
+Salaza
+Salazopyrin EN
+Salbetan
+Salbutamol Hasco
+Salbutamol WZF
+Salflumix Easyhaler
+Salicortex
+Salicylol
+Sallevia
+Salmex
+Salofalk
+Salofalk 1 g
+Salofalk 500
+Salson
+Salvacyl
+Salviasept
+Sambucus Nigra
+Sancuso
+Sandimmun Neoral
+Sandostatin
+Sandostatin LAR
+Sanguinaria Canadensis
+Sankombi D5
+Sanoflexan
+SanoHepatic
+Sanosvit Calcium
+Sanpla
+Sansik
+Santaherba
+Sanukehl Staph D6
+Sanuvis
+Sanval
+Saphnelo
+Sapoven T
+Sapropterin Dipharma
+Sarclisa
+Saridon
+Sarpin
+Sarsaparilla
+Sartesta
+Sastium
+Sativex
+Savarix
+Savene
+Saxenda
+Scaldex
+Scandivin
+Scandonest 30 mg/ml
+Scavertin
+Scemblix
+Scholl Zestaw na grzybicę paznokci
+Scopolamine butylbromide Kalceks
+Scopolan
+Scopolan compositum
+Scorbolamid
+Scorbolamid EXTRA
+Scorbolamid EXTRA Hot
+Seasonique
+Sebidin
+Sebidin Intensive
+Secale Cornutum
+Sedalia
+Sedam 3
+Sedam 6
+Sedatif PC
+Sedistress
+Sedistress Forte
+Sedomix
+Seebri Breezhaler
+Segluromet
+Segosana
+SeHCAT
+Selenium Metallicum
+Selexipag
+Selexipag Accord
+Selexipag Polpharma
+Selexipag STADA
+Selexipagum Teva
+Selgres
+Selincro
+Seltigex
+Semglee
+Senalax Extra
+Senamina
+Senamina Forte
+Senaxa PR
+Senefol
+Senes Apteo Med
+Senes fix
+SENOLEK
+Sensiva
+Sental
+Sentino
+SENTINO Forte
+Senzop
+Sephience
+Sepia Officinalis
+Septanazal dla dorosłych
+Septanazal dla dzieci
+Septanest z adrenaliną 1:100 000
+Septanest z adrenaliną 1:200 000
+Septofar Miód i Cytryna
+Septofar Mięta
+Septofar Plus
+Septogard
+Septogard Plus
+Septogard smak cytrynowy
+Septogard smak miodowo-pomarańczowy
+Septolete
+Septolete core smak imbirowy
+Septolete D
+Septolete Junior
+Septolete ultra
+Septolete ultra o smaku coli
+Septolete ultra o smaku cytryny i czarnego bzu
+Septolete ultra o smaku cytryny i miodu
+Septolete ultra o smaku eukaliptusowym
+Septosan fix
+Seractil
+Serdolect
+Seretide 125
+Seretide 250
+Seretide 50
+Seretide Dysk 100
+Seretide Dysk 250
+Seretide Dysk 500
+Serevent
+Serevent Dysk
+Sermion
+Seronil
+Seroxat
+Sertagen
+Sertralina Krka
+Sertraline
+Sertraline Medical Valley
+Sertraline Medreg
+Sertraline Zentiva
+Sertranorm
+Serynox
+Setal MR
+Setaloft 100 mg
+Setaloft 50 mg
+Setiapo
+Setinin
+Setronon
+Sevelamer carbonate Winthrop
+Sevredol
+Sewelameru węglan Synthon
+Shingrix
+Sialanar
+Sianta
+Sibilla
+Sidarso
+Sidretella 20
+Sidretella 30
+Sifrol
+Sigletic
+Signifor
+Signopam
+Sigrada
+Siklos
+Silamil
+Silandyl
+Silcontrol
+Silcontrol FC
+Silcontrol MAX
+Sildenafil
+Sildenafil Actavis
+Sildenafil Aristo
+Sildenafil Aurovitas
+Sildenafil Bluefish
+Sildenafil Espefa
+Sildenafil Farmak
+Sildenafil IBSA
+Sildenafil Medical Valley
+Sildenafil Medreg
+Sildenafil Polpharma
+Sildenafil PPH
+Sildenafil Ranbaxy
+Sildenafil ratiopharm
+Sildenafil Sandoz
+Sildenafil SaneXcel
+Sildenafil Synoptis
+Sildenafil Teva
+Sildenafil Walmark
+Sildenafil Zentiva
+Sildenafilum Promedo
+SILDEROS
+SILDEROS MAX
+Siledaren
+Siledaren Max
+Silicea
+Silimax
+Silodosin
+Silodosin Accord
+Silodosin Aurovitas
+Silodosin MSN
+Silodosin Recordati
+Silseq
+Silungo
+Simbrinza
+Simcovas
+Simet
+Simetikon Hasco
+Simlerid
+Simponi
+Simratio 10
+Simratio 20
+Simratio 40
+Simulect
+Simvacard 10
+Simvacard 20
+Simvacard 40
+Simvachol
+Simvagen 20
+Simvagen 40
+SimvaHexal 10
+SimvaHexal 20
+SimvaHexal 40
+Simvastatin Aurovitas
+Simvastatin Bluefish
+Simvasterol
+Sinaflu
+Sinazol
+Sinecod
+Singulair 10
+Singulair 4
+Singulair 5
+Sintrom
+Sinumedin
+Sinumedin Tabs
+Sinupret
+Sinupret extract
+Sinusit - Pascoe
+Sinuspax
+Sinuzolin
+Siofor 1000
+Siofor 500
+Siofor 850
+Siofor XR 1000 mg
+Siofor XR 500 mg
+Siofor XR 750 mg
+Sirdalud
+Sirdalud MR
+Sirturo
+Sirupus Pini compositus
+Sirupus Plantaginis Plantagen 12 cz Ekstraktu z Babki Lancetowatej
+Sitagliptin
+Sitagliptin + Metformin hydrochloride APC
+Sitagliptin + Metformin hydrochloride Grindeks
+Sitagliptin + Metformin hydrochloride MSN
+Sitagliptin + Metformin hydrochloride Olpha
+Sitagliptin + Metformin hydrochloride Sandoz
+Sitagliptin + Metformin hydrochloride TZF
+Sitagliptin + Metformin Medreg
+Sitagliptin +pharma
+Sitagliptin Adamed
+Sitagliptin AshCure
+Sitagliptin Aurovitas
+SITAGLIPTIN BIOTON
+Sitagliptin Medical Valley
+Sitagliptin Medreg
+Sitagliptin Olpha
+Sitagliptin Polpharma
+Sitagliptin Reddy
+Sitagliptin Sandoz
+Sitagliptin STADA
+Sitagliptin SUN
+Sitagliptin TZF
+Sitagliptin+Metformin HCL Medical Valley
+Sitagliptin/Metformin hydrochloride SUN
+Sitagliptyna/Chlorowodorek metforminy Polpharma
+Sivextro
+Sixmo
+Skilarence
+Skinatan
+Skinman Soft
+Skinoren
+Skinoren Rosacea
+Skinsept Color
+Skinsept Mucosa
+Skinsept Pur
+Skopryl Plus
+Skrzyp Fix
+Skudexa
+Skyclarys
+Skyrizi
+Slinda
+Slow-Mag
+Slow-Mag B6
+Smecta
+SmofKabiven
+SmofKabiven EF
+SmofKabiven extra Nitrogen
+SmofKabiven extra Nitrogen EF
+SmofKabiven Low Osmo Peripheral
+SmofKabiven Nutribase
+SmofKabiven Peripheral
+Snasilta
+Sobycombi
+Sobycor
+Sodium Chloride AptaPharma
+Sodium oxybate Accord
+Sodu wodorowęglan Hasco
+Softa-Man
+Softacort
+Softasept N niezabarwiony
+Softasept N zabarwiony
+Solacutan
+Solafid
+Solanum Malacoxylon
+Solcoseryl
+Solderol
+Soledum forte
+Soledum junior
+Soledum respiro
+Solian
+Solidago Virga Aurea
+Solifenacin
+Solifenacin Medreg
+Solifenacin Pharmalab
+Solifenacin SaneXcel
+Solifenacin succinate + Tamsulosin hydrochloride Adamed
+Solifenacin US Pharmacia
+Solifurin
+Solifurin pro
+Soligamma
+Solinco
+Soliris
+Solitombo
+Soloxelam
+Solpadeine
+Solpadeine Control
+Solpadeine Forte TABS
+Solpadeine Max
+Solu-Medrol
+Solutio Iodi Cum Glycerini Coel (płyn lugola)
+Solvetusan
+Somac Control
+SomaKit TOC
+Somatuline Autogel
+Somavert
+Sondelbay
+Sonlax
+Sonna Stres
+Sonol
+SonoVue
+Sonoxen
+Sonoxen FORTE
+Sonrest
+Soolantra
+Soprobec
+Sora Forte
+Sorafenib
+Sorafenib Accord
+Sorafenib G.L.
+Sorafenib Mylan
+Sorafenib Pharmascience
+Sorafenib Sandoz
+Sorafenib Stada
+Sorafenib Teva
+Sorafenib Zentiva
+Sorbifer Durules
+Soreca
+Sortis 10
+Sortis 20
+Sortis 40
+Sortis 80
+Sotahexal 160
+Sotahexal 80
+Sotalol Aurovitas
+Sotyktu
+Sovaldi
+Soyfem
+Soyfem Forte
+Spamilan
+Spasmalgon
+Spasmolina
+Spastyna
+Spastyna Max
+Spedifen 400
+Spedra
+Spersallerg
+Spevigo
+Spigelia Anthelmia
+Spikevax
+Spikevax bivalent Original/Omicron BA.1
+Spikevax bivalent Original/Omicron BA.4-5
+Spikevax JN.1
+Spikevax LP.8.1
+Spikevax XFG
+Spinraza
+Spiolto Respimat
+Spiriva
+Spiriva Respimat
+Spironol
+Spironol 100
+Spironolactone Medreg
+Spirytus Hibitanowy 0,5% ATS
+Spirytus kamforowy
+Spirytus kamforowy Medicinae
+Spirytus mrówczany
+Spirytus mrówczany GEMI
+Spirytus mrówczany Medicinae
+Spirytus salicylowy
+Spirytus salicylowy 2%
+Spirytus salicylowy 2% GEMI
+Spirytus salicylowy Aflofarm
+Spirytus salicylowy APTEO MED
+Spirytus salicylowy LGO
+Spirytus salicylowy Medicinae
+Spirytus salicylowy-Avena
+Spirytus skażony hibitanem 0,5% Amara
+Spirytus skażony hibitanem 0,5% Coel
+Spirytusowy roztwór jodu
+Spirytusowy roztwór jodu Gemi
+Spitaderm
+Spoklin
+Spongia Tosta
+Spravato
+Sprycel
+Srivasso
+Stalevo
+Staloral
+Staloral 300
+Stamaril
+Stannum Metallicum
+Staphylococcinum
+Staphysagria
+Starazolin
+Starazolin Alergia
+Starazolin Free
+Starazolin redFREE
+Staveran 120
+Staveran 40
+Staveran 80
+Stayveer
+Stediril 30
+Steglatro
+Steglujan
+Stelara
+Stepcil
+Steper nail
+Steper pro
+Steqeyma
+Steripet
+Sterko
+Sterofundin ISO
+Sticta Pulmonaria
+Stieprox
+Stilnox
+Stimuloton
+Stivarga
+Stoboclo
+Stocrin
+Stodal
+Stomezul
+Stoperan
+Stoperan FAST
+Stoperan Junior
+Stoperan S
+Storvas CRT
+Straben
+Stramonium
+Strensiq
+Strepsils Intensive
+Strepsils Intensive bez cukru pomarańczowy
+Strepsils Intensive Direct
+Strepsils Intensive o smaku miodu i eukaliptusa
+Strepsils Junior
+Strepsils na kaszel
+Strepsils Natur kaszel mokry
+Strepsils Natur kaszel suchy i chrypka
+Strepsils Natur kaszel suchy i podrażnione gardło
+Strepsils pomarańczowy z witaminą C
+Strepsils z mentolem i eukaliptusem
+Strepsils z miodem i cytryną
+Streptococcinum
+Streptomycinum TZF
+Stresolek
+Stribild
+Striverdi Respimat
+Structum
+Stygmistanon
+Stymen
+Subinit
+Sublana
+Submena
+Suboxone
+Succus Echinaceae Phytopharm
+Succus Hyperici Phytopharm
+Succus Taraxaci Phytopharm
+Succus Urticae Phytopharm
+Sudafed
+Sudafed Spray Classic
+Sudafed Spray Classic Kids
+Sudafed Spray Extra
+Sudafed Spray Extra Kids
+Sudafed Spray HA Comfort
+Sudafed Spray HA Comfort Kids
+Sudafed XyloSpray dla dzieci
+Sudafed XyloSpray HA dla dzieci
+Sugammadex
+Sugammadex Accord
+Sugammadex Adroiq
+Sugammadex Aguettant
+Sugammadex Amomed
+Sugammadex AptaPharma
+Sugammadex Aspen
+Sugammadex Baxter
+Sugammadex Delfarma
+Sugammadex Fresenius Kabi
+Sugammadex Juta
+Sugammadex Kalceks
+Sugammadex MSN
+Sugammadex Noridem
+Sugammadex Orion
+Sugammadex Ranbaxy
+Sugammadex Reddy
+Sugammadex Reig Jofre
+Sugammadex Sandoz
+Sugammadex Stada
+Sugammadex Teva
+Sugammadex Zentiva
+Suganet
+Sulfacetamidum Polpharma
+Sulfacetamidum WZF 10 % HEC
+Sulfarinol
+Sulfasalazin EN Krka
+Sulfasalazin Krka
+Sulfur
+Sulfur Iodatum
+Sulfuricum Acidum
+Suliqua
+Sulnafin
+Sulovas
+Sulphodent
+Sulpiryd Hasco
+Sulpiryd Teva
+Sultiame Desitin
+Sumamed
+Sumamed forte
+Sumamigren
+Sumamigren Control
+Sumanor
+Sumatriptan
+Sumatriptan Actavis
+Sumatriptan Medical Valley
+Sumatriptan SUN
+Sumatriptan US Pharmacia
+Sumigra 100
+Sumigra 50
+Sumilar
+Sumilar HCT
+Sunitinib
+Sunitinib Accord
+Sunitinib Bluefish
+Sunitinib Eugia
+Sunitinib G.L. Pharma
+Sunitinib Glenmark
+Sunitinib Krka
+Sunitinib Medical Valley
+Sunitinib MSN
+Sunitinib Pharmascience
+Sunitinib Ranbaxy
+Sunitinib Sandoz
+Sunitinib SaneXcel
+Sunitinib Stada
+Sunitinib Synthon
+Sunitinib Vipharm
+Sunitinib Zentiva
+Sunitynib Adamed
+Sunitynib Mylan
+Sunosi
+Supemtek Tetra
+Supliven
+Supremin
+Supremin MAX
+Suprostiv
+Suprovia
+Sustonit
+Susvimo
+Sutent
+Suvardio
+Suvardio Plus
+Suvezen Neo
+Sycrest
+Sylifar
+Sylimarol 35 mg
+Sylimarol 70 mg
+Sylimarol Plus
+Sylimarol Vita 150
+Sylimarol Vita 80
+Sylvant
+Sylvie 20
+Sylvie 30
+Symamis
+Symapamid SR
+Symasteride
+Symazide MR 30
+Symazide MR 60 mg
+Symbactin
+Symbicort
+Symbicort Turbuhaler
+Symcloza
+Symescital
+Symetlip
+Symex
+Symfaxin ER
+Symflusal
+Symformin XR
+Symglic
+Symgliptin
+Symibace
+Symkevi
+Symkinet MR
+Symla
+Symlosin SR
+Symonette
+Symphytum Officinale
+Symplisept
+Sympramol
+Symquel XR
+Symtiver
+Symtrend
+Symtuza
+Symural
+Synagis
+Syndi-35
+Synflorix
+Synjardy
+Synosept APTEO MED
+Synosept INTENSIVE APTEO MED
+Syntarpen
+Syrop prawoślazowy
+Syrop prawoślazowy Alte Forte 6 cz. korzenia prawoślazu
+Syrop prawoślazowy Althan
+Syrop prawoślazowy Medicinae
+Syrop prawoślazowy Ziołowa Tradycja
+Syrop prawoślazowy złożony
+Syrop prawoślazowy Świat Zdrowia
+Syrop sosnowy złożony Aflofarm
+Syrop tymiankowy złożony
+Syrop tymiankowy złożony GEMI
+Syrop tymiankowy złożony Medicinae
+Syrop tymiankowy złożony Ziołowa Tradycja
+Syrop z babki lancetowatej i jeżówki Ziołowa Tradycja
+Syrop z babki lancetowatej Ziołowa Tradycja
+Syrop z cebuli Ziołowa Tradycja
+Syrop z dziewanny Ziołowa Tradycja
+Syrop z lipy, bzu czarnego, wierzby i dziewanny Ziołowa Tradycja
+Syrop z sosny i kopru włoskiego Ziołowa Tradycja
+Syrop z sulfogwajakolem
+Systen 50
+Systen Conti
+Systen Sequi
+Sytagliptyna + Metforminy chlorowodorek Reddy
+Sytena
+Sytena Plus
+Szałwia Fix
+Szczepionka przeciwgruźlicza BCG 10
+Szczepionka tężcowa adsorbowana (T)
+Szyszka Chmielu
+Tabacum
+Tabagine
+Tabcin Trend
+Tabex
+Tabletki nasercowe Herbapol Wrocław
+Tabletki przeciw niestrawności Labofarm
+Tabletki tonizujące Labofarm
+Tabletki uspokajające Labofarm
+Tabletki z czosnku Labofarm
+Tacforius
+TachoSil
+Tachyben
+Taclar
+Taconal
+Tacrolimus Dermapharm
+Tacrolimus STADA
+Tacrolimusum Delfarma
+Tadacontrol
+Tadalafil
+Tadalafil Adamed
+Tadalafil APTEO MED
+Tadalafil Aristo
+Tadalafil Aurovitas
+Tadalafil Belupo
+Tadalafil Bluescience
+Tadalafil Durofil
+Tadalafil Egis
+Tadalafil Fortis
+Tadalafil Inventum
+Tadalafil Maxigra
+TADALAFIL MAXON
+Tadalafil Medreg
+Tadalafil MENSIL
+Tadalafil MENSIL MED
+Tadalafil Mylan
+Tadalafil PMCS
+Tadalafil Polpharma
+Tadalafil Sandoz
+Tadalafil SUN
+Tadalafil Teva
+Tadalafil Zentiva
+Tadamen
+Tadamen MED
+Tadaxin
+Tadilecto
+Tadomon
+Tafen Nasal
+Tafen Nasal 32 mcg
+Tafen Nasal 64 mcg
+Tafinlar
+Taflotan
+Taflotan Multi
+Tagant
+Tagrisso
+Takhzyro
+Taltz
+Talvey
+Talvosilen Forte
+Talyrex
+Talzenna
+Tamiflu
+Tamiron
+TamisPRAS
+TamisPras Auro
+TamisPras DUO
+Tamivil
+Tamoptim
+Tamoxifen Sandoz
+Tamoxifen-Ebewe 10
+Tamoxifen-Egis
+Tamsiger
+Tamsudil
+Tamsugen 0,4mg, kapsułki o zmodyfikowanym uwalnianiu, twarde
+Tamsulosin
+Tamsulosin Aristo
+Tamsulosin Aurovitas
+Tamsulosin Medical Valley
+Tamsulosin Medreg
+Tamsulosin Pharmalab
+Tamsunorm Combi
+Tamur
+Tanakan
+Tanatril
+Taninal
+Tantum Rosa
+Tantum Verde
+Tantum Verde Duo
+Tantum Verde Forte
+Tantum Verde Smak cytrynowy
+Tantum Verde Smak eukaliptusowy
+Tantum Verde Smak miodowo-pomarańczowy
+Tantum Verde Smak miętowy
+Tanyz
+Tanyz ERAS
+Tapamol
+Taptiqom
+Taptiqom Multi
+Tarcefandol
+Tarceva
+Tardyferon
+Tardyferon Fol
+Tardyferon-Fol
+Tardysol
+Tardysol Baby
+Tarentula Cubensis
+Tarentula Hispana
+Tarfazolin
+Targin
+Targretin
+Tarivid 200
+Tarnaltem
+Taromentin
+Taromentin ES
+Tarsime
+Tartriakson
+Tasigna
+Tasmar
+Tavlesse
+Taxotere
+Tdap Szczepionka
+Tears Naturale II
+Tecartus
+Tecentriq
+Tecfidera
+TECVAYLI
+Teenia
+Tegretol
+Tegretol CR 200
+Tegretol CR 400
+Tegsedi
+Teizeild
+TEKCIS
+Telam
+Teldipin
+Telexer
+Telfast 30
+Telfexo 120 mg
+Telfexo 180 mg
+Telmabax
+Telmisartan
+Telmisartan + HCT Genoptim
+Telmisartan Actavis
+Telmisartan Amarox
+Telmisartan Aurovitas
+Telmisartan Bluefish
+Telmisartan EGIS
+Telmisartan Genoptim
+Telmisartan HCT EGIS
+Telmisartan Medical Valley
+Telmisartan Orion
+Telmisartan Viatris
+Telmisartan/hydrochlorothiazide EGIS
+Telmisartan/Hydrochlorothiazide Krka
+Telmix
+Telmix Plus
+Telmizek
+Telmizek HCT
+Telzir
+Temodal
+Temomedac
+Temozolomid Devatis
+Temozolomide
+Temozolomide Accord
+Temozolomide Fair-Med
+Temozolomide Glenmark
+Temozolomide Sun
+Temozolomide Teva
+Tenaxum
+Tenkasi
+Tenofovir
+Tenofovir disoproxil Accord
+Tenofovir disoproxil Accordpharma
+Tenofovir disoproxil Aurovitas
+Tenofovir disoproxil Viatris
+Tenofovir disoproxil Zentiva
+Tenofovir Polpharma
+Tenofovir Zentiva
+Tenox
+Tensart
+Tensart HCT
+Tensyopar
+Tentin
+Tepadina
+Tepezza
+Tepkinly
+Terbiderm
+Terbilum
+Terbinafina Ziaja
+Terebinthina
+TEREBYO
+Teriflunomid Adamed
+Teriflunomide
+Teriflunomide +pharma
+Teriflunomide Accord
+Teriflunomide Aurovitas
+Teriflunomide G.L. Pharma
+Teriflunomide Glenmark
+Teriflunomide Medical Valley
+Teriflunomide MSN
+Teriflunomide Neuraxpharm
+Teriflunomide Pharmathen
+Teriflunomide Ranbaxy
+Teriflunomide Teva
+Teriflunomide Vipharm
+Teriflunomide Zentiva
+Teriparatide SUN
+Terlipressini acetas EVER Pharma
+Terrosa
+Tersilat
+Tertens-AM
+Tertensif Bi-Kombi
+Tertensif Kombi
+Tertensif SR
+Teseda
+Teslor
+Testavan
+Testosterone
+Testosterone enantate EVER Pharma
+Testosterone Undecanoate Besins
+Testosterone Undecanoate EVER Pharma
+Testosteronum prolongatum Jelfa
+Tetana
+Tetana Pro
+Tetmodis
+Tetracyclinum
+Tetracyclinum TZF
+Tetralysal
+Tetraxim
+Teucrium Marum
+Tevagrastim
+Tevimbra
+Texibax
+Tezeo
+Tezeo HCT
+Tezspire
+TFX
+Thalidomide Accord
+Thalidomide BMS
+Theospirex
+Theospirex retard
+Theospirex retard 300 mg
+Theraflu ExtraGRIP
+Theraflu Grip Miód i Cytryna
+Theraflu Grip Owoce Leśne
+Theraflu MAX GRIP
+Theraflu Total Grip
+Theraflu Zatoki
+Theralugand
+Thiamine Kabi
+Thiocodin
+Thioctic acid Delfarma
+Thioctic acid Farmak
+Thioctic Acid Medreg
+Thioctic acid Zentiva
+Thiogamma
+Thiogamma Turbo-Set
+Thiotepa
+Thiotepa Fresenius Kabi
+Thiotepa MSN
+Thiotepa Riemser
+Thorens
+Thromboreductin
+Thuya Occidentalis
+Thymuline
+Thyrogen
+Thyrosan
+Thyrozol
+Tialera
+Tialorid
+Tialorid mite
+Tianesal
+Tiaprid PMCS
+Tiapridal
+Tiavella
+Tiavella forte
+Tibelia
+Tibolone Aristo
+Tibumoca
+Ticagrelor
+Ticagrelor Accord
+Ticagrelor Aristo
+Ticagrelor Aurovitas
+Ticagrelor Bluefish
+Ticagrelor Farmak
+Ticagrelor Holsten
+Ticagrelor Liconsa
+Ticagrelor Medical Valley
+Ticagrelor Olpha
+Ticagrelor Ranbaxy
+Ticagrelor Reddy
+Ticagrelor Teva
+Ticatrom
+Tifay
+Tigecycline
+Tigecycline Accord
+Tigecycline Fresenius Kabi
+Tigecycline Norameda
+Tigecycline TZF
+Tigecycline Viatris
+Tigrix
+Tikozek
+Tilaprox
+Tilobrastil
+Timo-COMOD 0,5 %
+TIMOHEP
+Timohep forte
+Timoptic 0,5%
+Tinctura Calendulae Phytopharm
+Tinctura Crataegi Herbapol w Krakowie SA
+Tinctura Ginkgo Bilobae Herbapol w Krakowie SA
+Tinctura Ginkgo bilobae Phytopharm
+Tinctura Hyperici Herbpol w Krakowie SA
+Tinctura Salviae Herbapol w Krakowie SA
+Tinctura Salviae Phytopharm
+Tingapla
+Tinidazolum Polpharma
+Tinqasit
+Tiobro
+Tiocolis
+Tiorfan
+Tiotropium Elpen
+Tipifree
+Tipifree Combi
+Tirosint Sol
+Tiscard
+Tisercin
+Titlodine
+Tivicay
+TIVLEMAQ
+Tixteller
+Tizagelan
+Tizanor
+Tlenek azotu Messer
+Tobradex
+Tobramycin Via pharma
+Tobramycyna SUN
+Tobrex
+Tobrosopt 0,3 %
+Tobrosopt-DEX
+Tokovit A + E
+Tokovit E 100
+Tokovit E 200
+Tokovit E 400
+Tolak
+Tolperis VP
+Tolperison NeuroPharma
+Tolucombi
+Tolura
+Tolurindo
+Tolutris
+Tolvaptan Sandoz
+Tolvaptan STADA
+Tolzurin
+Tonicard
+TONSILLOPAS
+Topamax
+Topiramate Aurovitas
+Topotecan Hospira
+Toptelmi
+Toptelmi HCT
+Toradiur
+Toralis
+Toramat
+Toramide
+Torecan
+Torendo Q-Tab 1 mg
+Torendo Q-Tab 2 mg
+Torisel
+Tormazol
+Tormentalum
+Tormentiol
+Tormexal forte
+Torsemed
+Torvacard
+Torvacard 10
+Torvacard 20
+Torvacard 40
+Torvacard neo
+Torvalipin
+Torvazin Plus
+Toselix forte
+Tosmova
+Totylem
+Toujeo
+Toviaz
+Trabectedin Accord
+Trabectedin EVER PHARMA
+Trabumag
+Trachisan 8 mg
+Tracleer
+Tractiva
+Tractocile
+Trajenta
+Tramadol
+Tramadol + Paracetamol Medreg
+Tramadol Aurobindo
+Tramadol Aurovitas
+Tramadol Hydrochloride + Paracetamol Brillpharma
+Tramadol Kalceks
+Tramadol Krka
+Tramadol Synteza
+Tramadol Vitabalans
+Tramal
+Tramal Retard 100
+Tramal Retard 150
+Tramal Retard 200
+Tramal Retard 50
+Tramapar
+Tran Hasco
+Tranexamic acid Accord
+Tranexamic acid Delfarma
+Tranexamic Acid Eugia
+Tranexamic acid Neupharm
+Tranexamic Acid Polpharma
+Tranexamic acid Sunho
+Tranexamic acid Swiss2Care
+Tranexamic Acid Tillomed
+Translarna
+Transtec 35 mcg/h
+Transtec 52,5 mcg/h
+Transtec 70 µg/h
+Tranxene
+Tranxene 20
+Traumeel S
+Traumon
+Traumuscol
+Travatan
+Travisto RefluControl
+Travocort
+Travogen
+Travoprost + Timolol Medical Valley
+Travoprost Genoptim
+Travoprost+Timolol Genoptim
+Trazimera
+Trazodone Neuraxpharm
+Trecondi
+Treftenin
+Trelegy Ellipta
+Trelema
+Tremfya
+Treosulfan Tillomed
+Treprostinil Reddy
+Treprostinil Tillomed
+Trepulmix
+Tresiba
+Tresuvi
+Trevicta
+Trexan Neo
+Triacyt MR
+Tribiotic
+Tribux
+Tribux Bio
+Tribux forte
+Triderm
+Trifas 10
+Trifas 20
+Trifas 200
+Trifas COR
+Triglyva
+Trikolon
+Trikolon Forte
+Trilac
+Trileptal
+Trimbow
+Trimeductan MR
+Trimesan
+Trioxal
+Triplixam
+Triquilar
+Trisenox
+Trisequens
+Tritace 10
+Tritace 2,5
+Tritace 2,5 comb
+Tritace 5
+Tritace 5 comb
+Trittico CR
+Trittico XR
+Triumeq
+Triveram
+Trixeo Aerosphere
+Trizivir
+Trodelvy
+Trombex
+Tropicamidum WZF 0,5%
+Tropicamidum WZF 1%
+Trosicam
+Troxerutin CHEMA
+Troxerutin Synteza
+Troxescorbin
+TRUE Test 36
+Trulicity
+Trumenba
+Trund
+Truqap
+Trusopt
+Trustar
+Truvada
+Truvelog Mix 30
+Truxima
+Trymigan
+Tuberculin PPD RT23 AJV
+Tuberculinum
+TUKYSA
+Tulip
+Tulip 40 mg
+Tulip 80 mg
+Tulip Combo
+Tullex
+Tussal Antitussicum
+Tussal Expectorans
+Tussi Drill
+Tussicalin
+Tussidex
+Tussidex mite
+Tussifortin
+Tussipect
+Tuxanuva
+TUXERDIV
+Tuzulby
+Twilev
+Twinpros
+Twinrix Adult
+Twinrix Paediatric
+Twynsta
+Ty-Szczepionka durowa
+Tyenne
+Tygacil
+Tymsal-spray
+Typhim Vi
+Tyruko
+Tysabri
+TyT - Szczepionka durowo-tężcowa
+Tyverb
+Ubistesin
+Ubistesin Forte
+Ubretid
+Ucedane
+Ugramel
+Ulcamed
+Uldiulan
+Ulgix Laxi
+Ulipristal Aristo
+Ultibro Breezhaler
+Ultomiris
+Ultop
+Ultracod
+Ultrafastin
+Ultrapiryna
+Ultrapiryna Fast
+Ultrapiryna Fast C
+Ultrapiryna Forte
+Ultrapiryna Plus
+Ultravist 300
+Ultravist 370
+Uman albumin 20% kedrion
+Uman Big
+Undofen Amorolfina
+Undofen Max
+Undofen Max Spray
+Unguentum Neomycini
+Unguentum undecylenicum
+Uniben
+Uniben smak cytrynowy
+Uniben smak miętowy
+Unidox Solutab
+Unisol
+Unituss
+Unituss Junior
+Uplizna
+Uprox
+Uprox XR
+Upsarin C
+Uptravi
+Uralex
+Urapidil Kalceks
+Urarthone
+Urimper
+Uro-Vaxom
+Urocare
+Uroflow 1
+Uroflow 2
+Uroflow SR
+Urofort
+uroFuraginum
+uroFuraginum Max
+Uromitexan
+Uronezyr
+Uronorm
+Urorec
+Urosal
+Urosan fix
+Urosept
+Urostad 0,4 mg kapsułka o zmodyfikowanym uwalnianiu, twarda
+Urotrim
+Ursocam
+Ursofalk
+Ursopol
+Ursoxyn
+Urtica Urens
+Urtix
+Utilin "S" D4
+Utilin "S" D6
+Utilin D4
+Utilin D6
+Utrogestan
+Uzpruvo
+V-Ga68
+V-NaF
+V-PET
+Vabinxo
+Vaborem
+Vabysmo
+Vaciclor 1000 mg
+Vaciclor 500 mg
+Vagical
+Vagifem
+Vagirux
+Vagosan
+Valarox
+Valcyte
+Valdispert Stres
+Valdix Forte
+Valdix Noc
+Valdocef
+Valdoxan
+Valeriana Officinalis
+Valerin
+Valerin max
+Valerin ultramax
+Valhit
+Validol
+Valimar
+Valinger
+Valinger Forte
+Valinger Med
+Valkubit
+ValproLEK 300
+ValproLEK 500
+Valsacor 160 mg tabletki powlekane
+Valsacor 320 mg tabletki powlekane
+Valsacor 80 mg tabletki powlekane
+Valsartan
+Valsartan + hydrochlorothiazide Krka
+Valsartan HCT Fair-Med
+Valsartan Medical Valley
+Valsartan Reddy
+Valtap
+Valtap HCT
+Valtricom
+Valuherb
+Valused
+Valused Noc
+Valused Noc Plus
+Valzek
+Vanatex
+Vanatex HCT
+Vanflyta
+Vaniqa
+Vaqta 25
+Vaqta 50
+Vardenafil Holsten
+Varel
+Varenelle
+Varesta
+Vargatef
+Variderm
+Varilrix
+VARIVAX
+Vasilip
+VasoKINOX
+Vastan
+Vaxchora
+Vaxigrip
+VaxigripTetra
+Vaxneuvance
+VaxRabeo
+Vazkepa
+Vectibix
+Vedrop
+Vegzelma
+Veinofytil
+Veklury
+Velaxin ER 150 mg
+Velaxin ER 37,5 mg
+Velaxin ER 75 mg
+Velbienne mini
+Velcade
+Velenta
+Veletri
+Vellofent
+Velmetia
+Veloxsol
+Veltassa
+Vemonis Intense
+Vemonis Ultra
+Venclyxto
+Vendal retard
+Venescin
+Venescin forte
+Venlafaxine
+Venlafaxine Actavis
+Venlafaxine Aurovitas
+Venlafaxine Bluefish XL
+Venlafaxine Teva
+Venlectine
+Venoforton
+Venogel
+Venolan
+Venolyte
+Venomenhal
+Venoruton forte
+Venoruton Gel
+Venotrex
+Ventavis
+Ventazol
+Ventolin
+Ventolin Dysk
+Veoza
+Veral
+Veratrum Album
+VerdinLEK
+Verdye
+Veregen
+Veriflo
+Vermox
+Verorab
+Verospiron
+Verpyllo
+Verpyllo Dimetiskin
+Verquvo
+Verrucutan
+Verrumal
+Versatis
+Verticontrol
+Vertigoheel
+Vertisan 24
+Vertix
+Verzenios
+Vesanoid
+Vesarco
+Vesicare
+Vesicare 10 mg
+Vesicare 5 mg
+Vesisol
+Vesoligo
+Vesoxx
+Vessel due F
+Vestibo
+Vetira
+VEYVONDI
+Vfend
+Vgenfli
+Viagra
+Viagra Connect
+Viagra Connect Max
+Viantan
+Viavardis
+Vibin
+Vibin mini
+Viburcol Compositum
+Vicebrol
+Vicebrol Bio
+Vicebrol Forte
+VICI
+Vicks AntiGrip Complex
+Vicks Antigrip Dzień i Noc
+Vicks Antigrip Max
+Vicks Antigrip Zatoki i Katar
+Vicks MedDex o smaku miodu na kaszel suchy
+Vicks Sinex Aloes i Eukaliptus
+Vicks VapoRub
+Victoza
+Vidaza
+Vidisic
+Vidotin
+VidPrevtyn Beta
+Viekirax
+Vigalex Bio
+Vigalex Forte
+Vigalex Max
+Vigalex Max Caps
+Vigalex Optima
+Vigalex Rapid
+Vigamox
+Vigantol
+Vigantol D3 1000 IU
+Vigantol D3 500 IU
+Vigantoletten 1000
+Vigantolvit 4000 IU
+Viglita
+Vilantrin
+Vildagliptin + Metformin hydrochloride +pharma
+Vildagliptin Olpha
+Vilpin
+Vilpin Combi
+Vimetso
+Vimizim
+Vimkunya
+Vimpat
+Vincetan
+Vincetan Forte
+Vincristine Teva
+Vines
+Vinorelbine
+Vinorelbine Accord
+Vinorelbine medac
+Vinorelbine Zentiva
+Vinpocetine Espefa
+Vinpocetine Espefa Forte
+VinpoHasco
+Vinpoton
+Vinpoven
+Vinpoven Forte
+Vipera Redi
+Vipidia
+Viprosal B
+Viramune
+Viread
+Viregyt-K
+Virendan
+Virgan 1,5 mg/g żel do oczu
+Viru-Pos
+Virumed
+Virumed Junior
+Viruzine Forte
+Visanne
+Viscum Album
+Viseltam
+Visine Classic
+Visine Comfort
+VisioFlox
+Visipaque
+Vistabel
+Visudyne
+Vita Buerlecithin
+Vita-Gem C
+Vitacon
+Vitamin B12 Olimp
+Vitamin C Zentiva
+Vitamin D3 Krka
+Vitamina C Synteza
+Vitaminum A + D3 Medana
+Vitaminum A + E Hasco
+Vitaminum A + E Medana
+Vitaminum A + E Synteza
+Vitaminum A 12000 + E 70 Hasco
+Vitaminum A 2000 + D3 400 Hasco
+Vitaminum A Hasco
+Vitaminum A Medana
+Vitaminum B compositum
+Vitaminum B1 + B6 + B12 G.L. Pharma
+Vitaminum B1 Richter
+Vitaminum B1+B6 G.L. Pharma
+Vitaminum B12 Energamma
+Vitaminum B12 WZF
+Vitaminum B12-SF
+Vitaminum B2 Teva
+Vitaminum B6 Teva
+Vitaminum C Neupharm
+Vitaminum C Swiss2Care
+Vitaminum C Teva
+Vitaminum D3 MAX APTEO MED
+Vitaminum E 400 mg Hasco
+Vitaminum E Hasco
+Vitaminum E Medana
+Vitaminum E Synteza
+Vitaminum PP 200 mg
+Vitaminum PP 50 mg Polfarmex
+Vitrakvi
+Vitreolent
+Vivace 10 mg
+Vivace 2,5 mg
+Vivace 5 mg
+Vivacor
+Vivaston
+Vividrin
+Vivotif
+VIXARGIO
+Vixpo
+Vizamyl
+Vizarsin
+Vizibim
+Vizidor
+Vizidor Duo
+Vizilatan
+Vizilatan Duo
+Vizimaco
+Vizimpro
+Vizitrav
+Vocabria
+Vocaflam
+Vocaflam smak pomarańczowy bez cukru
+Vokanamet
+Volibris
+Voltaren
+Voltaren Acti
+Voltaren Acti Forte
+Voltaren Emulgel
+Voltaren Emulgel 1%
+Voltaren Express
+Voltaren Express Forte
+Voltaren Forte
+Voltaren MAX
+Voltaren Sport
+Voltaren SR 100
+Voltaren SR 75
+Volulyte 6%
+Voluven 10%
+Vomitusheel
+Voncento
+Voquily
+Voriconazol Adamed
+Voriconazol Polpharma
+Voriconazole
+Voriconazole Accord
+Voriconazole Accordpharma
+Voriconazole Amarox
+Voriconazole Fosun Pharma
+Voriconazole Genoptim
+Voriconazole hameln
+Voriconazole Hikma
+Voriconazole Sandoz
+Voriconazole SaneXcel
+Vortioxetine
+Vortioxetine Aristo
+Vortioxetine G.L. Pharma
+Vortioxetine Stada
+Vortioxetine Viatris Pharma
+Vosevi
+Votrient
+Votubia
+Voxifen Intensive
+Voxpax
+Voxsill smak cytrynowy bez cukru
+Voxsill smak miodowo-cytrynowy
+Voxsill smak truskawkowy bez cukru
+Voydeya
+Voziberin
+Vpriv
+Vratizolin
+Vueway
+Vumerity
+Vydura
+Vyepti
+Vyloy
+Vyndaqel
+Vyselik
+Vyvgart
+Vyxeos liposomal
+Wainzua
+Wakix
+Walsartan Krka
+Wamlox
+Warfin
+Wasedoc
+Wegovy
+Wegovy 0,25 mg FlexTouch
+Wegovy 0,5 mg FlexTouch
+Wegovy 1 mg FlexTouch
+Wegovy 1,5 mg tabletki
+Wegovy 1,7 mg FlexTouch
+Wegovy 2,4 mg FlexTouch
+Wegovy 25 mg tabletki
+Wegovy 4 mg tabletki
+Wegovy 9 mg tabletki
+Welbox
+Welireg
+Wellbutrin XR
+Widat
+Wilate 1000
+Wilate 500
+Wilzin
+Winlevi
+Winrevair
+Woda do wstrzykiwań CSL Behring
+Woda do wstrzykiwań Fresenius
+Woda utleniona
+Woda utleniona 3%
+Woda utleniona APTEO MED
+Woda utleniona Gemi
+Woda utleniona Medicinae
+Woda utleniona Prolab
+Wodoru nadtlenek 3%
+Wodoru nadtlenek 3% "Laboratorium Galenowe Olsztyn"
+Wynzora
+Wyost
+Węgiel leczniczy (Norit)
+Węgiel leczniczy Microfarm
+Węgiel leczniczy VP
+X-Systo
+XABOPLAX
+Xadago
+Xalacom
+Xalatan
+Xaleba
+Xalkori
+Xalofree
+Xalofree Combi
+Xaloptic
+Xaloptic Combi
+Xaloptic Free
+Xanax
+Xanax SR
+Xanderla
+Xanderla LA
+Xanirva
+Xarelto
+Xartan
+Xbryk
+Xedine HA
+Xedine HA dla dzieci
+Xedine Ipra MAX
+Xefo Rapid
+Xelevia
+Xeljanz
+Xeloda
+Xembify
+Xenical
+Xenna
+Xenna Extra Comfort
+Xenpozyme
+Xeomin
+Xeplion
+Xerava
+Xerdoxo
+Xermelo
+Xetanor 20 mg
+Xevoben
+Xevoben XR
+Xevudy
+Xgeva
+Xifaxan
+Xifaxan 400 mg
+Xifia
+Xiflodrop
+Xigduo
+Xiltess
+Ximaract
+Ximluci
+Ximve
+Xirect
+Xirect Forte
+Xirobud
+Xofigo
+Xofluza
+Xolair
+Xonvea
+Xorimax 250
+Xorimax 500
+Xorox
+Xoruten
+Xospata
+Xtandi
+Xuvelex XR
+Xydalba
+Xylo-Pantenol
+Xylo-Pantenol Kids
+Xylodex 0,05% regeneracja
+Xylodont 2%
+Xylodont 2% z adrenaliną 1:100.000
+Xylodont 2% z adrenaliną 1:50.000
+Xylodont 2% z adrenaliną 1:80.000
+Xylogel 0,1%
+Xylogel dla dzieci
+Xylometazolin
+Xylometazolin + Dexpanthenol WZF
+Xylometazolin APTEO MED
+Xylometazolin Fortis
+Xylometazolin Teva
+Xylometazolin Vibrocil
+Xylometazolin VP
+Xylometazolin WZF 0,05%
+Xylometazolin WZF 0,1%
+Xylometazoline + Dexpanthenol Teva
+Xylometazoline + Dexpanthenol Teva Kids
+Xylonaris
+Xylopronal
+Xylorin
+Xylorin Protect
+Xyvelam
+Xyzal
+Xyzal 0,5 mg/ml roztwór doustny
+Xyzal Allergy
+Yanimo Respimat
+Yapnep
+Yarisen
+Yasmin
+Yasminelle
+Yasnal
+Yasnal Q-Tab
+Yaz
+Yellox
+Yentreve
+Yervoy
+Yesafili
+Yescarta
+Yesintek
+Ylpio
+Yndivan
+Yomekray
+Yondelis
+Yorvipath
+Yselty
+Yuflyma
+Yverfast
+Zabak
+Zadenvi
+Zafiron
+Zafrilla
+Zahron
+Zahron ASA
+Zahron Combi
+Zahron Trio
+Zalanzo
+Zalasta
+Zaldiar
+Zaldiar Effervescent
+Zaltrap
+Zamidine
+Zamur 250
+Zamur 500
+Zanacodar
+Zanacodar Combi
+Zaranta
+Zarixa
+Zarzio
+Zassida
+Zasterid
+Zatotabs
+Zatoxin Fast
+Zavesca
+Zavicefta
+Zdrój
+Zedilarf
+Zeffix
+ZEGLUXEN
+Zejula
+Zelboraf
+Zelefion
+Zelinared
+Zenaro
+Zenmem
+Zenofor
+Zenofor SR
+Zentasta
+Zentel
+Zepatier
+Zeposia
+Zepzelca
+Zerbaxa
+Zercepac
+Zerlinda
+Zessly
+Zevalin
+Zevesin
+Zgaginstop Antacidum
+Ziagen
+Zibor
+Zidenac
+Ziele Bukwicy
+Ziele Drapacza lekarskiego
+Ziele Dziurawca
+Ziele Fiołka trójbarwnego
+Ziele Krwawnika
+Ziele Macierzanki
+Ziele Nawłoci
+ZIELE NAWŁOCI POSPOLITEJ
+Ziele Nostrzyka
+Ziele Piołunu
+Ziele Pięciornika gęsiego
+Ziele Przywrotnika
+Ziele Rdestu ostrogorzkiego
+Ziele Rdestu ptasiego
+Ziele Rzepiku
+Ziele Serdecznika
+Ziele Skrzypu
+Ziele Tasznika
+Ziele Tymianku
+Ziele Tysiącznika
+Ziele Wierzbownicy
+Ziele Świetlika
+Ziextenzo
+Zilbrysq
+Zinacef
+Zincas
+Zincas forte
+Zincteral
+Zincum Metallicum
+Zincum Valerianicum
+Zineryt
+Zinforo
+Zinkorot
+Zinnat
+Zinoxx
+Zinplava
+Zioła do płukania gardła
+Zioła do zmniejszania nadwagi
+Zioła metaboliczne
+Zioła moczopędne
+Zioła poprawiające trawienie
+Zioła przeciwbiegunkowe
+Zioła przeciwgorączkowe
+Zioła przeciwkaszlowe
+Zioła przeciwreumatyczne
+Zioła przeczyszczające
+Zioła uspokajające
+Zioła ułatwiające gojenie ran
+Zioła wykrztuśne
+Zioła wzmagające trawienie
+Zioła żółciopędne
+Zirabev
+Zirid
+Zivafert
+Znamię kukurydzy
+Zocor 10
+Zocor 20
+Zocor 40
+Zocor 80
+Zodgane
+Zoely
+Zofenil 30
+Zofenil 7,5
+Zofenil Plus
+Zofran
+Zofran Zydis
+Zoftaro
+Zoladex
+Zoladex LA
+Zolafren
+Zolafren-Swift
+Zolaxa
+Zolaxa Rapid
+Zoledronic Acid Accord
+Zoledronic Acid Actavis
+Zoledronic acid Fresenius Kabi
+Zoledronic Acid Hospira
+Zoledronic acid medac
+Zoledronic Acid Mylan
+Zoledronic Acid Noridem
+Zoledronic Acid Teva
+Zolgensma
+Zolmiles
+Zolmitriptan BIJON
+Zoloft
+Zolpic
+Zolpidem Genoptim
+Zolpidem Vitabalans
+ZolpiGen
+Zolsana
+ZOLSKETIL pegylated liposomal
+Zometa
+Zomikos
+Zomiren
+Zomiren SR
+Zonisamidum Neuraxpharm
+Zopiclone Grindeks
+Zopitin 7,5 mg tabletki powlekane
+Zopridoxin
+Zotral
+Zovirax Duo
+Zovirax Intensive
+Zoxin-med
+Zoxon 1
+Zoxon 2
+Zoxon 4
+Zulbex
+Zvogra
+Zyclara
+Zydelig
+Zyfoqam
+Zykadia
+Zylena
+Zyllt
+Zynlonta
+Zyntax
+Zypadhera
+Zyprexa
+Zyprexa Velotab
+Zypsila
+Zyrtec
+Zyrtec UCB
+Zytiga
+Zyvoxid
+Zyx
+ZYX Bio
+Świetlik fix
