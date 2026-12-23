@@ -1,4 +1,452 @@
 {
   "@@locale": "en",
-  "appTitle": "Household Monitor"
+  "appTitle": "Household Monitor",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "add": "Add",
+  "undo": "Undo",
+  "close": "Close",
+  "change": "Change",
+  "required": "Required",
+  "somethingWrong": "Something went wrong",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "tomorrow": "Tomorrow",
+  "backToToday": "Back to today",
+  "previousDay": "Previous day",
+  "nextDay": "Next day",
+  "layoutEveryone": "Everyone",
+  "layoutOnePerson": "One person",
+  "people": "People",
+  "measurements": "Measurements",
+  "medicineBank": "Medicine bank",
+  "settings": "Settings",
+  "more": "More",
+  "moreFor": "More: {name}",
+  "@moreFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "morning": "Morning",
+  "midday": "Midday",
+  "evening": "Evening",
+  "onDemand": "When needed",
+  "otherRecords": "Other records",
+  "takeAllMorning": "Take all: morning",
+  "takeAllMidday": "Take all: midday",
+  "takeAllEvening": "Take all: evening",
+  "markTaken": "Mark as taken: {name}",
+  "@markTaken": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "undoFor": "Undo: {name}",
+  "@undoFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "take": "Take",
+  "skip": "Skip",
+  "changeDose": "Change dose or time",
+  "taken": "Taken",
+  "skipped": "Skipped",
+  "overdue": "Overdue",
+  "takenAt": "Taken {time}",
+  "@takenAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "byPerson": "by {name}",
+  "@byPerson": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recordedTwice": "Recorded twice. It may have been taken twice.",
+  "recorded": "Recorded: {name}",
+  "@recorded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recordedMany": "{count, plural, one{Recorded {count} dose} other{Recorded {count} doses}}",
+  "@recordedMany": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "give": "Give",
+  "lastGiven": "Last: {ago} ({time})",
+  "@lastGiven": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notGivenRecently": "Not taken in the last 14 days",
+  "agoMinutes": "{minutes} min ago",
+  "@agoMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "agoHours": "{hours} h {minutes} min ago",
+  "@agoHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "agoDays": "{count, plural, one{{count} day ago} other{{count} days ago}}",
+  "@agoDays": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "warnTooSoon": "Too soon. Your limit allows the next dose from {time}.",
+  "@warnTooSoon": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "warnLimit": "Daily limit reached. Your limit allows the next dose from {time}.",
+  "@warnLimit": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "recordAnyway": "Record anyway",
+  "amount": "Amount",
+  "unit": "Unit",
+  "amountInvalid": "Use a number such as 2, 0.5 or 1/2",
+  "time": "Time",
+  "timeInFuture": "This time has not come yet",
+  "givenBy": "Given by",
+  "note": "Note",
+  "status": "Status",
+  "noPeople": "Add the people in your household to start.",
+  "addPerson": "Add person",
+  "nothingPlanned": "Nothing planned",
+  "allDone": "All done",
+  "progress": "{done} of {total}",
+  "@progress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "name": "Name",
+  "birthDate": "Birth date (optional)",
+  "sex": "Sex (optional)",
+  "female": "Female",
+  "male": "Male",
+  "notSet": "Not set",
+  "bodyInfoHelp": "Only used to decide whether adult BMI and waist-to-hip categories apply.",
+  "editPerson": "Edit person",
+  "deletePerson": "Delete {name}?",
+  "@deletePerson": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deletePersonBody": "This also deletes their plans, dose history and measurements.",
+  "plans": "Medicines and supplements",
+  "addPlan": "Add medicine",
+  "editPlan": "Edit plan",
+  "deletePlan": "Remove this plan?",
+  "deletePlanBody": "What was already recorded stays in the history.",
+  "medicine": "Medicine",
+  "supplement": "Supplement",
+  "medicineName": "Medicine name",
+  "addMedicine": "New medicine or supplement",
+  "editMedicine": "Edit medicine",
+  "chooseMedicine": "Choose from the bank",
+  "bankEmpty": "The bank is empty. Add a medicine or supplement, then link it to people.",
+  "deleteMedicine": "Delete {name}?",
+  "@deleteMedicine": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteMedicineBody": "It is also removed from everyone’s plans. History stays.",
+  "defaultDose": "Usual dose",
+  "defaultDoseHelp": "Suggested when you link it to a person. You can change it for each person.",
+  "modeScheduled": "Regular",
+  "timesOfDay": "Times of day",
+  "addTime": "Add time",
+  "removeTime": "Remove time",
+  "timesPerDay": "{count}× a day",
+  "@timesPerDay": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "needTime": "Add at least one time",
+  "duplicateTime": "Each time can be used once",
+  "repeat": "Repeat",
+  "everyDay": "Every day",
+  "onWeekdays": "Chosen weekdays",
+  "everyNDays": "Every few days",
+  "needWeekday": "Choose at least one day",
+  "intervalDays": "Days between doses",
+  "everyDays": "Every {count} days",
+  "@everyDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "startDate": "Start",
+  "endDate": "End (optional)",
+  "endBeforeStart": "The end is before the start",
+  "clear": "Clear",
+  "minGap": "Minimum hours between doses (optional)",
+  "maxPerDay": "Maximum doses in 24 hours (optional)",
+  "limitsHelp": "Take these from the leaflet or your doctor. The app only warns you; it does not know the medicine.",
+  "numberInvalid": "Enter a number above 0",
+  "instructions": "Instructions, e.g. with food",
+  "changesFromToday": "Changes apply from today. Earlier days stay as they were.",
+  "until": "until {date}",
+  "@until": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseMeasurements": "Choose measurements",
+  "enterMeasurements": "New entry",
+  "history": "History",
+  "noMeasurements": "No measurements yet",
+  "dateTime": "Date and time",
+  "rangeInvalid": "Expected {min}–{max}",
+  "@rangeInvalid": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "enterSomething": "Fill in at least one value",
+  "lastValue": "Last: {value}, {date}",
+  "@lastValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "saved": "Saved",
+  "deleteEntry": "Delete this entry?",
+  "bmi": "BMI",
+  "bmiMissing": "Needs weight and height",
+  "waistHip": "Waist-to-hip ratio",
+  "waistHipMissing": "Needs waist and hip",
+  "adultsOnly": "Categories are shown for adults with a birth date",
+  "bmiUnderweight": "Underweight",
+  "bmiNormal": "Healthy range",
+  "bmiOverweight": "Overweight",
+  "bmiObese": "Obesity range",
+  "whrNormal": "Below the risk threshold",
+  "whrIncreased": "Above the risk threshold",
+  "mWeight": "Weight",
+  "mHeight": "Height",
+  "mWaist": "Waist",
+  "mHip": "Hip",
+  "mChest": "Chest",
+  "mNeck": "Neck",
+  "mArm": "Upper arm",
+  "mThigh": "Thigh",
+  "mCalf": "Calf",
+  "mHead": "Head",
+  "mBodyFat": "Body fat",
+  "mTemperature": "Temperature",
+  "mSystolic": "Blood pressure, upper",
+  "mDiastolic": "Blood pressure, lower",
+  "mPulse": "Pulse",
+  "language": "Language",
+  "followDevice": "Same as device",
+  "theme": "Appearance",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "hideDone": "Hide recorded doses",
+  "yourName": "Your name on this device",
+  "yourNameHelp": "Saved with each dose, so others see who gave it.",
+  "display": "Display",
+  "about": "About",
+  "licences": "Licences",
+  "disclaimer": "This app records what you enter. It is not a medical device and does not give medical advice.",
+  "unitTablet": "{count, plural, one{tablet} other{tablets}}",
+  "@unitTablet": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitCapsule": "{count, plural, one{capsule} other{capsules}}",
+  "@unitCapsule": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitMl": "{count, plural, other{ml}}",
+  "@unitMl": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitTeaspoon": "{count, plural, one{teaspoon (5 ml)} other{teaspoons (5 ml)}}",
+  "@unitTeaspoon": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitTablespoon": "{count, plural, one{tablespoon (15 ml)} other{tablespoons (15 ml)}}",
+  "@unitTablespoon": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitDrop": "{count, plural, one{drop} other{drops}}",
+  "@unitDrop": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitSachet": "{count, plural, one{sachet} other{sachets}}",
+  "@unitSachet": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitPuff": "{count, plural, one{puff} other{puffs}}",
+  "@unitPuff": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitAmpoule": "{count, plural, one{ampoule} other{ampoules}}",
+  "@unitAmpoule": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitSuppository": "{count, plural, one{suppository} other{suppositories}}",
+  "@unitSuppository": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitMg": "{count, plural, other{mg}}",
+  "@unitMg": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitG": "{count, plural, other{g}}",
+  "@unitG": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitMcg": "{count, plural, other{µg}}",
+  "@unitMcg": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitIu": "{count, plural, other{IU}}",
+  "@unitIu": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "unitPiece": "{count, plural, one{piece} other{pieces}}",
+  "@unitPiece": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  }
 }
