@@ -1,0 +1,122 @@
+import 'dart:convert';
+
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'repository.dart';
+
+enum AppTheme { system, light, dark }
+
+enum TodayLayout { everyone, onePerson }
+
+/// Choices that belong to this device and are never synced.
+class DeviceSettings {
+  const DeviceSettings({
+    this.language,
+    this.theme = AppTheme.system,
+    this.layout = TodayLayout.everyone,
+    this.hideDone = false,
+    this.memberId,
+    this.giverName = '',
+    this.syncFolder,
+  });
+
+  factory DeviceSettings.fromJson(Map<String, dynamic> json) => DeviceSettings(
+    language: json['language'] as String?,
+    theme: AppTheme.values.asNameMap()[json['theme']] ?? AppTheme.system,
+    layout:
+        TodayLayout.values.asNameMap()[json['layout']] ?? TodayLayout.everyone,
+    hideDone: json['hideDone'] as bool? ?? false,
+    memberId: json['memberId'] as String?,
+    giverName: json['giverName'] as String? ?? '',
+    syncFolder: json['syncFolder'] as String?,
+  );
+
+  /// Null follows the device.
+  final String? language;
+  final AppTheme theme;
+  final TodayLayout layout;
+  final bool hideDone;
+  final String? memberId;
+  final String giverName;
+  final String? syncFolder;
+
+  DeviceSettings copyWith({
+    String? Function()? language,
+    AppTheme? theme,
+    TodayLayout? layout,
+    bool? hideDone,
+    String? Function()? memberId,
+    String? giverName,
+    String? Function()? syncFolder,
+  }) => DeviceSettings(
+    language: language == null ? this.language : language(),
+    theme: theme ?? this.theme,
+    layout: layout ?? this.layout,
+    hideDone: hideDone ?? this.hideDone,
+    memberId: memberId == null ? this.memberId : memberId(),
+    giverName: giverName ?? this.giverName,
+    syncFolder: syncFolder == null ? this.syncFolder : syncFolder(),
+  );
+
+  Map<String, dynamic> _viewJson() => {
+    'language': language,
+    'theme': theme.name,
+    'layout': layout.name,
+    'hideDone': hideDone,
+    'memberId': memberId,
+  };
+
+  Map<String, dynamic> toJson() => {
+    ..._viewJson(),
+    'giverName': giverName,
+    'syncFolder': syncFolder,
+  };
+
+  static const _profileFormat = 'household-monitor-view';
+
+  /// Only how things look: not who uses this device or where it syncs.
+  String exportProfile() =>
+      jsonEncode({'format': _profileFormat, 'view': _viewJson()});
+
+  DeviceSettings importProfile(String text) {
+    final Object? json = jsonDecode(text);
+    if (json case {
+      'format': _profileFormat,
+      'view': final Map<String, dynamic> view,
+    }) {
+      return DeviceSettings.fromJson({...toJson(), ...view});
+    }
+    throw const FormatException('Not a view profile');
+  }
+}
+
+class SettingsStore {
+  SettingsStore(this._prefs);
+
+  static Future<SettingsStore> open() async =>
+      SettingsStore(await SharedPreferences.getInstance());
+
+  final SharedPreferences _prefs;
+
+  /// A random id that names this device's changes when merging.
+  Future<String> deviceId() async {
+    final known = _prefs.getString('deviceId');
+    if (known != null) return known;
+    final id = newId();
+    await _prefs.setString('deviceId', id);
+    return id;
+  }
+
+  DeviceSettings load() {
+    try {
+      final text = _prefs.getString('settings');
+      if (text == null) return const DeviceSettings();
+      return DeviceSettings.fromJson(jsonDecode(text) as Map<String, dynamic>);
+    } on Object {
+      return const DeviceSettings();
+    }
+  }
+
+  Future<void> save(DeviceSettings settings) =>
+      _prefs.setString('settings', jsonEncode(settings.toJson()));
+}

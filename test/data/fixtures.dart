@@ -18,10 +18,24 @@ class TestDevice {
 
   final String name;
   DateTime now;
-  late final db = AppDatabase(NativeDatabase.memory());
+  late final db = AppDatabase(
+    DatabaseConnection(
+      NativeDatabase.memory(),
+      closeStreamsSynchronously: true,
+    ),
+  );
   late final Repository repo;
 
   Day get today => Day.of(now);
+
+  // One-off reads. Under the simulated clock of widget tests, awaiting the
+  // first event of a stream would block every later await.
+  Future<List<Plan>> plans() =>
+      (db.select(db.plans)..where((p) => p.deleted.not())).get();
+
+  Future<List<DoseLog>> logsToday() => (db.select(
+    db.doseLogs,
+  )..where((l) => l.deleted.not() & l.day.equalsValue(today))).get();
 
   Future<Member> member(String name, {Day? birth, Sex? sex}) async {
     final id = await repo.saveMember(
@@ -31,7 +45,7 @@ class TestDevice {
       color: 0,
       tracked: MeasurementType.defaults,
     );
-    return (await repo.watchMembers().first).firstWhere((m) => m.id == id);
+    return (db.select(db.members)..where((m) => m.id.equals(id))).getSingle();
   }
 
   Future<Plan> plan(
@@ -66,7 +80,7 @@ class TestDevice {
         ),
       ]),
     );
-    return (await repo.watchPlans().first).firstWhere((p) => p.id == id);
+    return (db.select(db.plans)..where((p) => p.id.equals(id))).getSingle();
   }
 
   Future<String> take(Plan plan, {String? slotId, DoseStatus? status}) =>

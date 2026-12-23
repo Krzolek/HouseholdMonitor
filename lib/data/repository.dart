@@ -41,6 +41,9 @@ class Repository {
       .watch()
       .map((all) => {for (final m in all) m.id: m});
 
+  Future<Medicine> medicine(String id) =>
+      (db.select(db.medicines)..where((m) => m.id.equals(id))).getSingle();
+
   Stream<List<Plan>> watchPlans() =>
       (db.select(db.plans)..where((p) => p.deleted.not())).watch();
 

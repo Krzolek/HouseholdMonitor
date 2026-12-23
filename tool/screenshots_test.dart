@@ -1,0 +1,139 @@
+// Renders the main screens with fictional data into build/screenshots:
+//   flutter test tool/screenshots_test.dart
+import 'dart:io';
+import 'dart:ui' as ui;
+
+import 'package:flutter/rendering.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter/widgets.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:household_monitor/data/settings.dart';
+import 'package:household_monitor/domain/body.dart';
+import 'package:household_monitor/domain/day.dart';
+
+import '../test/features/harness.dart';
+
+Future<void> _loadFonts() async {
+  final sdk = File(Platform.resolvedExecutable).parent.path;
+  final root = sdk.substring(0, sdk.replaceAll(r'\', '/').indexOf('/cache/'));
+  final fonts = '$root/cache/artifacts/material_fonts';
+  for (final (family, files) in [
+    ('Roboto', ['Roboto-Regular.ttf', 'Roboto-Medium.ttf']),
+    ('Segoe UI', ['Roboto-Regular.ttf', 'Roboto-Medium.ttf']),
+    ('MaterialIcons', ['MaterialIcons-Regular.otf']),
+  ]) {
+    final loader = FontLoader(family);
+    for (final file in files) {
+      loader.addFont(
+        File('$fonts/$file').readAsBytes().then(ByteData.sublistView),
+      );
+    }
+    await loader.load();
+  }
+}
+
+void main() {
+  setUpAll(_loadFonts);
+
+  for (final (language, theme, size) in [
+    ('en', AppTheme.light, const Size(400, 850)),
+    ('pl', AppTheme.dark, const Size(400, 850)),
+    ('pl', AppTheme.light, const Size(1100, 750)),
+  ]) {
+    testWidgets('$language ${size.width.toInt()}', (tester) async {
+      final app = AppHarness(tester);
+      final device = app.device;
+      final pl = language == 'pl';
+      Future<void> shot(String name) async {
+        final boundary = tester.renderObject<RenderRepaintBoundary>(
+          find.byType(RepaintBoundary).first,
+        );
+        await tester.runAsync(() async {
+          final image = await boundary.toImage(pixelRatio: 1.5);
+          final data = await image.toByteData(format: ui.ImageByteFormat.png);
+          final file = File(
+            'build/screenshots/${language}_${size.width.toInt()}_$name.png',
+          );
+          file.createSync(recursive: true);
+          file.writeAsBytesSync(data!.buffer.asUint8List());
+        });
+      }
+
+      final ann = await device.member(
+        pl ? 'Ania' : 'Ann',
+        birth: Day(1988, 5, 2),
+        sex: Sex.female,
+      );
+      final ben = await device.member('Ben', birth: Day(2020, 3, 9));
+      final now = device.now;
+      device.now = DateTime(now.year, now.month, now.day, 7, 40);
+      final vitamin = await device.plan(ann, pl ? 'Witamina D' : 'Vitamin D');
+      await device.plan(ann, pl ? 'Żelazo' : 'Iron', hours: [8, 20]);
+      await device.plan(ann, 'Magnez', hours: [20]);
+      final syrup = await device.plan(
+        ben,
+        pl ? 'Syrop na gorączkę' : 'Fever syrup',
+        onDemand: true,
+        minGapMinutes: 360,
+        maxPerDay: 4,
+      );
+      await device.plan(ben, 'Omega 3', hours: [13]);
+      await device.take(vitamin, slotId: 'slot8');
+      device.now = DateTime(now.year, now.month, now.day, 9, 50);
+      await device.take(syrup);
+      device.now = now;
+      await device.repo.saveMember(
+        id: ann.id,
+        name: ann.name,
+        birthDate: ann.birthDate,
+        sex: ann.sex,
+        color: 1,
+        tracked: {
+          MeasurementType.weight,
+          MeasurementType.height,
+          MeasurementType.waist,
+          MeasurementType.hip,
+        },
+      );
+      await device.repo.saveMeasurements(ann.id, {
+        MeasurementType.weight: 64.2,
+        MeasurementType.height: 169,
+        MeasurementType.waist: 74,
+        MeasurementType.hip: 98,
+      }, now.subtract(const Duration(days: 3)));
+
+      await app.start(
+        settings: DeviceSettings(
+          language: language,
+          theme: theme,
+          giverName: pl ? 'Tata' : 'Dad',
+        ),
+        size: size,
+      );
+      Future<void> back() async {
+        tester.state<NavigatorState>(find.byType(Navigator).first).pop();
+        await tester.pumpAndSettle();
+      }
+
+      await shot('today');
+      await app.tapText(pl ? 'Podaj' : 'Give');
+      await shot('dose');
+      await back();
+      await app.tapTip(pl ? 'Pomiary' : 'Measurements');
+      await shot('measurements');
+      await back();
+      await app.tapTip(pl ? 'Więcej' : 'More');
+      await app.tapText(pl ? 'Osoby' : 'People');
+      await app.tapText(ann.name);
+      await shot('person');
+      await app.tapText(pl ? 'Żelazo' : 'Iron');
+      await shot('plan');
+      await back();
+      await back();
+      await back();
+      await app.tapTip(pl ? 'Więcej' : 'More');
+      await app.tapText(pl ? 'Ustawienia' : 'Settings');
+      await shot('settings');
+    });
+  }
+}
