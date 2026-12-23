@@ -6,5 +6,7 @@
 - Android's automatic cloud backup is turned off for this app.
 - The Android app does not request internet permission. That will change only when
   Google Drive sync is added, which will be off until you turn it on.
+- Reminders are created on the device. On a locked screen Android hides their text,
+  unless you have allowed it to show sensitive notifications.
 - Backup files and synced folders contain readable health data. Keep them
   somewhere you trust.

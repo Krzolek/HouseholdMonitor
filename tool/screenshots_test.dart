@@ -46,7 +46,7 @@ void main() {
       final pl = language == 'pl';
       Future<void> shot(String name) async {
         final boundary = tester.renderObject<RenderRepaintBoundary>(
-          find.byType(RepaintBoundary).first,
+          find.byKey(AppHarness.screen),
         );
         await tester.runAsync(() async {
           final image = await boundary.toImage(pixelRatio: 1.5);

@@ -1,18 +1,46 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:household_monitor/app.dart';
 import 'package:household_monitor/data/settings.dart';
+import 'package:household_monitor/features/reminders/notifier.dart';
 import 'package:household_monitor/providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/fixtures.dart';
 
+class NoNotifications implements Notifications {
+  const NoNotifications();
+
+  @override
+  bool get supported => false;
+  @override
+  Future<bool> askPermission() async => false;
+  @override
+  Future<bool> get exact async => false;
+  @override
+  Future<void> askExact() async {}
+  @override
+  Future<void> replaceAll(
+    List<PlannedNotification> planned, {
+    required String channel,
+  }) async {}
+}
+
 /// Runs the whole app on a phone-sized screen with an in-memory database.
 class AppHarness {
-  AppHarness(this.tester);
+  AppHarness(
+    this.tester, {
+    this.overrides = const [],
+    this.notifications = const NoNotifications(),
+  });
+
+  static const screen = ValueKey('screen');
 
   final WidgetTester tester;
+  final List<Override> overrides;
+  final Notifications notifications;
   final device = TestDevice('phone');
 
   Future<void> start({
@@ -38,8 +66,10 @@ class AppHarness {
         overrides: [
           settingsStoreProvider.overrideWithValue(store),
           repositoryProvider.overrideWithValue(device.repo),
+          notificationsProvider.overrideWithValue(notifications),
+          ...overrides,
         ],
-        child: const HouseholdApp(),
+        child: const RepaintBoundary(key: screen, child: HouseholdApp()),
       ),
     );
     await tester.pumpAndSettle();

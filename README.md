@@ -9,6 +9,18 @@ English and Polish.
 - **Not a medical device.** The app records what you enter. It never recommends
   a dose. Always follow your doctor, pharmacist or the leaflet.
 
+## Install
+
+Get the newest files from [Releases](https://github.com/Krzolek/HouseholdMonitor/releases).
+
+- **Android 7 or newer:** open the `.apk` and allow installing from this source.
+- **Windows 10 or 11 (64-bit):** unpack the `.zip` and start `household_monitor.exe`.
+  The app is not signed, so Windows may ask: *More info → Run anyway*.
+
+Google Drive sync is not included yet. To move data between devices, save a
+backup file on one and open it on the other with *Merge*. PCs can also share a
+folder.
+
 ## Documents
 
 | Document | Contents |
