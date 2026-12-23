@@ -7,10 +7,10 @@ languages, and CI is green, including the Android and Windows builds.
 |---|---|---|---|
 | M0 | Foundation | Docs, structure, EN/PL base, checks and builds in CI | Done |
 | M1 | Data model | Members, medicine bank, plans, storage, schema snapshot | Done |
-| M2 | Medicines | Today view, tick/skip/change/undo, on-demand, both layouts | Planned |
-| M3 | Measurements | Per-member selection, quick entry, history, BMI, waist-to-hip | Planned |
-| M4 | Portability | Backup, restore, view profiles, folder sync; **MVP release** | Planned |
-| M5 | Reminders | Android notifications, nothing revealed on the lock screen | Planned |
+| M2 | Medicines | Today view, tick/skip/change/undo, on-demand, both layouts | Done |
+| M3 | Measurements | Per-member selection, quick entry, history, BMI, waist-to-hip | Done |
+| M4 | Portability | Backup, restore, view profiles, folder sync; **MVP release** | Done |
+| M5 | Reminders | Android notifications, nothing revealed on the lock screen | Done |
 | M6 | Google Drive | Sign-in, sync, optional passphrase encryption | Planned |
 | M7 | Polish | Charts, doctor report (PDF/CSV), app lock, iOS build | Planned |
 

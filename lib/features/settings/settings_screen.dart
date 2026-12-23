@@ -6,6 +6,7 @@ import '../../data/settings.dart';
 import '../../providers.dart';
 import '../shared/format.dart';
 import '../shared/widgets.dart';
+import 'data_section.dart';
 
 /// Each language in its own words. Add new languages here.
 const languageNames = {'en': 'English', 'pl': 'Polski'};
@@ -85,6 +86,8 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             value: settings.hideDone,
             onChanged: (on) => change((s) => s.copyWith(hideDone: on)),
           ),
+          const ReminderSection(),
+          const DataSection(),
           SectionTitle(l10n.about),
           Text(l10n.disclaimer),
           Align(

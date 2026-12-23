@@ -78,6 +78,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with: { flutter-version: '${{ steps.v.outputs.flutter }}', cache: true }
       - run: flutter pub get --enforce-lockfile
+      - run: flutter test integration_test -d windows
       - run: flutter build windows --release
       - uses: actions/upload-artifact@v7
         with: { name: windows, path: build/windows/x64/runner/Release, retention-days: 14 }

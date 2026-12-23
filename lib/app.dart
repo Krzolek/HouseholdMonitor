@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'data/settings.dart';
+import 'features/reminders/reminder_scheduler.dart';
 import 'features/today/today_screen.dart';
 import 'l10n/app_localizations.dart';
 import 'providers.dart';
@@ -29,6 +30,8 @@ class HouseholdApp extends ConsumerWidget {
         AppTheme.light => ThemeMode.light,
         AppTheme.dark => ThemeMode.dark,
       },
+      // Above the pages: work inside a page is paused while another covers it.
+      builder: (context, child) => BackgroundWork(child: child!),
       home: const TodayScreen(),
     );
   }

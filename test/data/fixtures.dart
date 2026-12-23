@@ -33,6 +33,15 @@ class TestDevice {
   Future<List<Plan>> plans() =>
       (db.select(db.plans)..where((p) => p.deleted.not())).get();
 
+  Future<List<String>> memberNames() async => [
+    for (final m
+        in await (db.select(db.members)
+              ..where((m) => m.deleted.not())
+              ..orderBy([(m) => OrderingTerm(expression: m.name)]))
+            .get())
+      m.name,
+  ];
+
   Future<List<DoseLog>> logsToday() => (db.select(
     db.doseLogs,
   )..where((l) => l.deleted.not() & l.day.equalsValue(today))).get();

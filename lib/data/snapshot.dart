@@ -38,17 +38,28 @@ class SnapshotCodec {
     });
   });
 
+  /// Throws when [text] cannot be used.
+  void check(String text) => _parse(text);
+
   /// For each row, keeps the newest of the local and the incoming copy.
   Future<void> merge(String text) async {
     final tables = _parse(text);
-    await db.transaction(() async {
+    Future<int> changes() async {
+      final query = db.customSelect('SELECT total_changes() AS n');
+      return (await query.getSingle()).data['n'] as int;
+    }
+
+    final changed = await db.transaction(() async {
+      final before = await changes();
       for (final table in db.allTables) {
         for (final row in tables[table.actualTableName]!) {
           await _write(table, row, onlyIfNewer: true);
         }
       }
+      return await changes() != before;
     });
-    db.markTablesUpdated(db.allTables);
+    // Announcing nothing new would make sync start again, forever.
+    if (changed) db.markTablesUpdated(db.allTables);
   }
 
   /// Makes the data match [text] exactly. Rows are stamped as new, so other

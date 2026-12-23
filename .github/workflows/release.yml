@@ -1,0 +1,78 @@
+name: Release
+
+# Push a tag such as v0.1.0 to publish the apps on GitHub Releases.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
+  android:
+    needs: ci
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - id: v
+        run: |
+          echo "flutter=$(cat .flutter-version)" >> "$GITHUB_OUTPUT"
+          grep -q "^version: ${GITHUB_REF_NAME#v}+" pubspec.yaml
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: '17' }
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: '${{ steps.v.outputs.flutter }}', cache: true }
+      - name: Restore the signing key
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          test -n "$KEYSTORE" && test -n "$PASSWORD"
+          echo "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/release.jks"
+          printf 'storeFile=%s\npassword=%s\n' "$RUNNER_TEMP/release.jks" "$PASSWORD" > android/key.properties
+      - run: flutter pub get --enforce-lockfile
+      - run: flutter build apk --release
+      - run: mv build/app/outputs/flutter-apk/app-release.apk "HouseholdMonitor-$GITHUB_REF_NAME.apk"
+      - uses: actions/upload-artifact@v7
+        with: { name: release-android, path: '*.apk' }
+
+  windows:
+    needs: ci
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v7
+      - id: v
+        run: echo "flutter=$(cat .flutter-version)" >> "$GITHUB_OUTPUT"
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: '${{ steps.v.outputs.flutter }}', cache: true }
+      - run: flutter pub get --enforce-lockfile
+      - run: flutter build windows --release
+      - name: Add the Visual C++ runtime, which a clean PC does not have
+        run: |
+          vs=$("/c/Program Files (x86)/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -property installationPath)
+          crt=$(ls -d "$(cygpath "$vs")"/VC/Redist/MSVC/14*/x64/Microsoft.VC*.CRT | tail -1)
+          cp "$crt"/{msvcp140,vcruntime140,vcruntime140_1}.dll build/windows/x64/runner/Release/
+          mv build/windows/x64/runner/Release HouseholdMonitor
+          7z a "HouseholdMonitor-$GITHUB_REF_NAME-windows.zip" HouseholdMonitor
+      - uses: actions/upload-artifact@v7
+        with: { name: release-windows, path: '*.zip' }
+
+  publish:
+    needs: [android, windows]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with: { pattern: release-*, merge-multiple: true }
+      - run: |
+          sha256sum HouseholdMonitor-* > SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --generate-notes --prerelease HouseholdMonitor-* SHA256SUMS.txt
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -448,5 +448,49 @@
         "type": "num"
       }
     }
-  }
+  },
+  "data": "Your data",
+  "backUp": "Save a backup file",
+  "backUpHelp": "The file holds readable health data. Keep it somewhere safe.",
+  "restore": "Open a backup file",
+  "restoreHelp": "Bring data back, or copy it from another device.",
+  "restoreTitle": "Use this backup?",
+  "restoreBody": "Merge adds the data in the file and keeps the newest version of each entry. Replace removes everything that is not in the file.",
+  "restoreMerge": "Merge",
+  "restoreReplace": "Replace",
+  "restored": "Backup loaded",
+  "fileNotBackup": "This is not a backup file, or it is damaged. Nothing was changed.",
+  "fileNewer": "This file is from a newer version. Update the app first.",
+  "fileNotProfile": "This is not a view profile",
+  "syncFolder": "Sync folder",
+  "syncFolderHelp": "Share data between PCs through a folder, for example one handled by OneDrive or Syncthing.",
+  "syncing": "Syncing…",
+  "syncFailed": "The folder cannot be used right now. Tap to try again.",
+  "syncedAt": "Synced {time}",
+  "@syncedAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "syncUnreadable": "Could not read: {files}",
+  "@syncUnreadable": {
+    "placeholders": {
+      "files": {
+        "type": "String"
+      }
+    }
+  },
+  "turnOff": "Turn off",
+  "exportProfile": "Save view settings",
+  "exportProfileHelp": "Language, appearance and layout, to use on another device.",
+  "importProfile": "Load view settings",
+  "reminders": "Reminders",
+  "remindersOn": "Remind on this device",
+  "remindersHelp": "Planned 14 days ahead. Open the app now and then to keep them coming.",
+  "remindersDenied": "Notifications are blocked in the system settings",
+  "exactAlarms": "Allow exact times",
+  "exactAlarmsHelp": "Without this, Android may deliver reminders late.",
+  "reminderTitle": "Time for medicines"
 }
