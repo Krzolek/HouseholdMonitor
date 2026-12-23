@@ -24,7 +24,8 @@ dart run tool/check_licenses.dart
 
 - Add tests with each change. Use fictional people and data only.
 - After a database change, raise `schemaVersion`, add a migration, and export the
-  new schema. Never edit an exported schema.
+  new schema with `dart run drift_dev schema dump lib/data/database.dart drift_schemas/`.
+  Never change the exported schema of a released version.
 
 ## Adding a language
 

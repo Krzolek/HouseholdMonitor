@@ -6,7 +6,7 @@ languages, and CI is green, including the Android and Windows builds.
 | # | Milestone | Acceptance criteria | Status |
 |---|---|---|---|
 | M0 | Foundation | Docs, structure, EN/PL base, checks and builds in CI | Done |
-| M1 | Data model | Members, medicine bank, plans, storage, schema snapshot | Planned |
+| M1 | Data model | Members, medicine bank, plans, storage, schema snapshot | Done |
 | M2 | Medicines | Today view, tick/skip/change/undo, on-demand, both layouts | Planned |
 | M3 | Measurements | Per-member selection, quick entry, history, BMI, waist-to-hip | Planned |
 | M4 | Portability | Backup, restore, view profiles, folder sync; **MVP release** | Planned |
