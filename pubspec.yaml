@@ -1,0 +1,39 @@
+name: household_monitor
+description: Private, offline-first medicine and measurement tracker for a household.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.1.0
+  drift: ^2.36.0
+  drift_flutter: ^0.3.1
+  file_picker: ^13.6.3
+  flutter_local_notifications: ^23.2.0
+  flutter_riverpod: ^3.5.0
+  flutter_timezone: ^5.1.1
+  intl: any
+  package_info_plus: ^10.2.2
+  path_provider: ^2.1.7
+  shared_preferences: ^2.5.6
+  timezone: ^0.11.2
+  uuid: ^4.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  build_runner: ^2.17.2
+  drift_dev: ^2.36.0
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
