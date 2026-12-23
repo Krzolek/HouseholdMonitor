@@ -27,6 +27,11 @@ jobs:
       - run: dart format --output=none --set-exit-if-changed lib test tool
       - run: flutter analyze
       - run: dart run tool/check_licenses.dart
+      - name: Database code and exported schema are up to date
+        run: |
+          dart run build_runner build
+          dart run drift_dev schema dump lib/data/database.dart drift_schemas/
+          git add -N . && git diff --exit-code
 
   test:
     runs-on: ubuntu-latest
