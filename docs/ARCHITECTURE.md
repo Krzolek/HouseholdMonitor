@@ -18,7 +18,7 @@ repository.
 | Table | Holds |
 |---|---|
 | members | Name, birth date, sex, which measurements to show |
-| medicines | The bank: name, kind, default dose and times |
+| medicines | The bank: name, kind, default dose and times, last stock count, expiry |
 | plans | A medicine linked to a member, with dated revisions of its schedule |
 | dose_logs | One taken or skipped dose, with the amount actually given |
 | measurements | One value in a canonical unit (kg, cm, °C, ...) |
@@ -26,7 +26,29 @@ repository.
 - **Plan revisions.** A plan is a list of schedules, each with a start date.
   Editing adds a revision from today, so earlier days still show the old one.
 - **Amounts** are exact fractions stored as text (`1/2`).
+- **Stock** is a count at a moment. What is left is that count minus the doses
+  taken since, so doses recorded on two devices are both subtracted after a sync.
 - **Days** are local calendar dates (`2026-12-23`); **moments** are UTC milliseconds.
+
+## Changing the database
+
+Raise `schemaVersion`, add the step to `onUpgrade`, then run:
+
+```
+dart run build_runner build
+dart run drift_dev schema dump lib/data/database.dart drift_schemas/
+dart run drift_dev schema generate drift_schemas/ test/data/schema/
+```
+
+New columns must be nullable or have a default, so older backups still load.
+Add a case to `test/data/migration_test.dart`.
+
+## Medicine names
+
+`assets/medicine_names.txt` is built by `tool/update_medicine_names.dart` from the
+official Polish register. The supplement hints in `lib/domain/name_hints.dart` are
+written by hand: the public supplement register holds many test and personal
+entries.
 
 ## Sync
 

@@ -5,32 +5,18 @@ import 'package:package_info_plus/package_info_plus.dart';
 import '../../data/settings.dart';
 import '../../providers.dart';
 import '../shared/format.dart';
+import '../shared/giver_field.dart';
 import '../shared/widgets.dart';
 import 'data_section.dart';
 
 /// Each language in its own words. Add new languages here.
 const languageNames = {'en': 'English', 'pl': 'Polski'};
 
-class SettingsScreen extends ConsumerStatefulWidget {
+class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
 
   @override
-  ConsumerState<SettingsScreen> createState() => _SettingsScreenState();
-}
-
-class _SettingsScreenState extends ConsumerState<SettingsScreen> {
-  late final _name = TextEditingController(
-    text: ref.read(settingsProvider).giverName,
-  );
-
-  @override
-  void dispose() {
-    _name.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
     final settings = ref.watch(settingsProvider);
     final change = ref.read(settingsProvider.notifier).change;
@@ -39,15 +25,11 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
       body: PageBody(
         children: [
           const SizedBox(height: 8),
-          TextField(
-            controller: _name,
-            decoration: InputDecoration(
-              labelText: l10n.yourName,
-              helperText: l10n.yourNameHelp,
-              helperMaxLines: 2,
-            ),
-            onChanged: (text) =>
-                change((s) => s.copyWith(giverName: text.trim())),
+          GiverField(
+            label: l10n.yourName,
+            help: l10n.yourNameHelp,
+            value: settings.giverName,
+            onChanged: (name) => change((s) => s.copyWith(giverName: name)),
           ),
           SectionTitle(l10n.display),
           DropdownButtonFormField<String?>(
@@ -86,10 +68,27 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             value: settings.hideDone,
             onChanged: (on) => change((s) => s.copyWith(hideDone: on)),
           ),
+          const SizedBox(height: 8),
+          DropdownButtonFormField<int>(
+            key: ValueKey(('warnDays', settings.warnDays)),
+            initialValue: settings.warnDays,
+            isExpanded: true,
+            decoration: InputDecoration(labelText: l10n.warnDays),
+            items: [
+              for (final days in {3, 7, 14, 30, settings.warnDays})
+                DropdownMenuItem(
+                  value: days,
+                  child: Text(l10n.daysBefore(days)),
+                ),
+            ],
+            onChanged: (days) => change((s) => s.copyWith(warnDays: days)),
+          ),
           const ReminderSection(),
           const DataSection(),
           SectionTitle(l10n.about),
           Text(l10n.disclaimer),
+          const SizedBox(height: 8),
+          Text(l10n.namesSource),
           Align(
             alignment: AlignmentDirectional.centerStart,
             child: TextButton(

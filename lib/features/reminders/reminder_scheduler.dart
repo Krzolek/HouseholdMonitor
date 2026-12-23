@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../data/sync.dart';
 import '../../providers.dart';
+import '../medicines/supply.dart';
 import '../shared/format.dart';
 import 'notifier.dart';
 import 'upcoming.dart';
@@ -63,7 +64,10 @@ class _BackgroundWorkState extends ConsumerState<BackgroundWork> {
     final members = ref.read(membersProvider).value;
     final names = ref.read(medicineNamesProvider).value;
     final logs = ref.read(logsProvider(ref.read(todayProvider))).value;
-    final on = ref.read(settingsProvider).reminders;
+    final settings = ref.read(settingsProvider);
+    final supplies = ref.read(suppliesProvider);
+    final today = ref.read(todayProvider);
+    final on = settings.reminders;
     if (plans == null || members == null || names == null || logs == null) {
       return;
     }
@@ -84,8 +88,27 @@ class _BackgroundWorkState extends ConsumerState<BackgroundWork> {
           ),
         );
       }
+      final alerts = supplyReminders(now, supplies, settings.warnDays);
+      for (final MapEntry(key: at, value: items) in alerts.entries) {
+        planned.add(
+          PlannedNotification(
+            at,
+            l10n.supplyReminderTitle,
+            [
+              for (final i in items)
+                '${i.supply.medicine.name}: '
+                    '${i.expiry ? context.expiryText(i.supply, today) : context.lowText(i.supply)}',
+            ].join('\n'),
+            supply: true,
+          ),
+        );
+      }
     }
-    await notifications.replaceAll(planned, channel: l10n.reminders);
+    await notifications.replaceAll(
+      planned,
+      channel: l10n.reminders,
+      supplyChannel: l10n.stockTitle,
+    );
   }
 
   @override
@@ -96,7 +119,10 @@ class _BackgroundWorkState extends ConsumerState<BackgroundWork> {
       ref.watch(membersProvider);
       ref.watch(medicineNamesProvider);
       ref.watch(logsProvider(ref.watch(todayProvider)));
-      ref.watch(settingsProvider.select((s) => (s.reminders, s.language)));
+      ref.watch(suppliesProvider);
+      ref.watch(
+        settingsProvider.select((s) => (s.reminders, s.language, s.warnDays)),
+      );
       _plan();
     }
     return widget.child;

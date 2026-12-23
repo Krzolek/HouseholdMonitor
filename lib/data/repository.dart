@@ -5,6 +5,7 @@ import '../domain/amount.dart';
 import '../domain/body.dart';
 import '../domain/day.dart';
 import '../domain/schedule.dart';
+import '../domain/stock.dart';
 import 'database.dart';
 
 typedef Clock = DateTime Function();
@@ -77,6 +78,57 @@ class Repository {
             ]))
           .watch();
 
+  /// Names entered as the giver of a dose, without repeats.
+  Future<List<String>> giverNames() async {
+    final name = db.doseLogs.givenBy;
+    final query = db.selectOnly(db.doseLogs, distinct: true)
+      ..addColumns([name])
+      ..where(db.doseLogs.deleted.not() & name.equals('').not());
+    return [for (final row in await query.get()) row.read(name)!];
+  }
+
+  // Stock
+
+  JoinedSelectStatement _stockAndUse() {
+    final m = db.medicines;
+    final l = db.doseLogs;
+    return db.select(m).join([
+      leftOuterJoin(
+        l,
+        l.medicineId.equalsExp(m.id) &
+            l.deleted.not() &
+            l.status.equalsValue(DoseStatus.taken) &
+            l.moment.isBiggerOrEqual(m.stockAt),
+      ),
+    ])..where(m.deleted.not() & m.stock.isNotNull());
+  }
+
+  Map<String, Stock> _left(List<TypedResult> rows) {
+    final left = <String, Stock>{};
+    for (final row in rows) {
+      final m = row.readTable(db.medicines);
+      final log = row.readTableOrNull(db.doseLogs);
+      final unit = m.stockUnit ?? m.defaultUnit;
+      final used = log == null
+          ? null
+          : convertUnit(log.amount.value, log.unit, unit);
+      final before = left[m.id]?.amount ?? m.stock!;
+      left[m.id] = (amount: before - (used ?? 0), unit: unit);
+    }
+    return left.map(
+      (id, s) => MapEntry(id, (
+        // Hides rounding, such as 1 - 3 × ⅓, and never goes below nothing.
+        amount: s.amount < 1e-6 ? 0 : (s.amount * 1e6).round() / 1e6,
+        unit: s.unit,
+      )),
+    );
+  }
+
+  /// What is left of each medicine whose stock is followed, by its id.
+  Stream<Map<String, Stock>> watchLeft() => _stockAndUse().watch().map(_left);
+
+  Future<Map<String, Stock>> left() async => _left(await _stockAndUse().get());
+
   // Members
 
   Future<String> saveMember({
@@ -103,6 +155,26 @@ class Repository {
 
   /// Also removes everything recorded for the member.
   Future<void> deleteMember(String id) => db.transaction(() async {
+    // Their doses are about to go, but what they took does not come back.
+    for (final MapEntry(key: medicineId, value: stock)
+        in (await left()).entries) {
+      final row = await medicine(medicineId);
+      if (row.stock == stock.amount) continue;
+      final now = clock();
+      final at = now.millisecondsSinceEpoch;
+      await (db.update(
+        db.medicines,
+      )..where((m) => m.id.equals(medicineId))).write(
+        MedicinesCompanion(
+          stock: Value(stock.amount),
+          stockUnit: Value(stock.unit),
+          // Just after the doses that are already subtracted.
+          stockAt: Value(now.add(const Duration(milliseconds: 1))),
+          updatedAt: Value(at > row.updatedAt ? at : row.updatedAt + 1),
+          updatedBy: Value(deviceId),
+        ),
+      );
+    }
     await _delete(db.members, 'id', id);
     for (final table in <TableInfo>[db.plans, db.doseLogs, db.measurements]) {
       await _delete(table, 'member_id', id);
@@ -120,6 +192,9 @@ class Repository {
     required DoseUnit unit,
     bool onDemand = false,
     List<int> times = const [],
+    // Left out means unchanged.
+    Value<Stock?> stock = const Value.absent(),
+    Value<Day?> expires = const Value.absent(),
   }) => _save(
     db.medicines,
     id,
@@ -134,6 +209,14 @@ class Repository {
       defaultUnit: unit,
       defaultOnDemand: onDemand,
       defaultTimes: times,
+      stock: stock.present ? Value(stock.value?.amount) : const Value.absent(),
+      stockUnit: stock.present
+          ? Value(stock.value?.unit)
+          : const Value.absent(),
+      stockAt: stock.present
+          ? Value(stock.value == null ? null : clock())
+          : const Value.absent(),
+      expires: expires,
     ),
   );
 

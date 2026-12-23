@@ -7,6 +7,7 @@ import '../../domain/day.dart';
 import '../../providers.dart';
 import '../measurements/measurements_screen.dart';
 import '../medicines/bank_screen.dart';
+import '../medicines/supply_notice.dart';
 import '../members/member_editor.dart';
 import '../members/members_screen.dart';
 import '../settings/settings_screen.dart';
@@ -64,6 +65,7 @@ class _TodayScreenState extends ConsumerState<TodayScreen> {
         children: [
           _DayBar(day: day, today: today, onDay: go),
           const SizedBox(height: 4),
+          if (day == today) const SupplyNotice(),
           SegmentedButton<TodayLayout>(
             showSelectedIcon: false,
             segments: [
@@ -99,32 +101,34 @@ class _TodayScreenState extends ConsumerState<TodayScreen> {
         ],
       );
     }
+    final pages = <(IconData, String, Widget)>[
+      (
+        Icons.monitor_weight_outlined,
+        l10n.measurements,
+        const MeasurementsScreen(),
+      ),
+      (Icons.groups_outlined, l10n.people, const MembersScreen()),
+      (Icons.medication_outlined, l10n.medicineBank, const BankScreen()),
+      (Icons.settings_outlined, l10n.settings, const SettingsScreen()),
+    ];
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.appTitle),
+        title: MediaQuery.sizeOf(context).width < 380
+            ? null
+            : FittedBox(fit: BoxFit.scaleDown, child: Text(l10n.appTitle)),
         actions: [
-          IconButton(
-            tooltip: l10n.measurements,
-            icon: const Icon(Icons.monitor_weight_outlined),
-            onPressed: () => openPage(context, const MeasurementsScreen()),
-          ),
+          for (final (icon, text, page) in pages)
+            IconButton(
+              tooltip: text,
+              icon: Icon(icon),
+              onPressed: () => openPage(context, page),
+            ),
+          // The same pages again, with their names.
           PopupMenuButton<Widget>(
             tooltip: l10n.more,
             onSelected: (page) => openPage(context, page),
             itemBuilder: (context) => [
-              for (final (icon, text, page) in [
-                (Icons.groups_outlined, l10n.people, const MembersScreen()),
-                (
-                  Icons.medication_outlined,
-                  l10n.medicineBank,
-                  const BankScreen(),
-                ),
-                (
-                  Icons.settings_outlined,
-                  l10n.settings,
-                  const SettingsScreen(),
-                ),
-              ])
+              for (final (icon, text, page) in pages)
                 PopupMenuItem(
                   value: page,
                   child: ListTile(

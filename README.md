@@ -17,7 +17,7 @@ Get the newest files from [Releases](https://github.com/Krzolek/HouseholdMonitor
 - **Windows 10 or 11 (64-bit):** unpack the `.zip` and start `household_monitor.exe`.
   The app is not signed, so Windows may ask: *More info → Run anyway*.
 
-Google Drive sync is not included yet. To move data between devices, save a
+Updating keeps your data. Google Drive sync is not included yet. To move data between devices, save a
 backup file on one and open it on the other with *Merge*. PCs can also share a
 folder.
 
@@ -28,9 +28,15 @@ folder.
 | [Project description](docs/PROJECT.md) | Goals, requirements, decisions |
 | [Roadmap](docs/ROADMAP.md) | Milestones and their acceptance criteria |
 | [Architecture](docs/ARCHITECTURE.md) | Code layout, data model, sync design |
+| [Sync options](docs/SYNC.md) | How a household can share data, compared |
 | [Privacy](docs/PRIVACY.md) | What is stored, and where |
 | [Contributing](CONTRIBUTING.md) | Setup, checks, adding a language |
 
 ## Licence
 
 [MIT](LICENSE). Dependencies are checked in CI and must be permissively licensed.
+
+Medicine name hints come from
+[Rejestr Produktów Leczniczych](https://dane.gov.pl/pl/dataset/397) by Centrum
+e-Zdrowia, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), reduced to
+names of products sold in pharmacies.

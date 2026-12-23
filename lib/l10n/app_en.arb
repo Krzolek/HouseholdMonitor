@@ -323,7 +323,7 @@
   "themeLight": "Light",
   "themeDark": "Dark",
   "hideDone": "Hide recorded doses",
-  "yourName": "Your name on this device",
+  "yourName": "Who usually gives medicines on this device",
   "yourNameHelp": "Saved with each dose, so others see who gave it.",
   "display": "Display",
   "about": "About",
@@ -488,9 +488,64 @@
   "importProfile": "Load view settings",
   "reminders": "Reminders",
   "remindersOn": "Remind on this device",
-  "remindersHelp": "Planned 14 days ahead. Open the app now and then to keep them coming.",
+  "remindersHelp": "Doses, and medicines that run out or expire. Doses are planned 14 days ahead, so open the app now and then.",
   "remindersDenied": "Notifications are blocked in the system settings",
   "exactAlarms": "Allow exact times",
   "exactAlarmsHelp": "Without this, Android may deliver reminders late.",
-  "reminderTitle": "Time for medicines"
+  "reminderTitle": "Time for medicines",
+  "noneLeft": "None left",
+  "fewLeft": "Few left",
+  "runsOutOn": "Runs out on {date}",
+  "@runsOutOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "expiresOn": "Expires on {date}",
+  "@expiresOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "expiredOn": "Expired on {date}",
+  "@expiredOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "inStock": "In stock: {amount}",
+  "@inStock": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "stockTitle": "Stock and expiry",
+  "stockHelp": "Optional. Recorded doses are subtracted for you. To stop following the stock, leave it empty.",
+  "stockNow": "Left now",
+  "addPackage": "Add a package",
+  "packageAmount": "How much is in it",
+  "expiryDate": "Expiry date (optional)",
+  "expiryHelp": "With several packages, enter the date that comes first. If only a month is printed, choose its last day.",
+  "stockUncounted": "Some doses use a unit that cannot be compared with the stock, so they are not subtracted.",
+  "warnDays": "Point out low stock and expiry",
+  "supplyReminderTitle": "Check your medicine supplies",
+  "someoneElse": "Someone else…",
+  "someoneElseHint": "e.g. Granny",
+  "namesSource": "Medicine name hints: Rejestr Produktów Leczniczych, Centrum e-Zdrowia, CC BY 4.0, shortened to names.",
+  "daysBefore": "{count, plural, one{{count} day ahead} other{{count} days ahead}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  }
 }

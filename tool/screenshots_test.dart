@@ -10,6 +10,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:household_monitor/data/settings.dart';
 import 'package:household_monitor/domain/body.dart';
 import 'package:household_monitor/domain/day.dart';
+import 'package:household_monitor/domain/schedule.dart';
 
 import '../test/features/harness.dart';
 
@@ -78,6 +79,8 @@ void main() {
         maxPerDay: 4,
       );
       await device.plan(ben, 'Omega 3', hours: [13]);
+      await device.count(vitamin, 9);
+      await device.count(syrup, 80, DoseUnit.ml);
       await device.take(vitamin, slotId: 'slot8');
       device.now = DateTime(now.year, now.month, now.day, 9, 50);
       await device.take(syrup);
@@ -118,6 +121,9 @@ void main() {
       await shot('today');
       await app.tapText(pl ? 'Podaj' : 'Give');
       await shot('dose');
+      await app.tapText(pl ? 'Kto podał' : 'Given by');
+      await shot('giver');
+      await back();
       await back();
       await app.tapTip(pl ? 'Pomiary' : 'Measurements');
       await shot('measurements');
@@ -134,6 +140,16 @@ void main() {
       await app.tapTip(pl ? 'Więcej' : 'More');
       await app.tapText(pl ? 'Ustawienia' : 'Settings');
       await shot('settings');
+      await back();
+      await app.tapTip(pl ? 'Apteczka' : 'Medicine bank');
+      await shot('bank');
+      await app.tapText(pl ? 'Witamina D' : 'Vitamin D');
+      await app.scrollTo(pl ? 'Dodaj opakowanie' : 'Add a package');
+      await shot('stock');
+      await back();
+      await app.tapText(pl ? 'Dodaj' : 'Add');
+      await app.type(pl ? 'Nazwa leku' : 'Medicine name', 'ibu');
+      await shot('hints');
     });
   }
 }

@@ -7,6 +7,7 @@ import '../../providers.dart';
 import '../shared/format.dart';
 import '../shared/widgets.dart';
 import 'medicine_editor.dart';
+import 'supply.dart';
 
 /// The shared list of medicines and supplements.
 class BankScreen extends ConsumerWidget {
@@ -15,13 +16,16 @@ class BankScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
-    final medicines = ref.watch(medicinesProvider).value ?? const [];
+    final supplies = ref.watch(suppliesProvider);
+    final today = ref.watch(todayProvider);
+    final warnDays = ref.watch(settingsProvider).warnDays;
+    final error = TextStyle(color: Theme.of(context).colorScheme.error);
     final plans = ref.watch(plansProvider).value ?? const [];
     final members = ref.watch(membersProvider).value ?? const [];
     void add() => openPage(context, const MedicineEditor());
     return Scaffold(
       appBar: AppBar(title: Text(l10n.medicineBank)),
-      floatingActionButton: medicines.isEmpty
+      floatingActionButton: supplies.isEmpty
           ? null
           : FloatingActionButton.extended(
               onPressed: add,
@@ -30,22 +34,43 @@ class BankScreen extends ConsumerWidget {
             ),
       body: PageBody(
         children: [
-          if (medicines.isEmpty)
+          if (supplies.isEmpty)
             EmptyHint(text: l10n.bankEmpty, action: l10n.add, onAction: add),
-          for (final m in medicines)
+          for (final (s, m) in supplies.map((s) => (s, s.medicine)))
             ListTile(
               leading: MedicineIcon(m.kind),
               title: Text(m.name),
-              subtitle: Text(
-                [
-                  context.doseText(m.defaultAmount, m.defaultUnit),
-                  if (m.note.isNotEmpty) m.note,
-                  for (final person in members)
-                    if (plans.any(
-                      (p) => p.medicineId == m.id && p.memberId == person.id,
-                    ))
-                      person.name,
-                ].join(' · '),
+              subtitle: Text.rich(
+                TextSpan(
+                  text: [
+                    context.doseText(m.defaultAmount, m.defaultUnit),
+                    if (m.note.isNotEmpty) m.note,
+                    for (final person in members)
+                      if (plans.any(
+                        (p) => p.medicineId == m.id && p.memberId == person.id,
+                      ))
+                        person.name,
+                  ].join(' · '),
+                  children: [
+                    if (s.left case final left?) ...[
+                      TextSpan(
+                        text: '\n${l10n.inStock(context.stockText(left))}',
+                      ),
+                      if (context.lowText(s) case final text?)
+                        TextSpan(
+                          text: ' · $text',
+                          style: s.lowOn(today, warnDays) ? error : null,
+                        ),
+                    ],
+                    if (s.forecast.uncounted)
+                      TextSpan(text: '\n${l10n.stockUncounted}', style: error),
+                    if (context.expiryText(s, today) case final text?)
+                      TextSpan(
+                        text: '\n$text',
+                        style: s.expiresSoon(today, warnDays) ? error : null,
+                      ),
+                  ],
+                ),
               ),
               onTap: () => openPage(context, MedicineEditor(medicine: m)),
             ),

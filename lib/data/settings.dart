@@ -19,6 +19,7 @@ class DeviceSettings {
     this.giverName = '',
     this.syncFolder,
     this.reminders = false,
+    this.warnDays = 14,
   });
 
   factory DeviceSettings.fromJson(Map<String, dynamic> json) => DeviceSettings(
@@ -31,6 +32,7 @@ class DeviceSettings {
     giverName: json['giverName'] as String? ?? '',
     syncFolder: json['syncFolder'] as String?,
     reminders: json['reminders'] as bool? ?? false,
+    warnDays: json['warnDays'] as int? ?? 14,
   );
 
   /// Null follows the device.
@@ -43,6 +45,9 @@ class DeviceSettings {
   final String? syncFolder;
   final bool reminders;
 
+  /// How early to point out medicines that run out or expire.
+  final int warnDays;
+
   DeviceSettings copyWith({
     String? Function()? language,
     AppTheme? theme,
@@ -52,6 +57,7 @@ class DeviceSettings {
     String? giverName,
     String? Function()? syncFolder,
     bool? reminders,
+    int? warnDays,
   }) => DeviceSettings(
     language: language == null ? this.language : language(),
     theme: theme ?? this.theme,
@@ -61,6 +67,7 @@ class DeviceSettings {
     giverName: giverName ?? this.giverName,
     syncFolder: syncFolder == null ? this.syncFolder : syncFolder(),
     reminders: reminders ?? this.reminders,
+    warnDays: warnDays ?? this.warnDays,
   );
 
   Map<String, dynamic> _viewJson() => {
@@ -76,6 +83,7 @@ class DeviceSettings {
     'giverName': giverName,
     'syncFolder': syncFolder,
     'reminders': reminders,
+    'warnDays': warnDays,
   };
 
   static const _profileFormat = 'household-monitor-view';

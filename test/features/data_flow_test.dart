@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:household_monitor/data/files.dart';
+import 'package:household_monitor/data/settings.dart';
 import 'package:household_monitor/features/reminders/notifier.dart';
 
 import 'harness.dart';
@@ -38,6 +39,7 @@ class FakeNotifications implements Notifications {
   Future<void> replaceAll(
     List<PlannedNotification> planned, {
     required String channel,
+    required String supplyChannel,
   }) async => this.planned = planned;
 }
 
@@ -107,5 +109,32 @@ void main() {
     await app.tapTip('Mark as taken: Iron');
     await settle();
     expect(notifications.planned.first.at, DateTime(2026, 1, 11, 20));
+  });
+
+  testWidgets('reminds before a medicine runs out or expires', (tester) async {
+    final notifications = FakeNotifications();
+    final app = AppHarness(tester, notifications: notifications);
+    final ann = await app.device.member('Ann');
+    final plan = await app.device.plan(ann, 'Iron', hours: [20]);
+    // Enough for 10 to 29 January.
+    await app.device.count(plan, 20);
+    await app.start(
+      settings: const DeviceSettings(
+        language: 'en',
+        reminders: true,
+        warnDays: 7,
+      ),
+    );
+    await tester.pump(const Duration(seconds: 1));
+    await tester.pumpAndSettle();
+    final alerts = notifications.planned.where((n) => n.supply).toList();
+    expect(
+      [for (final n in alerts) n.at],
+      [
+        for (final day in [23, 27, 29]) DateTime(2026, 1, day, 10),
+      ],
+    );
+    expect(alerts.first.body, 'Iron: Runs out on Jan 30, 2026');
+    expect(notifications.planned.where((n) => !n.supply), hasLength(14));
   });
 }
