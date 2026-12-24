@@ -686,42 +686,6 @@ class $MedicinesTable extends Medicines
         type: DriftSqlType.string,
         requiredDuringInsert: true,
       ).withConverter<List<int>>($MedicinesTable.$converterdefaultTimes);
-  static const VerificationMeta _stockMeta = const VerificationMeta('stock');
-  @override
-  late final GeneratedColumn<double> stock = GeneratedColumn<double>(
-    'stock',
-    aliasedName,
-    true,
-    type: DriftSqlType.double,
-    requiredDuringInsert: false,
-  );
-  @override
-  late final GeneratedColumnWithTypeConverter<DoseUnit?, String> stockUnit =
-      GeneratedColumn<String>(
-        'stock_unit',
-        aliasedName,
-        true,
-        type: DriftSqlType.string,
-        requiredDuringInsert: false,
-      ).withConverter<DoseUnit?>($MedicinesTable.$converterstockUnitn);
-  @override
-  late final GeneratedColumnWithTypeConverter<DateTime?, int> stockAt =
-      GeneratedColumn<int>(
-        'stock_at',
-        aliasedName,
-        true,
-        type: DriftSqlType.int,
-        requiredDuringInsert: false,
-      ).withConverter<DateTime?>($MedicinesTable.$converterstockAtn);
-  @override
-  late final GeneratedColumnWithTypeConverter<Day?, String> expires =
-      GeneratedColumn<String>(
-        'expires',
-        aliasedName,
-        true,
-        type: DriftSqlType.string,
-        requiredDuringInsert: false,
-      ).withConverter<Day?>($MedicinesTable.$converterexpiresn);
   @override
   List<GeneratedColumn> get $columns => [
     id,
@@ -735,10 +699,6 @@ class $MedicinesTable extends Medicines
     defaultUnit,
     defaultOnDemand,
     defaultTimes,
-    stock,
-    stockUnit,
-    stockAt,
-    expires,
   ];
   @override
   String get aliasedName => _alias ?? actualTableName;
@@ -804,12 +764,6 @@ class $MedicinesTable extends Medicines
     } else if (isInserting) {
       context.missing(_defaultOnDemandMeta);
     }
-    if (data.containsKey('stock')) {
-      context.handle(
-        _stockMeta,
-        stock.isAcceptableOrUnknown(data['stock']!, _stockMeta),
-      );
-    }
     return context;
   }
 
@@ -871,28 +825,6 @@ class $MedicinesTable extends Medicines
           data['${effectivePrefix}default_times'],
         )!,
       ),
-      stock: attachedDatabase.typeMapping.read(
-        DriftSqlType.double,
-        data['${effectivePrefix}stock'],
-      ),
-      stockUnit: $MedicinesTable.$converterstockUnitn.fromSql(
-        attachedDatabase.typeMapping.read(
-          DriftSqlType.string,
-          data['${effectivePrefix}stock_unit'],
-        ),
-      ),
-      stockAt: $MedicinesTable.$converterstockAtn.fromSql(
-        attachedDatabase.typeMapping.read(
-          DriftSqlType.int,
-          data['${effectivePrefix}stock_at'],
-        ),
-      ),
-      expires: $MedicinesTable.$converterexpiresn.fromSql(
-        attachedDatabase.typeMapping.read(
-          DriftSqlType.string,
-          data['${effectivePrefix}expires'],
-        ),
-      ),
     );
   }
 
@@ -909,17 +841,6 @@ class $MedicinesTable extends Medicines
       const EnumNameConverter<DoseUnit>(DoseUnit.values);
   static TypeConverter<List<int>, String> $converterdefaultTimes =
       const MinutesConverter();
-  static JsonTypeConverter2<DoseUnit, String, String> $converterstockUnit =
-      const EnumNameConverter<DoseUnit>(DoseUnit.values);
-  static JsonTypeConverter2<DoseUnit?, String?, String?> $converterstockUnitn =
-      JsonTypeConverter2.asNullable($converterstockUnit);
-  static TypeConverter<DateTime, int> $converterstockAt =
-      const MomentConverter();
-  static TypeConverter<DateTime?, int?> $converterstockAtn =
-      NullAwareTypeConverter.wrap($converterstockAt);
-  static TypeConverter<Day, String> $converterexpires = const DayConverter();
-  static TypeConverter<Day?, String?> $converterexpiresn =
-      NullAwareTypeConverter.wrap($converterexpires);
 }
 
 class Medicine extends DataClass implements Insertable<Medicine> {
@@ -934,14 +855,6 @@ class Medicine extends DataClass implements Insertable<Medicine> {
   final DoseUnit defaultUnit;
   final bool defaultOnDemand;
   final List<int> defaultTimes;
-
-  /// How much there was at [stockAt], or null when stock is not followed.
-  /// Doses taken later are subtracted when reading, so that devices which
-  /// recorded doses separately still agree after a sync.
-  final double? stock;
-  final DoseUnit? stockUnit;
-  final DateTime? stockAt;
-  final Day? expires;
   const Medicine({
     required this.id,
     required this.updatedAt,
@@ -954,10 +867,6 @@ class Medicine extends DataClass implements Insertable<Medicine> {
     required this.defaultUnit,
     required this.defaultOnDemand,
     required this.defaultTimes,
-    this.stock,
-    this.stockUnit,
-    this.stockAt,
-    this.expires,
   });
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
@@ -989,24 +898,6 @@ class Medicine extends DataClass implements Insertable<Medicine> {
         $MedicinesTable.$converterdefaultTimes.toSql(defaultTimes),
       );
     }
-    if (!nullToAbsent || stock != null) {
-      map['stock'] = Variable<double>(stock);
-    }
-    if (!nullToAbsent || stockUnit != null) {
-      map['stock_unit'] = Variable<String>(
-        $MedicinesTable.$converterstockUnitn.toSql(stockUnit),
-      );
-    }
-    if (!nullToAbsent || stockAt != null) {
-      map['stock_at'] = Variable<int>(
-        $MedicinesTable.$converterstockAtn.toSql(stockAt),
-      );
-    }
-    if (!nullToAbsent || expires != null) {
-      map['expires'] = Variable<String>(
-        $MedicinesTable.$converterexpiresn.toSql(expires),
-      );
-    }
     return map;
   }
 
@@ -1023,18 +914,6 @@ class Medicine extends DataClass implements Insertable<Medicine> {
       defaultUnit: Value(defaultUnit),
       defaultOnDemand: Value(defaultOnDemand),
       defaultTimes: Value(defaultTimes),
-      stock: stock == null && nullToAbsent
-          ? const Value.absent()
-          : Value(stock),
-      stockUnit: stockUnit == null && nullToAbsent
-          ? const Value.absent()
-          : Value(stockUnit),
-      stockAt: stockAt == null && nullToAbsent
-          ? const Value.absent()
-          : Value(stockAt),
-      expires: expires == null && nullToAbsent
-          ? const Value.absent()
-          : Value(expires),
     );
   }
 
@@ -1059,12 +938,6 @@ class Medicine extends DataClass implements Insertable<Medicine> {
       ),
       defaultOnDemand: serializer.fromJson<bool>(json['defaultOnDemand']),
       defaultTimes: serializer.fromJson<List<int>>(json['defaultTimes']),
-      stock: serializer.fromJson<double?>(json['stock']),
-      stockUnit: $MedicinesTable.$converterstockUnitn.fromJson(
-        serializer.fromJson<String?>(json['stockUnit']),
-      ),
-      stockAt: serializer.fromJson<DateTime?>(json['stockAt']),
-      expires: serializer.fromJson<Day?>(json['expires']),
     );
   }
   @override
@@ -1086,12 +959,6 @@ class Medicine extends DataClass implements Insertable<Medicine> {
       ),
       'defaultOnDemand': serializer.toJson<bool>(defaultOnDemand),
       'defaultTimes': serializer.toJson<List<int>>(defaultTimes),
-      'stock': serializer.toJson<double?>(stock),
-      'stockUnit': serializer.toJson<String?>(
-        $MedicinesTable.$converterstockUnitn.toJson(stockUnit),
-      ),
-      'stockAt': serializer.toJson<DateTime?>(stockAt),
-      'expires': serializer.toJson<Day?>(expires),
     };
   }
 
@@ -1107,10 +974,6 @@ class Medicine extends DataClass implements Insertable<Medicine> {
     DoseUnit? defaultUnit,
     bool? defaultOnDemand,
     List<int>? defaultTimes,
-    Value<double?> stock = const Value.absent(),
-    Value<DoseUnit?> stockUnit = const Value.absent(),
-    Value<DateTime?> stockAt = const Value.absent(),
-    Value<Day?> expires = const Value.absent(),
   }) => Medicine(
     id: id ?? this.id,
     updatedAt: updatedAt ?? this.updatedAt,
@@ -1123,10 +986,6 @@ class Medicine extends DataClass implements Insertable<Medicine> {
     defaultUnit: defaultUnit ?? this.defaultUnit,
     defaultOnDemand: defaultOnDemand ?? this.defaultOnDemand,
     defaultTimes: defaultTimes ?? this.defaultTimes,
-    stock: stock.present ? stock.value : this.stock,
-    stockUnit: stockUnit.present ? stockUnit.value : this.stockUnit,
-    stockAt: stockAt.present ? stockAt.value : this.stockAt,
-    expires: expires.present ? expires.value : this.expires,
   );
   Medicine copyWithCompanion(MedicinesCompanion data) {
     return Medicine(
@@ -1149,10 +1008,6 @@ class Medicine extends DataClass implements Insertable<Medicine> {
       defaultTimes: data.defaultTimes.present
           ? data.defaultTimes.value
           : this.defaultTimes,
-      stock: data.stock.present ? data.stock.value : this.stock,
-      stockUnit: data.stockUnit.present ? data.stockUnit.value : this.stockUnit,
-      stockAt: data.stockAt.present ? data.stockAt.value : this.stockAt,
-      expires: data.expires.present ? data.expires.value : this.expires,
     );
   }
 
@@ -1169,11 +1024,7 @@ class Medicine extends DataClass implements Insertable<Medicine> {
           ..write('defaultAmount: $defaultAmount, ')
           ..write('defaultUnit: $defaultUnit, ')
           ..write('defaultOnDemand: $defaultOnDemand, ')
-          ..write('defaultTimes: $defaultTimes, ')
-          ..write('stock: $stock, ')
-          ..write('stockUnit: $stockUnit, ')
-          ..write('stockAt: $stockAt, ')
-          ..write('expires: $expires')
+          ..write('defaultTimes: $defaultTimes')
           ..write(')'))
         .toString();
   }
@@ -1191,10 +1042,6 @@ class Medicine extends DataClass implements Insertable<Medicine> {
     defaultUnit,
     defaultOnDemand,
     defaultTimes,
-    stock,
-    stockUnit,
-    stockAt,
-    expires,
   );
   @override
   bool operator ==(Object other) =>
@@ -1210,11 +1057,7 @@ class Medicine extends DataClass implements Insertable<Medicine> {
           other.defaultAmount == this.defaultAmount &&
           other.defaultUnit == this.defaultUnit &&
           other.defaultOnDemand == this.defaultOnDemand &&
-          other.defaultTimes == this.defaultTimes &&
-          other.stock == this.stock &&
-          other.stockUnit == this.stockUnit &&
-          other.stockAt == this.stockAt &&
-          other.expires == this.expires);
+          other.defaultTimes == this.defaultTimes);
 }
 
 class MedicinesCompanion extends UpdateCompanion<Medicine> {
@@ -1229,10 +1072,6 @@ class MedicinesCompanion extends UpdateCompanion<Medicine> {
   final Value<DoseUnit> defaultUnit;
   final Value<bool> defaultOnDemand;
   final Value<List<int>> defaultTimes;
-  final Value<double?> stock;
-  final Value<DoseUnit?> stockUnit;
-  final Value<DateTime?> stockAt;
-  final Value<Day?> expires;
   final Value<int> rowid;
   const MedicinesCompanion({
     this.id = const Value.absent(),
@@ -1246,10 +1085,6 @@ class MedicinesCompanion extends UpdateCompanion<Medicine> {
     this.defaultUnit = const Value.absent(),
     this.defaultOnDemand = const Value.absent(),
     this.defaultTimes = const Value.absent(),
-    this.stock = const Value.absent(),
-    this.stockUnit = const Value.absent(),
-    this.stockAt = const Value.absent(),
-    this.expires = const Value.absent(),
     this.rowid = const Value.absent(),
   });
   MedicinesCompanion.insert({
@@ -1264,10 +1099,6 @@ class MedicinesCompanion extends UpdateCompanion<Medicine> {
     required DoseUnit defaultUnit,
     required bool defaultOnDemand,
     required List<int> defaultTimes,
-    this.stock = const Value.absent(),
-    this.stockUnit = const Value.absent(),
-    this.stockAt = const Value.absent(),
-    this.expires = const Value.absent(),
     this.rowid = const Value.absent(),
   }) : id = Value(id),
        updatedAt = Value(updatedAt),
@@ -1290,10 +1121,6 @@ class MedicinesCompanion extends UpdateCompanion<Medicine> {
     Expression<String>? defaultUnit,
     Expression<bool>? defaultOnDemand,
     Expression<String>? defaultTimes,
-    Expression<double>? stock,
-    Expression<String>? stockUnit,
-    Expression<int>? stockAt,
-    Expression<String>? expires,
     Expression<int>? rowid,
   }) {
     return RawValuesInsertable({
@@ -1308,10 +1135,6 @@ class MedicinesCompanion extends UpdateCompanion<Medicine> {
       if (defaultUnit != null) 'default_unit': defaultUnit,
       if (defaultOnDemand != null) 'default_on_demand': defaultOnDemand,
       if (defaultTimes != null) 'default_times': defaultTimes,
-      if (stock != null) 'stock': stock,
-      if (stockUnit != null) 'stock_unit': stockUnit,
-      if (stockAt != null) 'stock_at': stockAt,
-      if (expires != null) 'expires': expires,
       if (rowid != null) 'rowid': rowid,
     });
   }
@@ -1328,10 +1151,6 @@ class MedicinesCompanion extends UpdateCompanion<Medicine> {
     Value<DoseUnit>? defaultUnit,
     Value<bool>? defaultOnDemand,
     Value<List<int>>? defaultTimes,
-    Value<double?>? stock,
-    Value<DoseUnit?>? stockUnit,
-    Value<DateTime?>? stockAt,
-    Value<Day?>? expires,
     Value<int>? rowid,
   }) {
     return MedicinesCompanion(
@@ -1346,10 +1165,6 @@ class MedicinesCompanion extends UpdateCompanion<Medicine> {
       defaultUnit: defaultUnit ?? this.defaultUnit,
       defaultOnDemand: defaultOnDemand ?? this.defaultOnDemand,
       defaultTimes: defaultTimes ?? this.defaultTimes,
-      stock: stock ?? this.stock,
-      stockUnit: stockUnit ?? this.stockUnit,
-      stockAt: stockAt ?? this.stockAt,
-      expires: expires ?? this.expires,
       rowid: rowid ?? this.rowid,
     );
   }
@@ -1398,24 +1213,6 @@ class MedicinesCompanion extends UpdateCompanion<Medicine> {
         $MedicinesTable.$converterdefaultTimes.toSql(defaultTimes.value),
       );
     }
-    if (stock.present) {
-      map['stock'] = Variable<double>(stock.value);
-    }
-    if (stockUnit.present) {
-      map['stock_unit'] = Variable<String>(
-        $MedicinesTable.$converterstockUnitn.toSql(stockUnit.value),
-      );
-    }
-    if (stockAt.present) {
-      map['stock_at'] = Variable<int>(
-        $MedicinesTable.$converterstockAtn.toSql(stockAt.value),
-      );
-    }
-    if (expires.present) {
-      map['expires'] = Variable<String>(
-        $MedicinesTable.$converterexpiresn.toSql(expires.value),
-      );
-    }
     if (rowid.present) {
       map['rowid'] = Variable<int>(rowid.value);
     }
@@ -1436,10 +1233,576 @@ class MedicinesCompanion extends UpdateCompanion<Medicine> {
           ..write('defaultUnit: $defaultUnit, ')
           ..write('defaultOnDemand: $defaultOnDemand, ')
           ..write('defaultTimes: $defaultTimes, ')
-          ..write('stock: $stock, ')
-          ..write('stockUnit: $stockUnit, ')
-          ..write('stockAt: $stockAt, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
+class $PackagesTable extends Packages with TableInfo<$PackagesTable, Package> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $PackagesTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _idMeta = const VerificationMeta('id');
+  @override
+  late final GeneratedColumn<String> id = GeneratedColumn<String>(
+    'id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _updatedAtMeta = const VerificationMeta(
+    'updatedAt',
+  );
+  @override
+  late final GeneratedColumn<int> updatedAt = GeneratedColumn<int>(
+    'updated_at',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _updatedByMeta = const VerificationMeta(
+    'updatedBy',
+  );
+  @override
+  late final GeneratedColumn<String> updatedBy = GeneratedColumn<String>(
+    'updated_by',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _deletedMeta = const VerificationMeta(
+    'deleted',
+  );
+  @override
+  late final GeneratedColumn<bool> deleted = GeneratedColumn<bool>(
+    'deleted',
+    aliasedName,
+    false,
+    type: DriftSqlType.bool,
+    requiredDuringInsert: false,
+    defaultConstraints: GeneratedColumn.constraintIsAlways(
+      'CHECK ("deleted" IN (0, 1))',
+    ),
+    defaultValue: const Constant(false),
+  );
+  static const VerificationMeta _medicineIdMeta = const VerificationMeta(
+    'medicineId',
+  );
+  @override
+  late final GeneratedColumn<String> medicineId = GeneratedColumn<String>(
+    'medicine_id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _amountMeta = const VerificationMeta('amount');
+  @override
+  late final GeneratedColumn<double> amount = GeneratedColumn<double>(
+    'amount',
+    aliasedName,
+    true,
+    type: DriftSqlType.double,
+    requiredDuringInsert: false,
+  );
+  @override
+  late final GeneratedColumnWithTypeConverter<DoseUnit, String> unit =
+      GeneratedColumn<String>(
+        'unit',
+        aliasedName,
+        false,
+        type: DriftSqlType.string,
+        requiredDuringInsert: true,
+      ).withConverter<DoseUnit>($PackagesTable.$converterunit);
+  @override
+  late final GeneratedColumnWithTypeConverter<Day?, String> expires =
+      GeneratedColumn<String>(
+        'expires',
+        aliasedName,
+        true,
+        type: DriftSqlType.string,
+        requiredDuringInsert: false,
+      ).withConverter<Day?>($PackagesTable.$converterexpiresn);
+  @override
+  late final GeneratedColumnWithTypeConverter<DateTime, int> countedAt =
+      GeneratedColumn<int>(
+        'counted_at',
+        aliasedName,
+        false,
+        type: DriftSqlType.int,
+        requiredDuringInsert: true,
+      ).withConverter<DateTime>($PackagesTable.$convertercountedAt);
+  @override
+  List<GeneratedColumn> get $columns => [
+    id,
+    updatedAt,
+    updatedBy,
+    deleted,
+    medicineId,
+    amount,
+    unit,
+    expires,
+    countedAt,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'packages';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<Package> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('id')) {
+      context.handle(_idMeta, id.isAcceptableOrUnknown(data['id']!, _idMeta));
+    } else if (isInserting) {
+      context.missing(_idMeta);
+    }
+    if (data.containsKey('updated_at')) {
+      context.handle(
+        _updatedAtMeta,
+        updatedAt.isAcceptableOrUnknown(data['updated_at']!, _updatedAtMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_updatedAtMeta);
+    }
+    if (data.containsKey('updated_by')) {
+      context.handle(
+        _updatedByMeta,
+        updatedBy.isAcceptableOrUnknown(data['updated_by']!, _updatedByMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_updatedByMeta);
+    }
+    if (data.containsKey('deleted')) {
+      context.handle(
+        _deletedMeta,
+        deleted.isAcceptableOrUnknown(data['deleted']!, _deletedMeta),
+      );
+    }
+    if (data.containsKey('medicine_id')) {
+      context.handle(
+        _medicineIdMeta,
+        medicineId.isAcceptableOrUnknown(data['medicine_id']!, _medicineIdMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_medicineIdMeta);
+    }
+    if (data.containsKey('amount')) {
+      context.handle(
+        _amountMeta,
+        amount.isAcceptableOrUnknown(data['amount']!, _amountMeta),
+      );
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {id};
+  @override
+  Package map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return Package(
+      id: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}id'],
+      )!,
+      updatedAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}updated_at'],
+      )!,
+      updatedBy: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}updated_by'],
+      )!,
+      deleted: attachedDatabase.typeMapping.read(
+        DriftSqlType.bool,
+        data['${effectivePrefix}deleted'],
+      )!,
+      medicineId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}medicine_id'],
+      )!,
+      amount: attachedDatabase.typeMapping.read(
+        DriftSqlType.double,
+        data['${effectivePrefix}amount'],
+      ),
+      unit: $PackagesTable.$converterunit.fromSql(
+        attachedDatabase.typeMapping.read(
+          DriftSqlType.string,
+          data['${effectivePrefix}unit'],
+        )!,
+      ),
+      expires: $PackagesTable.$converterexpiresn.fromSql(
+        attachedDatabase.typeMapping.read(
+          DriftSqlType.string,
+          data['${effectivePrefix}expires'],
+        ),
+      ),
+      countedAt: $PackagesTable.$convertercountedAt.fromSql(
+        attachedDatabase.typeMapping.read(
+          DriftSqlType.int,
+          data['${effectivePrefix}counted_at'],
+        )!,
+      ),
+    );
+  }
+
+  @override
+  $PackagesTable createAlias(String alias) {
+    return $PackagesTable(attachedDatabase, alias);
+  }
+
+  static JsonTypeConverter2<DoseUnit, String, String> $converterunit =
+      const EnumNameConverter<DoseUnit>(DoseUnit.values);
+  static TypeConverter<Day, String> $converterexpires = const DayConverter();
+  static TypeConverter<Day?, String?> $converterexpiresn =
+      NullAwareTypeConverter.wrap($converterexpires);
+  static TypeConverter<DateTime, int> $convertercountedAt =
+      const MomentConverter();
+}
+
+class Package extends DataClass implements Insertable<Package> {
+  final String id;
+  final int updatedAt;
+  final String updatedBy;
+  final bool deleted;
+  final String medicineId;
+
+  /// How much there was at [countedAt], or null when only the expiry date is
+  /// followed. Doses taken later are subtracted when reading, so that devices
+  /// which recorded doses separately still agree after a sync.
+  final double? amount;
+  final DoseUnit unit;
+  final Day? expires;
+  final DateTime countedAt;
+  const Package({
+    required this.id,
+    required this.updatedAt,
+    required this.updatedBy,
+    required this.deleted,
+    required this.medicineId,
+    this.amount,
+    required this.unit,
+    this.expires,
+    required this.countedAt,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['id'] = Variable<String>(id);
+    map['updated_at'] = Variable<int>(updatedAt);
+    map['updated_by'] = Variable<String>(updatedBy);
+    map['deleted'] = Variable<bool>(deleted);
+    map['medicine_id'] = Variable<String>(medicineId);
+    if (!nullToAbsent || amount != null) {
+      map['amount'] = Variable<double>(amount);
+    }
+    {
+      map['unit'] = Variable<String>($PackagesTable.$converterunit.toSql(unit));
+    }
+    if (!nullToAbsent || expires != null) {
+      map['expires'] = Variable<String>(
+        $PackagesTable.$converterexpiresn.toSql(expires),
+      );
+    }
+    {
+      map['counted_at'] = Variable<int>(
+        $PackagesTable.$convertercountedAt.toSql(countedAt),
+      );
+    }
+    return map;
+  }
+
+  PackagesCompanion toCompanion(bool nullToAbsent) {
+    return PackagesCompanion(
+      id: Value(id),
+      updatedAt: Value(updatedAt),
+      updatedBy: Value(updatedBy),
+      deleted: Value(deleted),
+      medicineId: Value(medicineId),
+      amount: amount == null && nullToAbsent
+          ? const Value.absent()
+          : Value(amount),
+      unit: Value(unit),
+      expires: expires == null && nullToAbsent
+          ? const Value.absent()
+          : Value(expires),
+      countedAt: Value(countedAt),
+    );
+  }
+
+  factory Package.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return Package(
+      id: serializer.fromJson<String>(json['id']),
+      updatedAt: serializer.fromJson<int>(json['updatedAt']),
+      updatedBy: serializer.fromJson<String>(json['updatedBy']),
+      deleted: serializer.fromJson<bool>(json['deleted']),
+      medicineId: serializer.fromJson<String>(json['medicineId']),
+      amount: serializer.fromJson<double?>(json['amount']),
+      unit: $PackagesTable.$converterunit.fromJson(
+        serializer.fromJson<String>(json['unit']),
+      ),
+      expires: serializer.fromJson<Day?>(json['expires']),
+      countedAt: serializer.fromJson<DateTime>(json['countedAt']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'id': serializer.toJson<String>(id),
+      'updatedAt': serializer.toJson<int>(updatedAt),
+      'updatedBy': serializer.toJson<String>(updatedBy),
+      'deleted': serializer.toJson<bool>(deleted),
+      'medicineId': serializer.toJson<String>(medicineId),
+      'amount': serializer.toJson<double?>(amount),
+      'unit': serializer.toJson<String>(
+        $PackagesTable.$converterunit.toJson(unit),
+      ),
+      'expires': serializer.toJson<Day?>(expires),
+      'countedAt': serializer.toJson<DateTime>(countedAt),
+    };
+  }
+
+  Package copyWith({
+    String? id,
+    int? updatedAt,
+    String? updatedBy,
+    bool? deleted,
+    String? medicineId,
+    Value<double?> amount = const Value.absent(),
+    DoseUnit? unit,
+    Value<Day?> expires = const Value.absent(),
+    DateTime? countedAt,
+  }) => Package(
+    id: id ?? this.id,
+    updatedAt: updatedAt ?? this.updatedAt,
+    updatedBy: updatedBy ?? this.updatedBy,
+    deleted: deleted ?? this.deleted,
+    medicineId: medicineId ?? this.medicineId,
+    amount: amount.present ? amount.value : this.amount,
+    unit: unit ?? this.unit,
+    expires: expires.present ? expires.value : this.expires,
+    countedAt: countedAt ?? this.countedAt,
+  );
+  Package copyWithCompanion(PackagesCompanion data) {
+    return Package(
+      id: data.id.present ? data.id.value : this.id,
+      updatedAt: data.updatedAt.present ? data.updatedAt.value : this.updatedAt,
+      updatedBy: data.updatedBy.present ? data.updatedBy.value : this.updatedBy,
+      deleted: data.deleted.present ? data.deleted.value : this.deleted,
+      medicineId: data.medicineId.present
+          ? data.medicineId.value
+          : this.medicineId,
+      amount: data.amount.present ? data.amount.value : this.amount,
+      unit: data.unit.present ? data.unit.value : this.unit,
+      expires: data.expires.present ? data.expires.value : this.expires,
+      countedAt: data.countedAt.present ? data.countedAt.value : this.countedAt,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('Package(')
+          ..write('id: $id, ')
+          ..write('updatedAt: $updatedAt, ')
+          ..write('updatedBy: $updatedBy, ')
+          ..write('deleted: $deleted, ')
+          ..write('medicineId: $medicineId, ')
+          ..write('amount: $amount, ')
+          ..write('unit: $unit, ')
           ..write('expires: $expires, ')
+          ..write('countedAt: $countedAt')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode => Object.hash(
+    id,
+    updatedAt,
+    updatedBy,
+    deleted,
+    medicineId,
+    amount,
+    unit,
+    expires,
+    countedAt,
+  );
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is Package &&
+          other.id == this.id &&
+          other.updatedAt == this.updatedAt &&
+          other.updatedBy == this.updatedBy &&
+          other.deleted == this.deleted &&
+          other.medicineId == this.medicineId &&
+          other.amount == this.amount &&
+          other.unit == this.unit &&
+          other.expires == this.expires &&
+          other.countedAt == this.countedAt);
+}
+
+class PackagesCompanion extends UpdateCompanion<Package> {
+  final Value<String> id;
+  final Value<int> updatedAt;
+  final Value<String> updatedBy;
+  final Value<bool> deleted;
+  final Value<String> medicineId;
+  final Value<double?> amount;
+  final Value<DoseUnit> unit;
+  final Value<Day?> expires;
+  final Value<DateTime> countedAt;
+  final Value<int> rowid;
+  const PackagesCompanion({
+    this.id = const Value.absent(),
+    this.updatedAt = const Value.absent(),
+    this.updatedBy = const Value.absent(),
+    this.deleted = const Value.absent(),
+    this.medicineId = const Value.absent(),
+    this.amount = const Value.absent(),
+    this.unit = const Value.absent(),
+    this.expires = const Value.absent(),
+    this.countedAt = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  PackagesCompanion.insert({
+    required String id,
+    required int updatedAt,
+    required String updatedBy,
+    this.deleted = const Value.absent(),
+    required String medicineId,
+    this.amount = const Value.absent(),
+    required DoseUnit unit,
+    this.expires = const Value.absent(),
+    required DateTime countedAt,
+    this.rowid = const Value.absent(),
+  }) : id = Value(id),
+       updatedAt = Value(updatedAt),
+       updatedBy = Value(updatedBy),
+       medicineId = Value(medicineId),
+       unit = Value(unit),
+       countedAt = Value(countedAt);
+  static Insertable<Package> custom({
+    Expression<String>? id,
+    Expression<int>? updatedAt,
+    Expression<String>? updatedBy,
+    Expression<bool>? deleted,
+    Expression<String>? medicineId,
+    Expression<double>? amount,
+    Expression<String>? unit,
+    Expression<String>? expires,
+    Expression<int>? countedAt,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (id != null) 'id': id,
+      if (updatedAt != null) 'updated_at': updatedAt,
+      if (updatedBy != null) 'updated_by': updatedBy,
+      if (deleted != null) 'deleted': deleted,
+      if (medicineId != null) 'medicine_id': medicineId,
+      if (amount != null) 'amount': amount,
+      if (unit != null) 'unit': unit,
+      if (expires != null) 'expires': expires,
+      if (countedAt != null) 'counted_at': countedAt,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  PackagesCompanion copyWith({
+    Value<String>? id,
+    Value<int>? updatedAt,
+    Value<String>? updatedBy,
+    Value<bool>? deleted,
+    Value<String>? medicineId,
+    Value<double?>? amount,
+    Value<DoseUnit>? unit,
+    Value<Day?>? expires,
+    Value<DateTime>? countedAt,
+    Value<int>? rowid,
+  }) {
+    return PackagesCompanion(
+      id: id ?? this.id,
+      updatedAt: updatedAt ?? this.updatedAt,
+      updatedBy: updatedBy ?? this.updatedBy,
+      deleted: deleted ?? this.deleted,
+      medicineId: medicineId ?? this.medicineId,
+      amount: amount ?? this.amount,
+      unit: unit ?? this.unit,
+      expires: expires ?? this.expires,
+      countedAt: countedAt ?? this.countedAt,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (id.present) {
+      map['id'] = Variable<String>(id.value);
+    }
+    if (updatedAt.present) {
+      map['updated_at'] = Variable<int>(updatedAt.value);
+    }
+    if (updatedBy.present) {
+      map['updated_by'] = Variable<String>(updatedBy.value);
+    }
+    if (deleted.present) {
+      map['deleted'] = Variable<bool>(deleted.value);
+    }
+    if (medicineId.present) {
+      map['medicine_id'] = Variable<String>(medicineId.value);
+    }
+    if (amount.present) {
+      map['amount'] = Variable<double>(amount.value);
+    }
+    if (unit.present) {
+      map['unit'] = Variable<String>(
+        $PackagesTable.$converterunit.toSql(unit.value),
+      );
+    }
+    if (expires.present) {
+      map['expires'] = Variable<String>(
+        $PackagesTable.$converterexpiresn.toSql(expires.value),
+      );
+    }
+    if (countedAt.present) {
+      map['counted_at'] = Variable<int>(
+        $PackagesTable.$convertercountedAt.toSql(countedAt.value),
+      );
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('PackagesCompanion(')
+          ..write('id: $id, ')
+          ..write('updatedAt: $updatedAt, ')
+          ..write('updatedBy: $updatedBy, ')
+          ..write('deleted: $deleted, ')
+          ..write('medicineId: $medicineId, ')
+          ..write('amount: $amount, ')
+          ..write('unit: $unit, ')
+          ..write('expires: $expires, ')
+          ..write('countedAt: $countedAt, ')
           ..write('rowid: $rowid')
           ..write(')'))
         .toString();
@@ -3333,9 +3696,14 @@ abstract class _$AppDatabase extends GeneratedDatabase {
   $AppDatabaseManager get managers => $AppDatabaseManager(this);
   late final $MembersTable members = $MembersTable(this);
   late final $MedicinesTable medicines = $MedicinesTable(this);
+  late final $PackagesTable packages = $PackagesTable(this);
   late final $PlansTable plans = $PlansTable(this);
   late final $DoseLogsTable doseLogs = $DoseLogsTable(this);
   late final $MeasurementsTable measurements = $MeasurementsTable(this);
+  late final Index packagesMedicine = Index(
+    'packages_medicine',
+    'CREATE INDEX packages_medicine ON packages (medicine_id)',
+  );
   late final Index doseLogsDay = Index(
     'dose_logs_day',
     'CREATE INDEX dose_logs_day ON dose_logs (day)',
@@ -3355,9 +3723,11 @@ abstract class _$AppDatabase extends GeneratedDatabase {
   List<DatabaseSchemaEntity> get allSchemaEntities => [
     members,
     medicines,
+    packages,
     plans,
     doseLogs,
     measurements,
+    packagesMedicine,
     doseLogsDay,
     doseLogsMoment,
     measurementsMember,
@@ -3660,10 +4030,6 @@ typedef $$MedicinesTableCreateCompanionBuilder = MedicinesCompanion Function({
   required DoseUnit defaultUnit,
   required bool defaultOnDemand,
   required List<int> defaultTimes,
-  Value<double?> stock,
-  Value<DoseUnit?> stockUnit,
-  Value<DateTime?> stockAt,
-  Value<Day?> expires,
   Value<int> rowid,
 });
 typedef $$MedicinesTableUpdateCompanionBuilder = MedicinesCompanion Function({
@@ -3678,10 +4044,6 @@ typedef $$MedicinesTableUpdateCompanionBuilder = MedicinesCompanion Function({
   Value<DoseUnit> defaultUnit,
   Value<bool> defaultOnDemand,
   Value<List<int>> defaultTimes,
-  Value<double?> stock,
-  Value<DoseUnit?> stockUnit,
-  Value<DateTime?> stockAt,
-  Value<Day?> expires,
   Value<int> rowid,
 });
 
@@ -3752,29 +4114,6 @@ class $$MedicinesTableFilterComposer
     column: $table.defaultTimes,
     builder: (column) => ColumnWithTypeConverterFilters(column),
   );
-
-  ColumnFilters<double> get stock => $composableBuilder(
-    column: $table.stock,
-    builder: (column) => ColumnFilters(column),
-  );
-
-  ColumnWithTypeConverterFilters<DoseUnit?, DoseUnit, String> get stockUnit =>
-      $composableBuilder(
-        column: $table.stockUnit,
-        builder: (column) => ColumnWithTypeConverterFilters(column),
-      );
-
-  ColumnWithTypeConverterFilters<DateTime?, DateTime, int> get stockAt =>
-      $composableBuilder(
-        column: $table.stockAt,
-        builder: (column) => ColumnWithTypeConverterFilters(column),
-      );
-
-  ColumnWithTypeConverterFilters<Day?, Day, String> get expires =>
-      $composableBuilder(
-        column: $table.expires,
-        builder: (column) => ColumnWithTypeConverterFilters(column),
-      );
 }
 
 class $$MedicinesTableOrderingComposer
@@ -3840,26 +4179,6 @@ class $$MedicinesTableOrderingComposer
     column: $table.defaultTimes,
     builder: (column) => ColumnOrderings(column),
   );
-
-  ColumnOrderings<double> get stock => $composableBuilder(
-    column: $table.stock,
-    builder: (column) => ColumnOrderings(column),
-  );
-
-  ColumnOrderings<String> get stockUnit => $composableBuilder(
-    column: $table.stockUnit,
-    builder: (column) => ColumnOrderings(column),
-  );
-
-  ColumnOrderings<int> get stockAt => $composableBuilder(
-    column: $table.stockAt,
-    builder: (column) => ColumnOrderings(column),
-  );
-
-  ColumnOrderings<String> get expires => $composableBuilder(
-    column: $table.expires,
-    builder: (column) => ColumnOrderings(column),
-  );
 }
 
 class $$MedicinesTableAnnotationComposer
@@ -3914,18 +4233,6 @@ class $$MedicinesTableAnnotationComposer
         column: $table.defaultTimes,
         builder: (column) => column,
       );
-
-  GeneratedColumn<double> get stock =>
-      $composableBuilder(column: $table.stock, builder: (column) => column);
-
-  GeneratedColumnWithTypeConverter<DoseUnit?, String> get stockUnit =>
-      $composableBuilder(column: $table.stockUnit, builder: (column) => column);
-
-  GeneratedColumnWithTypeConverter<DateTime?, int> get stockAt =>
-      $composableBuilder(column: $table.stockAt, builder: (column) => column);
-
-  GeneratedColumnWithTypeConverter<Day?, String> get expires =>
-      $composableBuilder(column: $table.expires, builder: (column) => column);
 }
 
 class $$MedicinesTableTableManager
@@ -3967,10 +4274,6 @@ class $$MedicinesTableTableManager
                 Value<DoseUnit> defaultUnit = const Value.absent(),
                 Value<bool> defaultOnDemand = const Value.absent(),
                 Value<List<int>> defaultTimes = const Value.absent(),
-                Value<double?> stock = const Value.absent(),
-                Value<DoseUnit?> stockUnit = const Value.absent(),
-                Value<DateTime?> stockAt = const Value.absent(),
-                Value<Day?> expires = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => MedicinesCompanion(
                 id: id,
@@ -3984,10 +4287,6 @@ class $$MedicinesTableTableManager
                 defaultUnit: defaultUnit,
                 defaultOnDemand: defaultOnDemand,
                 defaultTimes: defaultTimes,
-                stock: stock,
-                stockUnit: stockUnit,
-                stockAt: stockAt,
-                expires: expires,
                 rowid: rowid,
               ),
           createCompanionCallback:
@@ -4003,10 +4302,6 @@ class $$MedicinesTableTableManager
                 required DoseUnit defaultUnit,
                 required bool defaultOnDemand,
                 required List<int> defaultTimes,
-                Value<double?> stock = const Value.absent(),
-                Value<DoseUnit?> stockUnit = const Value.absent(),
-                Value<DateTime?> stockAt = const Value.absent(),
-                Value<Day?> expires = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => MedicinesCompanion.insert(
                 id: id,
@@ -4020,10 +4315,6 @@ class $$MedicinesTableTableManager
                 defaultUnit: defaultUnit,
                 defaultOnDemand: defaultOnDemand,
                 defaultTimes: defaultTimes,
-                stock: stock,
-                stockUnit: stockUnit,
-                stockAt: stockAt,
-                expires: expires,
                 rowid: rowid,
               ),
           withReferenceMapper: (p0) => p0
@@ -4055,6 +4346,288 @@ typedef $$MedicinesTableProcessedTableManager =
       $$MedicinesTableUpdateCompanionBuilder,
       (Medicine, BaseReferences<_$AppDatabase, $MedicinesTable, Medicine>),
       Medicine,
+      PrefetchHooks Function()
+    >;
+typedef $$PackagesTableCreateCompanionBuilder = PackagesCompanion Function({
+  required String id,
+  required int updatedAt,
+  required String updatedBy,
+  Value<bool> deleted,
+  required String medicineId,
+  Value<double?> amount,
+  required DoseUnit unit,
+  Value<Day?> expires,
+  required DateTime countedAt,
+  Value<int> rowid,
+});
+typedef $$PackagesTableUpdateCompanionBuilder = PackagesCompanion Function({
+  Value<String> id,
+  Value<int> updatedAt,
+  Value<String> updatedBy,
+  Value<bool> deleted,
+  Value<String> medicineId,
+  Value<double?> amount,
+  Value<DoseUnit> unit,
+  Value<Day?> expires,
+  Value<DateTime> countedAt,
+  Value<int> rowid,
+});
+
+class $$PackagesTableFilterComposer
+    extends Composer<_$AppDatabase, $PackagesTable> {
+  $$PackagesTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<String> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get updatedAt => $composableBuilder(
+    column: $table.updatedAt,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get updatedBy => $composableBuilder(
+    column: $table.updatedBy,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<bool> get deleted => $composableBuilder(
+    column: $table.deleted,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get medicineId => $composableBuilder(
+    column: $table.medicineId,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<double> get amount => $composableBuilder(
+    column: $table.amount,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnWithTypeConverterFilters<DoseUnit, DoseUnit, String> get unit =>
+      $composableBuilder(
+        column: $table.unit,
+        builder: (column) => ColumnWithTypeConverterFilters(column),
+      );
+
+  ColumnWithTypeConverterFilters<Day?, Day, String> get expires =>
+      $composableBuilder(
+        column: $table.expires,
+        builder: (column) => ColumnWithTypeConverterFilters(column),
+      );
+
+  ColumnWithTypeConverterFilters<DateTime, DateTime, int> get countedAt =>
+      $composableBuilder(
+        column: $table.countedAt,
+        builder: (column) => ColumnWithTypeConverterFilters(column),
+      );
+}
+
+class $$PackagesTableOrderingComposer
+    extends Composer<_$AppDatabase, $PackagesTable> {
+  $$PackagesTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<String> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get updatedAt => $composableBuilder(
+    column: $table.updatedAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get updatedBy => $composableBuilder(
+    column: $table.updatedBy,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<bool> get deleted => $composableBuilder(
+    column: $table.deleted,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get medicineId => $composableBuilder(
+    column: $table.medicineId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<double> get amount => $composableBuilder(
+    column: $table.amount,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get unit => $composableBuilder(
+    column: $table.unit,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get expires => $composableBuilder(
+    column: $table.expires,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get countedAt => $composableBuilder(
+    column: $table.countedAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$PackagesTableAnnotationComposer
+    extends Composer<_$AppDatabase, $PackagesTable> {
+  $$PackagesTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<String> get id =>
+      $composableBuilder(column: $table.id, builder: (column) => column);
+
+  GeneratedColumn<int> get updatedAt =>
+      $composableBuilder(column: $table.updatedAt, builder: (column) => column);
+
+  GeneratedColumn<String> get updatedBy =>
+      $composableBuilder(column: $table.updatedBy, builder: (column) => column);
+
+  GeneratedColumn<bool> get deleted =>
+      $composableBuilder(column: $table.deleted, builder: (column) => column);
+
+  GeneratedColumn<String> get medicineId => $composableBuilder(
+    column: $table.medicineId,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<double> get amount =>
+      $composableBuilder(column: $table.amount, builder: (column) => column);
+
+  GeneratedColumnWithTypeConverter<DoseUnit, String> get unit =>
+      $composableBuilder(column: $table.unit, builder: (column) => column);
+
+  GeneratedColumnWithTypeConverter<Day?, String> get expires =>
+      $composableBuilder(column: $table.expires, builder: (column) => column);
+
+  GeneratedColumnWithTypeConverter<DateTime, int> get countedAt =>
+      $composableBuilder(column: $table.countedAt, builder: (column) => column);
+}
+
+class $$PackagesTableTableManager
+    extends
+        RootTableManager<
+          _$AppDatabase,
+          $PackagesTable,
+          Package,
+          $$PackagesTableFilterComposer,
+          $$PackagesTableOrderingComposer,
+          $$PackagesTableAnnotationComposer,
+          $$PackagesTableCreateCompanionBuilder,
+          $$PackagesTableUpdateCompanionBuilder,
+          (Package, BaseReferences<_$AppDatabase, $PackagesTable, Package>),
+          Package,
+          PrefetchHooks Function()
+        > {
+  $$PackagesTableTableManager(_$AppDatabase db, $PackagesTable table)
+    : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$PackagesTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () =>
+              $$PackagesTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () =>
+              $$PackagesTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<String> id = const Value.absent(),
+                Value<int> updatedAt = const Value.absent(),
+                Value<String> updatedBy = const Value.absent(),
+                Value<bool> deleted = const Value.absent(),
+                Value<String> medicineId = const Value.absent(),
+                Value<double?> amount = const Value.absent(),
+                Value<DoseUnit> unit = const Value.absent(),
+                Value<Day?> expires = const Value.absent(),
+                Value<DateTime> countedAt = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => PackagesCompanion(
+                id: id,
+                updatedAt: updatedAt,
+                updatedBy: updatedBy,
+                deleted: deleted,
+                medicineId: medicineId,
+                amount: amount,
+                unit: unit,
+                expires: expires,
+                countedAt: countedAt,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                required String id,
+                required int updatedAt,
+                required String updatedBy,
+                Value<bool> deleted = const Value.absent(),
+                required String medicineId,
+                Value<double?> amount = const Value.absent(),
+                required DoseUnit unit,
+                Value<Day?> expires = const Value.absent(),
+                required DateTime countedAt,
+                Value<int> rowid = const Value.absent(),
+              }) => PackagesCompanion.insert(
+                id: id,
+                updatedAt: updatedAt,
+                updatedBy: updatedBy,
+                deleted: deleted,
+                medicineId: medicineId,
+                amount: amount,
+                unit: unit,
+                expires: expires,
+                countedAt: countedAt,
+                rowid: rowid,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$PackagesTable, Package>(table),
+                  BaseReferences<_$AppDatabase, $PackagesTable, Package>(
+                    db,
+                    table,
+                    e,
+                  ),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$PackagesTableProcessedTableManager =
+    ProcessedTableManager<
+      _$AppDatabase,
+      $PackagesTable,
+      Package,
+      $$PackagesTableFilterComposer,
+      $$PackagesTableOrderingComposer,
+      $$PackagesTableAnnotationComposer,
+      $$PackagesTableCreateCompanionBuilder,
+      $$PackagesTableUpdateCompanionBuilder,
+      (Package, BaseReferences<_$AppDatabase, $PackagesTable, Package>),
+      Package,
       PrefetchHooks Function()
     >;
 typedef $$PlansTableCreateCompanionBuilder = PlansCompanion Function({
@@ -4992,6 +5565,8 @@ class $AppDatabaseManager {
       $$MembersTableTableManager(_db, _db.members);
   $$MedicinesTableTableManager get medicines =>
       $$MedicinesTableTableManager(_db, _db.medicines);
+  $$PackagesTableTableManager get packages =>
+      $$PackagesTableTableManager(_db, _db.packages);
   $$PlansTableTableManager get plans =>
       $$PlansTableTableManager(_db, _db.plans);
   $$DoseLogsTableTableManager get doseLogs =>

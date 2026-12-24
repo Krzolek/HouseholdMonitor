@@ -93,14 +93,20 @@ class Medicines extends Table with Synced {
   TextColumn get defaultUnit => textEnum<DoseUnit>()();
   BoolColumn get defaultOnDemand => boolean()();
   TextColumn get defaultTimes => text().map(const MinutesConverter())();
+}
 
-  /// How much there was at [stockAt], or null when stock is not followed.
-  /// Doses taken later are subtracted when reading, so that devices which
-  /// recorded doses separately still agree after a sync.
-  RealColumn get stock => real().nullable()();
-  TextColumn get stockUnit => textEnum<DoseUnit>().nullable()();
-  IntColumn get stockAt => integer().map(const MomentConverter()).nullable()();
+/// One box or bottle of a medicine.
+@TableIndex(name: 'packages_medicine', columns: {#medicineId})
+class Packages extends Table with Synced {
+  TextColumn get medicineId => text()();
+
+  /// How much there was at [countedAt], or null when only the expiry date is
+  /// followed. Doses taken later are subtracted when reading, so that devices
+  /// which recorded doses separately still agree after a sync.
+  RealColumn get amount => real().nullable()();
+  TextColumn get unit => textEnum<DoseUnit>()();
   TextColumn get expires => text().map(const DayConverter()).nullable()();
+  IntColumn get countedAt => integer().map(const MomentConverter())();
 }
 
 class Plans extends Table with Synced {
@@ -138,7 +144,9 @@ class Measurements extends Table with Synced {
   IntColumn get moment => integer().map(const MomentConverter())();
 }
 
-@DriftDatabase(tables: [Members, Medicines, Plans, DoseLogs, Measurements])
+@DriftDatabase(
+  tables: [Members, Medicines, Packages, Plans, DoseLogs, Measurements],
+)
 class AppDatabase extends _$AppDatabase {
   AppDatabase([QueryExecutor? executor])
     : super(
@@ -154,16 +162,30 @@ class AppDatabase extends _$AppDatabase {
       );
 
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
     onUpgrade: (m, from, to) async {
-      if (from < 2) {
-        await m.addColumn(medicines, medicines.stock);
-        await m.addColumn(medicines, medicines.stockUnit);
-        await m.addColumn(medicines, medicines.stockAt);
-        await m.addColumn(medicines, medicines.expires);
+      if (from < 3) {
+        await m.createTable(packages);
+        await m.create(packagesMedicine);
+      }
+      if (from == 2) {
+        // The one stock count and expiry date become the first package. Its
+        // id is the same everywhere, so synced devices do not double it.
+        // `SnapshotCodec` does the same to older backups.
+        await customStatement(
+          'INSERT INTO packages (id, updated_at, updated_by, deleted, '
+          'medicine_id, amount, unit, expires, counted_at) '
+          'SELECT id, updated_at, updated_by, deleted, id, stock, '
+          'COALESCE(stock_unit, default_unit), expires, '
+          'COALESCE(stock_at, updated_at) FROM medicines '
+          'WHERE stock IS NOT NULL OR expires IS NOT NULL',
+        );
+        for (final old in ['stock', 'stock_unit', 'stock_at', 'expires']) {
+          await m.dropColumn(medicines, old);
+        }
       }
     },
   );

@@ -1,28 +1,28 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'package:drift/drift.dart' show Value;
-
 import '../../data/database.dart';
 import '../../data/repository.dart';
 import '../../domain/amount.dart';
 import '../../domain/day.dart';
 import '../../domain/schedule.dart';
-import '../../domain/stock.dart';
 import '../../providers.dart';
-import '../shared/date_field.dart';
 import '../shared/format.dart';
 import '../shared/widgets.dart';
 import '../today/dose_sheet.dart';
 import 'name_field.dart';
-import 'supply.dart';
+import 'packages_editor.dart';
+import 'people_chips.dart';
 import 'times_editor.dart';
 
 /// Adds or edits a bank entry. Returns its id when saved.
 class MedicineEditor extends ConsumerStatefulWidget {
-  const MedicineEditor({super.key, this.medicine});
+  const MedicineEditor({super.key, this.medicine, this.askWho = false});
 
   final Medicine? medicine;
+
+  /// Also offers to link a new medicine to people at once.
+  final bool askWho;
 
   @override
   ConsumerState<MedicineEditor> createState() => _MedicineEditorState();
@@ -46,51 +46,32 @@ class _MedicineEditorState extends ConsumerState<MedicineEditor> {
   );
   String? _timesError;
 
-  final _stock = TextEditingController();
-  late DoseUnit? _stockUnit = widget.medicine?.stockUnit;
-  late Day? _expires = widget.medicine?.expires;
-
-  /// What the stock fields showed at first. Unchanged fields are not saved,
-  /// so that doses recorded meanwhile are not lost.
-  (String, DoseUnit?)? _shownStock;
+  final Set<String> _people = {};
+  PackageChanges? _packages;
 
   @override
   void initState() {
     super.initState();
-    _loadStock();
+    _loadPackages();
   }
 
-  Future<void> _loadStock() async {
+  Future<void> _loadPackages() async {
     final id = widget.medicine?.id;
-    final left = id == null
+    final boxes = id == null
         ? null
-        : (await ref.read(repositoryProvider).left())[id];
+        : (await ref.read(repositoryProvider).boxes())[id];
     if (!mounted) return;
-    setState(() {
-      if (left != null) {
-        _stock.text = context.stockNumber(left.amount);
-        _stockUnit = left.unit;
-      }
-      _shownStock = (_stock.text, _stockUnit);
-    });
-  }
-
-  /// Adds a new package to what is left.
-  Future<void> _addPackage() async {
-    final added = await showDialog<double>(
-      context: context,
-      builder: (_) =>
-          _PackageDialog(unit: context.unitTextFor(_stockUnit ?? _unit, 5)),
+    setState(
+      () => _packages = PackageChanges([
+        for (final b in boxes ?? const [])
+          if (!b.empty) b,
+      ]),
     );
-    if (added == null || !mounted) return;
-    final now = parseStock(_stock.text) ?? 0;
-    setState(() => _stock.text = context.stockNumber(now + added));
   }
 
   @override
   void dispose() {
     _name.dispose();
-    _stock.dispose();
     _note.dispose();
     _amount.dispose();
     super.dispose();
@@ -103,29 +84,46 @@ class _MedicineEditorState extends ConsumerState<MedicineEditor> {
     if (!_form.currentState!.validate() || _timesError != null) {
       return showFirstError(_form);
     }
-    final amount = parseStock(_stock.text);
-    final stockChanged =
-        _shownStock != null && _shownStock != (_stock.text, _stockUnit);
-    final id = await ref
-        .read(repositoryProvider)
-        .saveMedicine(
-          id: widget.medicine?.id,
-          name: _name.text.trim(),
-          kind: _kind,
-          note: _note.text.trim(),
-          amount: Amount.parse(_amount.text),
-          unit: _unit,
-          onDemand: _onDemand,
-          times: _onDemand ? const [] : [for (final r in _times) r.minutes],
-          stock: stockChanged
-              ? Value(
-                  amount == null
-                      ? null
-                      : (amount: amount, unit: _stockUnit ?? _unit),
-                )
-              : const Value.absent(),
-          expires: Value(_expires),
+    final repo = ref.read(repositoryProvider);
+    final id = await repo.db.transaction(() async {
+      final id = await repo.saveMedicine(
+        id: widget.medicine?.id,
+        name: _name.text.trim(),
+        kind: _kind,
+        note: _note.text.trim(),
+        amount: Amount.parse(_amount.text),
+        unit: _unit,
+        onDemand: _onDemand,
+        times: _onDemand ? const [] : [for (final r in _times) r.minutes],
+      );
+      await _packages?.save(repo, id);
+      for (final memberId in _people) {
+        await repo.savePlan(
+          memberId: memberId,
+          medicineId: id,
+          schedule: Schedule([
+            Revision(
+              from: Day.of(repo.clock()),
+              unit: _unit,
+              onDemand: _onDemand,
+              onDemandAmount: _onDemand
+                  ? Amount.parse(_amount.text)
+                  : Amount.one,
+              slots: [
+                if (!_onDemand)
+                  for (final r in _times)
+                    DoseSlot(
+                      id: r.id,
+                      minutes: r.minutes,
+                      amount: Amount.parse(_amount.text),
+                    ),
+              ],
+            ),
+          ]),
         );
+      }
+      return id;
+    });
     if (mounted) Navigator.pop(context, id);
   }
 
@@ -133,6 +131,7 @@ class _MedicineEditorState extends ConsumerState<MedicineEditor> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final medicine = widget.medicine;
+    final members = ref.watch(membersProvider).value ?? const [];
     return Scaffold(
       appBar: AppBar(
         title: Text(medicine == null ? l10n.addMedicine : l10n.editMedicine),
@@ -211,113 +210,30 @@ class _MedicineEditorState extends ConsumerState<MedicineEditor> {
                     setState(() => _times = rowsFor(times, _times, '1', newId)),
                 onChanged: () => setState(() {}),
               ),
-            SectionTitle(l10n.stockTitle),
-            Text(l10n.stockHelp),
-            const SizedBox(height: 12),
-            Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              spacing: 12,
-              children: [
-                Expanded(
-                  flex: 2,
-                  child: TextFormField(
-                    controller: _stock,
-                    enabled: _shownStock != null,
-                    decoration: InputDecoration(
-                      labelText: l10n.stockNow,
-                      errorMaxLines: 3,
-                    ),
-                    validator: (text) =>
-                        (text ?? '').trim().isEmpty || parseStock(text!) != null
-                        ? null
-                        : l10n.amountInvalid,
-                  ),
-                ),
-                Expanded(
-                  flex: 3,
-                  child: UnitField(
-                    key: ValueKey(_stockUnit ?? _unit),
-                    unit: _stockUnit ?? _unit,
-                    onUnit: (unit) => setState(() => _stockUnit = unit),
-                  ),
-                ),
-              ],
-            ),
-            Align(
-              alignment: AlignmentDirectional.centerStart,
-              child: TextButton.icon(
-                onPressed: _shownStock == null ? null : _addPackage,
-                icon: const Icon(Icons.add),
-                label: Text(l10n.addPackage),
+            if (widget.askWho && members.isNotEmpty) ...[
+              PeopleChips(
+                members: members,
+                selected: _people,
+                onChanged: () => setState(() {}),
               ),
+              const SizedBox(height: 4),
+              Text(
+                l10n.whoTakesHelp,
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
+            SectionTitle(l10n.stockTitle),
+            PackagesEditor(
+              changes: _packages,
+              defaultUnit: _unit,
+              today: ref.watch(todayProvider),
+              onChanged: () => setState(() {}),
             ),
-            const SizedBox(height: 8),
-            DateField(
-              label: l10n.expiryDate,
-              value: _expires,
-              clearable: true,
-              onChanged: (day) => setState(() => _expires = day),
-            ),
-            const SizedBox(height: 4),
-            Text(l10n.expiryHelp, style: Theme.of(context).textTheme.bodySmall),
           ],
         ),
       ),
     );
   }
-}
-
-class _PackageDialog extends StatefulWidget {
-  const _PackageDialog({required this.unit});
-
-  final String unit;
-
-  @override
-  State<_PackageDialog> createState() => _PackageDialogState();
-}
-
-class _PackageDialogState extends State<_PackageDialog> {
-  final _form = GlobalKey<FormState>();
-  final _amount = TextEditingController();
-
-  @override
-  void dispose() {
-    _amount.dispose();
-    super.dispose();
-  }
-
-  void _done() {
-    if (!_form.currentState!.validate()) return;
-    Navigator.pop(context, Amount.parse(_amount.text).value);
-  }
-
-  @override
-  Widget build(BuildContext context) => AlertDialog(
-    title: Text(context.l10n.addPackage),
-    content: Form(
-      key: _form,
-      child: TextFormField(
-        controller: _amount,
-        autofocus: true,
-        decoration: InputDecoration(
-          labelText: context.l10n.packageAmount,
-          suffixText: widget.unit,
-          errorMaxLines: 3,
-        ),
-        validator: (text) => Amount.tryParse(text ?? '') == null
-            ? context.l10n.amountInvalid
-            : null,
-        onFieldSubmitted: (_) => _done(),
-      ),
-    ),
-    actions: [
-      TextButton(
-        onPressed: () => Navigator.pop(context),
-        child: Text(context.l10n.cancel),
-      ),
-      FilledButton(onPressed: _done, child: Text(context.l10n.add)),
-    ],
-  );
 }
 
 class OnDemandSwitch extends StatelessWidget {

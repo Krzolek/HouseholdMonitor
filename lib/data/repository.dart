@@ -10,6 +10,12 @@ import 'database.dart';
 
 typedef Clock = DateTime Function();
 
+/// What someone counted in a package. No amount: only the date is followed.
+typedef PackageCount = ({double? amount, DoseUnit unit, Day? expires});
+
+/// An absent amount means that it was not counted again.
+typedef PackageEdit = ({Value<double?> amount, DoseUnit unit, Day? expires});
+
 const _uuid = Uuid();
 
 String newId() => _uuid.v4();
@@ -87,47 +93,124 @@ class Repository {
     return [for (final row in await query.get()) row.read(name)!];
   }
 
-  // Stock
+  // Packages
 
-  JoinedSelectStatement _stockAndUse() {
-    final m = db.medicines;
+  JoinedSelectStatement _packagesAndUse() {
+    final p = db.packages;
     final l = db.doseLogs;
-    return db.select(m).join([
+    return db.select(p).join([
       leftOuterJoin(
         l,
-        l.medicineId.equalsExp(m.id) &
+        l.medicineId.equalsExp(p.medicineId) &
+            p.amount.isNotNull() &
             l.deleted.not() &
             l.status.equalsValue(DoseStatus.taken) &
-            l.moment.isBiggerOrEqual(m.stockAt),
+            l.moment.isBiggerOrEqual(p.countedAt),
       ),
-    ])..where(m.deleted.not() & m.stock.isNotNull());
+    ])..where(p.deleted.not());
   }
 
-  Map<String, Stock> _left(List<TypedResult> rows) {
-    final left = <String, Stock>{};
+  Map<String, List<Box>> _boxes(List<TypedResult> rows) {
+    final boxes = <String, Map<String, Box>>{};
+    final doses = <String, Map<String, Taken>>{};
     for (final row in rows) {
-      final m = row.readTable(db.medicines);
-      final log = row.readTableOrNull(db.doseLogs);
-      final unit = m.stockUnit ?? m.defaultUnit;
-      final used = log == null
-          ? null
-          : convertUnit(log.amount.value, log.unit, unit);
-      final before = left[m.id]?.amount ?? m.stock!;
-      left[m.id] = (amount: before - (used ?? 0), unit: unit);
+      final p = row.readTable(db.packages);
+      (boxes[p.medicineId] ??= {})[p.id] = Box(
+        id: p.id,
+        amount: p.amount,
+        unit: p.unit,
+        expires: p.expires,
+        countedAt: p.countedAt,
+      );
+      if (row.readTableOrNull(db.doseLogs) case final l?) {
+        (doses[p.medicineId] ??= {})[l.id] = (
+          moment: l.moment,
+          amount: l.amount.value,
+          unit: l.unit,
+        );
+      }
     }
-    return left.map(
-      (id, s) => MapEntry(id, (
-        // Hides rounding, such as 1 - 3 × ⅓, and never goes below nothing.
-        amount: s.amount < 1e-6 ? 0 : (s.amount * 1e6).round() / 1e6,
-        unit: s.unit,
-      )),
+    return boxes.map(
+      (id, found) =>
+          MapEntry(id, leftIn(found.values, doses[id]?.values ?? const [])),
     );
   }
 
-  /// What is left of each medicine whose stock is followed, by its id.
-  Stream<Map<String, Stock>> watchLeft() => _stockAndUse().watch().map(_left);
+  /// What is left in each package, by the medicine's id.
+  Stream<Map<String, List<Box>>> watchBoxes() =>
+      _packagesAndUse().watch().map(_boxes);
 
-  Future<Map<String, Stock>> left() async => _left(await _stockAndUse().get());
+  Future<Map<String, List<Box>>> boxes() async =>
+      _boxes(await _packagesAndUse().get());
+
+  /// Changes the packages of one medicine. A package left out stays as it is,
+  /// so doses recorded meanwhile are not lost.
+  Future<void> changePackages(
+    String medicineId, {
+    List<PackageCount> add = const [],
+    Map<String, PackageEdit> edit = const {},
+    Set<String> remove = const {},
+  }) => db.transaction(() async {
+    final left = (await boxes())[medicineId] ?? const [];
+    final replaced =
+        add.any((p) => p.amount != null) ||
+        left.any((b) => (b.amount ?? 0) > 0 && !remove.contains(b.id));
+    final gone = {
+      ...remove,
+      for (final b in left)
+        if (b.empty && replaced && !edit.containsKey(b.id)) b.id,
+    };
+    if (edit.isNotEmpty || gone.isNotEmpty) {
+      await _recount(medicineId, left, edit: edit, remove: gone);
+    }
+    for (final p in add) {
+      await _savePackage(null, medicineId, p, clock());
+    }
+  });
+
+  /// Stores what is left as the new count. Otherwise doses already taken from
+  /// one package would move to another when that one changes.
+  Future<void> _recount(
+    String medicineId,
+    List<Box> left, {
+    Map<String, PackageEdit> edit = const {},
+    Set<String> remove = const {},
+  }) async {
+    // Just after the doses that are already subtracted.
+    final at = clock().add(const Duration(milliseconds: 1));
+    for (final b in left) {
+      if (remove.contains(b.id)) {
+        await _delete(db.packages, 'id', b.id);
+        continue;
+      }
+      final e = edit[b.id];
+      await _savePackage(b.id, medicineId, (
+        amount: e != null && e.amount.present ? e.amount.value : b.amount,
+        unit: e?.unit ?? b.unit,
+        expires: e == null ? b.expires : e.expires,
+      ), at);
+    }
+  }
+
+  Future<String> _savePackage(
+    String? id,
+    String medicineId,
+    PackageCount p,
+    DateTime countedAt,
+  ) => _save(
+    db.packages,
+    id,
+    (id, at) => PackagesCompanion.insert(
+      id: id,
+      updatedAt: at,
+      updatedBy: deviceId,
+      medicineId: medicineId,
+      amount: Value(p.amount),
+      unit: p.unit,
+      expires: Value(p.expires),
+      countedAt: countedAt,
+    ),
+  );
 
   // Members
 
@@ -156,24 +239,14 @@ class Repository {
   /// Also removes everything recorded for the member.
   Future<void> deleteMember(String id) => db.transaction(() async {
     // Their doses are about to go, but what they took does not come back.
-    for (final MapEntry(key: medicineId, value: stock)
-        in (await left()).entries) {
-      final row = await medicine(medicineId);
-      if (row.stock == stock.amount) continue;
-      final now = clock();
-      final at = now.millisecondsSinceEpoch;
-      await (db.update(
-        db.medicines,
-      )..where((m) => m.id.equals(medicineId))).write(
-        MedicinesCompanion(
-          stock: Value(stock.amount),
-          stockUnit: Value(stock.unit),
-          // Just after the doses that are already subtracted.
-          stockAt: Value(now.add(const Duration(milliseconds: 1))),
-          updatedAt: Value(at > row.updatedAt ? at : row.updatedAt + 1),
-          updatedBy: Value(deviceId),
-        ),
-      );
+    final counted = {
+      for (final p in await db.select(db.packages).get()) p.id: p.amount,
+    };
+    for (final MapEntry(key: medicineId, value: left)
+        in (await boxes()).entries) {
+      if (left.any((b) => b.amount != counted[b.id])) {
+        await _recount(medicineId, left);
+      }
     }
     await _delete(db.members, 'id', id);
     for (final table in <TableInfo>[db.plans, db.doseLogs, db.measurements]) {
@@ -192,9 +265,6 @@ class Repository {
     required DoseUnit unit,
     bool onDemand = false,
     List<int> times = const [],
-    // Left out means unchanged.
-    Value<Stock?> stock = const Value.absent(),
-    Value<Day?> expires = const Value.absent(),
   }) => _save(
     db.medicines,
     id,
@@ -209,20 +279,13 @@ class Repository {
       defaultUnit: unit,
       defaultOnDemand: onDemand,
       defaultTimes: times,
-      stock: stock.present ? Value(stock.value?.amount) : const Value.absent(),
-      stockUnit: stock.present
-          ? Value(stock.value?.unit)
-          : const Value.absent(),
-      stockAt: stock.present
-          ? Value(stock.value == null ? null : clock())
-          : const Value.absent(),
-      expires: expires,
     ),
   );
 
-  /// Also removes its plans. What was already taken stays in the history.
+  /// Also removes its packages and plans. What was already taken stays in the history.
   Future<void> deleteMedicine(String id) => db.transaction(() async {
     await _delete(db.medicines, 'id', id);
+    await _delete(db.packages, 'medicine_id', id);
     await _delete(db.plans, 'medicine_id', id);
   });
 

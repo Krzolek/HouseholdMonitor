@@ -528,12 +528,11 @@
     }
   },
   "stockTitle": "Stock and expiry",
-  "stockHelp": "Optional. Recorded doses are subtracted for you. To stop following the stock, leave it empty.",
-  "stockNow": "Left now",
+  "stockHelp": "Optional. Add each box or bottle. Recorded doses are subtracted for you, first from the one that expires first.",
   "addPackage": "Add a package",
-  "packageAmount": "How much is in it",
+  "packageAmount": "How much is in it (optional)",
   "expiryDate": "Expiry date (optional)",
-  "expiryHelp": "With several packages, enter the date that comes first. If only a month is printed, choose its last day.",
+  "expiryHelp": "If only a month is printed, choose its last day.",
   "stockUncounted": "Some doses use a unit that cannot be compared with the stock, so they are not subtracted.",
   "warnDays": "Point out low stock and expiry",
   "supplyReminderTitle": "Check your medicine supplies",
@@ -547,5 +546,30 @@
         "type": "num"
       }
     }
-  }
+  },
+  "onlyExpiredLeft": "Only expired left",
+  "notCounted": "Amount not counted",
+  "editPackage": "Edit package",
+  "packageLeft": "How much is left",
+  "packageNeeds": "Enter an amount or an expiry date",
+  "ok": "OK",
+  "whoTakes": "Who takes it",
+  "whoTakesHelp": "Everyone chosen gets the usual dose from today. You can change it for each person later.",
+  "alreadyTake": "Already in their plan: {names}",
+  "@alreadyTake": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "linkPeople": "Give to people: {name}",
+  "@linkPeople": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseSomeone": "Choose at least one person"
 }

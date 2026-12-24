@@ -97,7 +97,7 @@ class _BackgroundWorkState extends ConsumerState<BackgroundWork> {
             [
               for (final i in items)
                 '${i.supply.medicine.name}: '
-                    '${i.expiry ? context.expiryText(i.supply, today) : context.lowText(i.supply)}',
+                    '${i.expires == null ? context.lowText(i.supply) : context.expiryText(i.expires!, today)}',
             ].join('\n'),
             supply: true,
           ),

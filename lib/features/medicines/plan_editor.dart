@@ -13,13 +13,17 @@ import '../shared/widgets.dart';
 import '../today/dose_sheet.dart';
 import 'bank_screen.dart';
 import 'medicine_editor.dart';
+import 'people_chips.dart';
 import 'times_editor.dart';
 
-/// Links a medicine to a person, or changes how they take it from today.
+/// Links a medicine to one or more people, or changes how one of them takes it
+/// from today.
 class PlanEditor extends ConsumerStatefulWidget {
-  const PlanEditor({super.key, required this.memberId, this.plan});
+  const PlanEditor({super.key, this.memberId, this.medicineId, this.plan});
 
-  final String memberId;
+  /// Chosen at first. Others can be added to a new plan.
+  final String? memberId;
+  final String? medicineId;
   final Plan? plan;
 
   @override
@@ -43,6 +47,7 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
   late Day? _end = widget.plan?.endDate;
   bool _submitted = false;
   bool _ready = false;
+  late final Set<String> _people = {?widget.plan?.memberId ?? widget.memberId};
 
   @override
   void didChangeDependencies() {
@@ -51,7 +56,10 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
     _ready = true;
     final plan = widget.plan;
     _start = plan?.schedule.start ?? ref.read(todayProvider);
-    if (plan == null) return;
+    if (plan == null) {
+      if (widget.medicineId case final id?) _use(id);
+      return;
+    }
     final r = plan.schedule.latest;
     final separator = context.decimalSeparator;
     _unit = r.unit;
@@ -88,7 +96,10 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
 
   Future<void> _choose() async {
     final id = await openPage<String>(context, const MedicinePicker());
-    if (id == null || !mounted) return;
+    if (id != null && mounted) await _use(id);
+  }
+
+  Future<void> _use(String id) async {
     final medicine = await ref.read(repositoryProvider).medicine(id);
     if (!mounted) return;
     setState(() {
@@ -115,6 +126,7 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
     final valid = _form.currentState!.validate();
     if (!valid ||
         _medicineId == null ||
+        _people.isEmpty ||
         _timesError != null ||
         _weekdaysMissing ||
         _endInvalid) {
@@ -153,15 +165,19 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
       maxPerDay: _onDemand ? int.tryParse(_max.text) : null,
       instructions: _instructions.text.trim(),
     );
-    await repo.savePlan(
-      id: widget.plan?.id,
-      memberId: widget.memberId,
-      medicineId: _medicineId!,
-      schedule: old == null || old.start > today
-          ? Schedule([revision])
-          : old.revise(revision),
-      endDate: _end,
-    );
+    await repo.db.transaction(() async {
+      for (final memberId in _people) {
+        await repo.savePlan(
+          id: widget.plan?.id,
+          memberId: memberId,
+          medicineId: _medicineId!,
+          schedule: old == null || old.start > today
+              ? Schedule([revision])
+              : old.revise(revision),
+          endDate: _end,
+        );
+      }
+    });
     if (mounted) Navigator.pop(context);
   }
 
@@ -184,6 +200,7 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
     final l10n = context.l10n;
     final plan = widget.plan;
     final medicine = ref.watch(medicineNamesProvider).value?[_medicineId];
+    final members = ref.watch(membersProvider).value ?? const [];
     final started =
         plan != null && plan.schedule.start <= ref.watch(todayProvider);
     return Scaffold(
@@ -227,6 +244,24 @@ class _PlanEditorState extends ConsumerState<PlanEditor> {
                 onTap: plan == null ? _choose : null,
               ),
             ),
+            if (plan == null &&
+                _medicineId != null &&
+                (members.length > 1 || widget.memberId == null))
+              PeopleChips(
+                members: members,
+                selected: _people,
+                onChanged: () => setState(() {}),
+                already: {
+                  for (final p in ref.watch(plansProvider).value ?? const [])
+                    if (p.medicineId == _medicineId &&
+                        (p.endDate == null ||
+                            p.endDate! >= ref.watch(todayProvider)))
+                      p.memberId,
+                },
+                error: _submitted && _people.isEmpty
+                    ? l10n.chooseSomeone
+                    : null,
+              ),
             if (_medicineId != null) ...[
               if (started)
                 Padding(
