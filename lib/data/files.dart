@@ -9,12 +9,12 @@ class FileDialogs {
   const FileDialogs();
 
   /// Returns false when the user cancels.
-  Future<bool> save(String name, String text) async =>
-      await FilePicker.saveFile(
-        fileName: name,
-        bytes: utf8.encode(text),
-        mimeType: 'application/json',
-      ) !=
+  Future<bool> save(String name, String text) =>
+      saveBytes(name, utf8.encode(text), 'application/json');
+
+  /// Returns false when the user cancels.
+  Future<bool> saveBytes(String name, Uint8List bytes, String type) async =>
+      await FilePicker.saveFile(fileName: name, bytes: bytes, mimeType: type) !=
       null;
 
   /// Returns null when the user cancels.

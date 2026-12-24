@@ -571,5 +571,106 @@
       }
     }
   },
-  "chooseSomeone": "Choose at least one person"
+  "chooseSomeone": "Choose at least one person",
+  "overTime": "Over time",
+  "bloodPressure": "Blood pressure",
+  "range3Months": "3 months",
+  "range1Year": "1 year",
+  "rangeAll": "All",
+  "noneInRange": "Nothing measured in this time",
+  "chartSummary": "{name}: {count} values, from {first} to {last}. All values are in the history below.",
+  "@chartSummary": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      },
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "report": "Report for a doctor",
+  "reportFor": "Medicines and measurements: {name}",
+  "@reportFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reportHelp": "A PDF with current medicines, doses and measurements. It is made on this device.",
+  "reportPrivate": "The file holds readable health data. Share it only with people you trust.",
+  "period": "Period",
+  "last30Days": "30 days",
+  "dateFrom": "From",
+  "dateTo": "To",
+  "includeMeasurements": "Include measurements",
+  "savePdf": "Save as PDF",
+  "reportBorn": "Born {date}, age {age}",
+  "@reportBorn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "age": {
+        "type": "int"
+      }
+    }
+  },
+  "reportPeriod": "Period: {from} – {to}",
+  "@reportPeriod": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "reportCreated": "Created {date}",
+  "@reportCreated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportSource": "From records kept by the household in Household Monitor. Not checked by medical staff.",
+  "currentMedicines": "Current medicines and supplements",
+  "howTaken": "How it is taken",
+  "since": "Since",
+  "regularDoses": "Regular doses in this period",
+  "planned": "Planned",
+  "notRecorded": "Not recorded",
+  "notRecordedHelp": "Not recorded means that nobody ticked the dose. It may still have been taken.",
+  "exceptions": "Skipped, changed or with a note",
+  "whenNeededDoses": "Taken when needed",
+  "dateLabel": "Date",
+  "values": "Values",
+  "instead": "{taken} instead of {planned}",
+  "@instead": {
+    "placeholders": {
+      "taken": {
+        "type": "String"
+      },
+      "planned": {
+        "type": "String"
+      }
+    }
+  },
+  "none": "None",
+  "appLock": "Lock the app",
+  "appLockHelp": "Opens only with this device’s fingerprint, face or PIN. The data itself is not encrypted.",
+  "appLockMissing": "First set up a screen lock or Windows Hello on this device",
+  "locked": "Locked",
+  "unlock": "Unlock",
+  "unlockReason": "Unlock Household Monitor",
+  "turnOnLockReason": "Confirm that you can unlock the app"
 }

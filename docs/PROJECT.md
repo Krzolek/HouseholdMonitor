@@ -41,6 +41,8 @@ of a household took, and to keep their weight and other measurements.
 ### Measurements
 - Weight and height by default. Others are ticked per member.
 - BMI and waist-to-hip ratio are calculated. Categories are shown for adults only.
+- Charts over 3 months, a year or all time.
+- A PDF report for a doctor with medicines, doses and measurements.
 
 ### Data
 - Local storage; backup to and restore from a file; view settings as a profile file.
@@ -58,7 +60,9 @@ of a household took, and to keep their weight and other measurements.
 | Sharing | One household Google account | Drive's narrow permission does not expose files shared by other accounts |
 | Sync | One file per device, merged locally | Devices never overwrite each other |
 | Encryption | Optional household passphrase for Drive | Losing it means losing the Drive copy, so it is a choice |
-| Bank | A list with optional stock and one expiry date | Several packages can be added later |
+| Bank | Optional packages, each with an amount and expiry date | Doses come from the one that expires first |
+| App lock | The device's own fingerprint or PIN | No separate PIN to forget or to store |
+| Report | PDF made on the device, saved as a file | Nothing is sent anywhere |
 | Licence | MIT | Simple, compatible with app stores |
 | Distribution | GitHub Releases | Free; Play Store remains possible |
 

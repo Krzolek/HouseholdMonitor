@@ -18,7 +18,8 @@ repository.
 | Table | Holds |
 |---|---|
 | members | Name, birth date, sex, which measurements to show |
-| medicines | The bank: name, kind, default dose and times, last stock count, expiry |
+| medicines | The bank: name, kind, default dose and times |
+| packages | One box or bottle: last count, unit, expiry date |
 | plans | A medicine linked to a member, with dated revisions of its schedule |
 | dose_logs | One taken or skipped dose, with the amount actually given |
 | measurements | One value in a canonical unit (kg, cm, °C, ...) |
@@ -26,8 +27,10 @@ repository.
 - **Plan revisions.** A plan is a list of schedules, each with a start date.
   Editing adds a revision from today, so earlier days still show the old one.
 - **Amounts** are exact fractions stored as text (`1/2`).
-- **Stock** is a count at a moment. What is left is that count minus the doses
-  taken since, so doses recorded on two devices are both subtracted after a sync.
+- **Stock** is a count of each package at a moment. `leftIn` replays the doses
+  taken since, using the package that expires first, so doses recorded on two
+  devices are both subtracted after a sync. Changing or removing a package stores
+  what is left in the others as a new count, or past doses would move to them.
 - **Days** are local calendar dates (`2026-12-23`); **moments** are UTC milliseconds.
 
 ## Changing the database

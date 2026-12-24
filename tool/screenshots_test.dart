@@ -12,6 +12,11 @@ import 'package:household_monitor/domain/body.dart';
 import 'package:household_monitor/domain/day.dart';
 import 'package:household_monitor/domain/schedule.dart';
 
+import 'package:household_monitor/features/measurements/measurement_chart.dart';
+import 'package:household_monitor/features/report/report_content.dart';
+import 'package:household_monitor/features/report/report_pdf.dart';
+import 'package:household_monitor/features/report/report_screen.dart';
+
 import '../test/features/harness.dart';
 
 Future<void> _loadFonts() async {
@@ -105,6 +110,26 @@ void main() {
         MeasurementType.hip: 98,
       }, now.subtract(const Duration(days: 3)));
 
+      for (final (days, weight, waist) in [
+        (320, 68.4, 80.0),
+        (250, 67.9, 79.0),
+        (190, 66.1, 77.5),
+        (120, 66.6, 77.0),
+        (60, 65.0, 75.5),
+      ]) {
+        await device.repo.saveMeasurements(ann.id, {
+          MeasurementType.weight: weight,
+          MeasurementType.waist: waist,
+        }, now.subtract(Duration(days: days)));
+      }
+      await device.addBox(vitamin, 60, expires: Day(2027, 5, 31));
+      await device.addBox(vitamin, 4, expires: Day(2025, 12, 31));
+      final data = await device.repo.reportData(
+        ann.id,
+        Day(2025, 1, 10),
+        device.today,
+      );
+
       await app.start(
         settings: DeviceSettings(
           language: language,
@@ -127,11 +152,44 @@ void main() {
       await back();
       await app.tapTip(pl ? 'Pomiary' : 'Measurements');
       await shot('measurements');
+      await app.scrollTo(pl ? 'W czasie' : 'Over time');
+      if (!pl) await app.tapText('BMI');
+      await Scrollable.ensureVisible(
+        tester.element(find.byType(LineChart)),
+        alignment: 0.6,
+      );
+      await tester.pumpAndSettle();
+      await shot('chart');
       await back();
       await app.tapTip(pl ? 'Więcej' : 'More');
       await app.tapText(pl ? 'Osoby' : 'People');
       await app.tapText(ann.name);
       await shot('person');
+      await app.tapTip(pl ? 'Raport dla lekarza' : 'Report for a doctor');
+      await shot('report');
+      final content = ReportContent.of(
+        tester.element(find.byType(ReportScreen)),
+        member: ann,
+        plans: data.plans,
+        logs: data.logs,
+        medicines: data.medicines,
+        measurements: data.measurements,
+        from: Day(2025, 1, 10),
+        to: device.today,
+        now: now,
+      );
+      await tester.runAsync(() async {
+        final [regular, bold] = [
+          for (final weight in ['Regular', 'Bold'])
+            ByteData.sublistView(
+              File('assets/fonts/Roboto-$weight.ttf').readAsBytesSync(),
+            ),
+        ];
+        File('build/screenshots/$language.pdf').writeAsBytesSync(
+          await reportPdf(content, regular: regular, bold: bold),
+        );
+      });
+      await back();
       await app.tapText(pl ? 'Żelazo' : 'Iron');
       await shot('plan');
       await back();
@@ -146,6 +204,11 @@ void main() {
       await app.tapText(pl ? 'Witamina D' : 'Vitamin D');
       await app.scrollTo(pl ? 'Dodaj opakowanie' : 'Add a package');
       await shot('stock');
+      await back();
+      await app.tapTip(
+        pl ? 'Przypisz osobom: Omega 3' : 'Give to people: Omega 3',
+      );
+      await shot('link');
       await back();
       await app.tapText(pl ? 'Dodaj' : 'Add');
       await app.type(pl ? 'Nazwa leku' : 'Medicine name', 'ibu');

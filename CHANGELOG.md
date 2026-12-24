@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.0
+
+- Charts of every measurement, BMI and waist-to-hip ratio over time. Touch a
+  chart to read a value. Both blood pressures share one chart.
+- A PDF report for a doctor: current medicines, doses taken and skipped, and
+  measurements for a chosen period. It is made on the device.
+- Several packages of one medicine, each with its own amount and expiry date.
+  Doses are subtracted from the one that expires first, and what expires before
+  it is used no longer counts as stock.
+- Link one medicine to several people at once, also while adding it to the bank.
+- Optional app lock with the device's own fingerprint, face or PIN.
+- Files and backups from 0.3.0 cannot be read by older versions. Update every
+  device.
+
 ## 0.2.0
 
 - Stock and expiry date for each medicine. The app subtracts recorded doses,

@@ -2,6 +2,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:household_monitor/data/settings.dart';
 import 'package:household_monitor/domain/body.dart';
+import 'package:household_monitor/domain/day.dart';
 
 import 'harness.dart';
 
@@ -37,6 +38,13 @@ void main() {
         color: 0,
         tracked: MeasurementType.values.toSet(),
       );
+      for (final days in [300, 100, 0]) {
+        await app.device.repo.saveMeasurements(ann.id, {
+          for (final t in MeasurementType.values)
+            t: (t.min + t.max) / 2 + days / 50,
+        }, app.device.now.subtract(Duration(days: days)));
+      }
+      await app.device.addBox(plan, 1000, expires: Day(2025, 1, 31));
       await app.start(
         settings: DeviceSettings(language: language),
         size: size,
@@ -51,6 +59,9 @@ void main() {
       await tester.tapAt(const Offset(5, 5));
       await tester.pumpAndSettle();
       await app.tapTip(pl ? 'Pomiary' : 'Measurements');
+      await app.scrollTo(pl ? 'Ciśnienie krwi' : 'Blood pressure');
+      await app.tapText(pl ? 'Ciśnienie krwi' : 'Blood pressure');
+      await app.scrollTo(pl ? 'Historia' : 'History');
       await back();
       for (final page
           in pl
@@ -61,6 +72,8 @@ void main() {
         if (page == 'Osoby' || page == 'People') {
           await app.tapText(ann.name);
           await app.tapText('Syrop');
+          await back();
+          await app.tapTip(pl ? 'Raport dla lekarza' : 'Report for a doctor');
           await back();
           await back();
         }

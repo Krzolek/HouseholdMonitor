@@ -79,10 +79,8 @@ Reading? latestReading(
   return latest;
 }
 
-/// BMI for the newest weight, using the height known at that time.
-Bmi? bodyMassIndex(Iterable<Reading> readings, {Day? birth}) {
-  final weight = latestReading(readings, MeasurementType.weight);
-  if (weight == null) return null;
+/// BMI for one weight, using the height known at that time.
+Bmi? _bmiAt(Reading weight, Iterable<Reading> readings, Day? birth) {
   final adult = birth != null && ageOn(Day.of(weight.at), birth) >= 18;
   // The end of the day, so a height entered just after the weight counts.
   final height =
@@ -107,6 +105,78 @@ Bmi? bodyMassIndex(Iterable<Reading> readings, {Day? birth}) {
         ? BmiCategory.overweight
         : BmiCategory.obese,
   );
+}
+
+/// BMI for the newest weight.
+Bmi? bodyMassIndex(Iterable<Reading> readings, {Day? birth}) {
+  final weight = latestReading(readings, MeasurementType.weight);
+  return weight == null ? null : _bmiAt(weight, readings, birth);
+}
+
+/// A value at a moment, for charts.
+typedef Point = ({DateTime at, double value});
+
+/// Readings of one type, oldest first.
+List<Point> history(Iterable<Reading> readings, MeasurementType type) => [
+  for (final r in readings)
+    if (r.type == type) (at: r.at, value: r.value),
+]..sort((a, b) => a.at.compareTo(b.at));
+
+List<Point> bmiHistory(Iterable<Reading> readings, {Day? birth}) {
+  final heights = [
+    for (final r in readings)
+      if (r.type == MeasurementType.height) r,
+  ];
+  return [
+    for (final w in history(readings, MeasurementType.weight))
+      if (_bmiAt(Reading(MeasurementType.weight, w.value, w.at), heights, birth)
+          case final bmi?)
+        (at: w.at, value: bmi.value),
+  ];
+}
+
+/// The ratio each time waist or hip was measured, with the other as last known.
+List<Point> waistToHipHistory(Iterable<Reading> readings) {
+  final relevant = [
+    for (final r in readings)
+      if (r.type == MeasurementType.waist || r.type == MeasurementType.hip) r,
+  ]..sort((a, b) => a.at.compareTo(b.at));
+  final found = <DateTime, double>{};
+  double? waist;
+  double? hip;
+  for (final r in relevant) {
+    r.type == MeasurementType.waist ? waist = r.value : hip = r.value;
+    if (waist != null && hip != null) found[r.at] = waist / hip;
+  }
+  return [
+    for (final MapEntry(key: at, :value) in found.entries)
+      (at: at, value: value),
+  ];
+}
+
+/// Round axis steps that cover [low] to [high], at most [most] + 1 of them.
+List<double> axisTicks(double low, double high, {int most = 5}) {
+  final span = high - low;
+  if (span <= 0) {
+    final room = low == 0 ? 1 : low.abs() * 0.05;
+    return axisTicks(low - room, high + room, most: most);
+  }
+  var step = 1.0;
+  while (step * most < span) {
+    step *= 10;
+  }
+  while (step / 10 * most >= span) {
+    step /= 10;
+  }
+  for (final part in [5, 2]) {
+    if (step / part * most >= span) {
+      step /= part;
+      break;
+    }
+  }
+  return [
+    for (var i = (low / step).floor(); i <= (high / step).ceil(); i++) i * step,
+  ];
 }
 
 /// Waist-to-hip ratio with the WHO thresholds of 0.85 for women and 0.90 for men.

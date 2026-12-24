@@ -84,6 +84,37 @@ class Repository {
             ]))
           .watch();
 
+  /// Everything a report about one person needs.
+  Future<
+    ({
+      List<Plan> plans,
+      List<DoseLog> logs,
+      Map<String, Medicine> medicines,
+      List<Measurement> measurements,
+    })
+  >
+  reportData(String memberId, Day from, Day to) => db.transaction(
+    () async => (
+      plans: await (db.select(
+        db.plans,
+      )..where((p) => p.deleted.not() & p.memberId.equals(memberId))).get(),
+      logs:
+          await (db.select(db.doseLogs)..where(
+                (l) =>
+                    l.deleted.not() &
+                    l.memberId.equals(memberId) &
+                    // Dates as text sort like dates.
+                    l.day.isBetweenValues('$from', '$to'),
+              ))
+              .get(),
+      // Also deleted ones, whose doses stay in the history.
+      medicines: {for (final m in await db.select(db.medicines).get()) m.id: m},
+      measurements: await (db.select(
+        db.measurements,
+      )..where((m) => m.deleted.not() & m.memberId.equals(memberId))).get(),
+    ),
+  );
+
   /// Names entered as the giver of a dose, without repeats.
   Future<List<String>> giverNames() async {
     final name = db.doseLogs.givenBy;

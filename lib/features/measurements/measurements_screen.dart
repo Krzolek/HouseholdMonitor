@@ -9,6 +9,7 @@ import '../members/member_editor.dart';
 import '../shared/format.dart';
 import '../shared/widgets.dart';
 import '../today/today_screen.dart';
+import 'measurement_chart.dart';
 
 class MeasurementsScreen extends ConsumerWidget {
   const MeasurementsScreen({super.key});
@@ -86,6 +87,7 @@ class _MemberMeasurements extends ConsumerWidget {
         _Summary(member, readings),
         SectionTitle(l10n.enterMeasurements),
         _EntryForm(member: member, readings: readings),
+        MeasurementChart(member: member, readings: readings),
         SectionTitle(l10n.history),
         if (shown.isEmpty) Text(l10n.noMeasurements),
         for (final m in shown)

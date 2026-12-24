@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../providers.dart';
 import '../medicines/plan_editor.dart';
+import '../report/report_screen.dart';
 import '../shared/format.dart';
 import '../shared/widgets.dart';
 import 'member_editor.dart';
@@ -70,6 +71,11 @@ class MemberScreen extends ConsumerWidget {
       appBar: AppBar(
         title: Text(member.name),
         actions: [
+          IconButton(
+            tooltip: l10n.report,
+            icon: const Icon(Icons.picture_as_pdf_outlined),
+            onPressed: () => openPage(context, ReportScreen(member)),
+          ),
           IconButton(
             tooltip: l10n.editPerson,
             icon: const Icon(Icons.edit_outlined),

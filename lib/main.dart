@@ -15,6 +15,9 @@ Future<void> main() async {
     yield LicenseEntryWithLineBreaks([
       'Household Monitor',
     ], await rootBundle.loadString('LICENSE'));
+    yield LicenseEntryWithLineBreaks([
+      'Roboto',
+    ], await rootBundle.loadString('assets/fonts/LICENSE.txt'));
   });
   final store = await SettingsStore.open();
   final repository = Repository(
