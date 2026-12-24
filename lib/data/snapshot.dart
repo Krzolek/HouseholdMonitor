@@ -104,6 +104,12 @@ class SnapshotCodec {
         throw const SnapshotException(SnapshotProblem.newerVersion);
       }
       final tables = json['tables'] as Map<String, dynamic>;
+      if (json['version'] == 2) {
+        tables['packages'] = [
+          for (final m in tables['medicines'] as List? ?? const [])
+            if (m['stock'] != null || m['expires'] != null) _firstPackage(m),
+        ];
+      }
       final result = <String, List<Map<String, dynamic>>>{};
       for (final table in db.allTables) {
         final rows = [
@@ -123,6 +129,17 @@ class SnapshotCodec {
       throw const SnapshotException(SnapshotProblem.notASnapshot);
     }
   }
+
+  /// Version 2 kept one count and date in the medicine itself. Gives the same
+  /// row as the database upgrade does.
+  Map<String, dynamic> _firstPackage(Map m) => {
+    for (final same in ['id', 'updated_at', 'updated_by', 'deleted', 'expires'])
+      same: m[same],
+    'medicine_id': m['id'],
+    'amount': m['stock'],
+    'unit': m['stock_unit'] ?? m['default_unit'],
+    'counted_at': m['stock_at'] ?? m['updated_at'],
+  };
 
   Future<void> _write(
     TableInfo<Table, dynamic> table,

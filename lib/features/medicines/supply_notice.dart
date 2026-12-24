@@ -18,8 +18,9 @@ class SupplyNotice extends ConsumerWidget {
     final lines = [
       for (final s in ref.watch(suppliesProvider))
         if ([
-              if (s.lowOn(today, warnDays)) ?context.lowText(s),
-              if (s.expiresSoon(today, warnDays)) ?context.expiryText(s, today),
+              if (s.low(warnDays)) ?context.lowText(s),
+              for (final date in s.expiryDates)
+                if (s.isSoon(date, warnDays)) context.expiryText(date, today),
             ]
             case final texts when texts.isNotEmpty)
           (s.medicine, texts.join(' · ')),

@@ -28,11 +28,24 @@ void main() {
     ),
   ]);
 
+  Box box(
+    double? amount, {
+    String id = 'a',
+    DoseUnit unit = DoseUnit.tablet,
+    Day? expires,
+  }) => Box(
+    id: id,
+    amount: amount,
+    unit: unit,
+    expires: expires,
+    countedAt: today.at(0),
+  );
+
   Forecast forecast(
     double left,
     List<Use> uses, [
     DoseUnit unit = DoseUnit.tablet,
-  ]) => Forecast.of((amount: left, unit: unit), uses, today);
+  ]) => Forecast.of([box(left, unit: unit)], uses, today);
 
   test('units convert only within volumes or masses', () {
     expect(convertUnit(2, DoseUnit.teaspoon, DoseUnit.ml), 10);
@@ -85,5 +98,63 @@ void main() {
     expect(forecast(6, [use]).fewLeft, isFalse);
     expect(forecast(5, [use]).fewLeft, isTrue);
     expect(forecast(0, const []).fewLeft, isFalse);
+  });
+
+  test('what expires before it is used does not count', () {
+    final boxes = [
+      box(10, expires: today.addDays(2)),
+      box(5, id: 'b', expires: today.addDays(90)),
+    ];
+    // Three days from the first box, then five from the second.
+    expect(Forecast.of(boxes, [Use(plan())], today).runsOut, today.addDays(8));
+    final expired = [box(10, expires: today.addDays(-1))];
+    expect(Forecast.of(expired, [Use(plan())], today).runsOut, today);
+  });
+
+  group('taking from boxes', () {
+    Taken dose(double amount, {int day = 0, DoseUnit unit = DoseUnit.tablet}) =>
+        (moment: today.addDays(day).at(480), amount: amount, unit: unit);
+    List<double?> left(List<Box> boxes, List<Taken> doses) => [
+      for (final b in leftIn(boxes, doses)) b.amount,
+    ];
+
+    test('one dose can finish a box and start the next', () {
+      expect(
+        left([box(5, id: 'b'), box(1, expires: today.addDays(9))], [dose(2)]),
+        [0, 4],
+      );
+    });
+
+    test('an expired box is used only when there is no other', () {
+      final boxes = [box(5, expires: today), box(2, id: 'b')];
+      expect(left(boxes, [dose(1), dose(1, day: 1)]), [4, 1]);
+      expect(left(boxes, [dose(3, day: 1)]), [4, 0]);
+    });
+
+    test('boxes without a count, or added later, are left alone', () {
+      final late = Box(
+        id: 'z',
+        amount: 9,
+        unit: DoseUnit.tablet,
+        countedAt: today.addDays(1).at(0),
+      );
+      final dated = box(null, id: 'c', expires: today.addDays(1));
+      expect(left([dated, late, box(3)], [dose(1)]), [null, 2, 9]);
+      expect(totalOf([dated]), isNull);
+    });
+
+    test('thirds add up and units convert', () {
+      expect(left([box(1)], [for (var i = 0; i < 3; i++) dose(1 / 3)]), [0]);
+      expect(
+        left(
+          [
+            box(4, unit: DoseUnit.ml, expires: today.addDays(5)),
+            box(100, id: 'b', unit: DoseUnit.ml),
+          ],
+          [dose(1, unit: DoseUnit.teaspoon)],
+        ),
+        [0, 99],
+      );
+    });
   });
 }

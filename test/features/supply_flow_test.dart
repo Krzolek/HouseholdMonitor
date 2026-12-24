@@ -16,10 +16,14 @@ void main() {
     await app.type('Medicine name', 'magnes');
     await app.tapText('Magnesium');
     await app.scrollTo('Add a package');
-    await app.type('Left now', '10');
     await app.tapText('Add a package');
-    await app.type('How much is in it', '30');
     await app.tapText('Add');
+    expect(find.text('Enter an amount or an expiry date'), findsOneWidget);
+    for (final amount in ['10', '30']) {
+      if (amount == '30') await app.tapText('Add a package');
+      await app.type('How much is in it (optional)', amount);
+      await app.tapText('Add');
+    }
     await app.tapText('Save');
     expect(find.textContaining('In stock: 40 tablets'), findsOneWidget);
     final saved =
@@ -42,13 +46,38 @@ void main() {
     await app.tapText('Runs out on Jan 24, 2026');
     await app.scrollTo('Add a package');
     await app.tapText('Add a package');
-    await app.type('How much is in it', '60');
+    await app.type('How much is in it (optional)', '60');
     app.device.now = app.device.now.add(const Duration(minutes: 1));
     await app.tapText('Add');
     await app.tapText('Save');
     expect(find.textContaining('Runs out'), findsNothing);
-    final left = await app.device.repo.left();
-    expect(left[plan.medicineId]?.amount, 73);
+    final boxes = (await app.device.repo.boxes())[plan.medicineId]!;
+    expect([for (final b in boxes) b.amount], [13, 60]);
+  });
+
+  testWidgets('an expired package is pointed out and thrown away', (
+    tester,
+  ) async {
+    final app = AppHarness(tester);
+    final plan = await app.device.plan(
+      await app.device.member('Ann'),
+      'Iron',
+      onDemand: true,
+    );
+    await app.device.addBox(plan, 40, expires: Day(2027, 5, 31));
+    await app.device.addBox(plan, 6, expires: Day(2025, 12, 31));
+    await app.start();
+    await app.tapText('Expired on Dec 31, 2025');
+    await app.scrollTo('Add a package');
+    await app.tapText('40 tablets');
+    await app.type('How much is left', '39');
+    await app.tapText('OK');
+    expect(find.text('6 tablets'), findsOneWidget);
+    await app.tap(find.byTooltip('Delete').first);
+    await app.tapText('Save');
+    expect(find.textContaining('Expired'), findsNothing);
+    final boxes = (await app.device.repo.boxes())[plan.medicineId]!;
+    expect([for (final b in boxes) b.amount], [39]);
   });
 
   testWidgets('the name of a person opens their medicines', (tester) async {
@@ -101,9 +130,7 @@ void main() {
     await app.start();
     await app.tapTip('Medicine bank');
     await app.tapText('Add');
-    await app.scrollTo('Expiry date (optional)');
-    await app.tapText('Expiry date (optional)');
-    await app.tapText('Cancel');
+    await app.scrollTo('Add a package');
     expect(find.text('Required').hitTestable(), findsNothing);
     await app.tapText('Save');
     expect(find.text('Required').hitTestable(), findsOneWidget);

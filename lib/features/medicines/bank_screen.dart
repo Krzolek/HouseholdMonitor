@@ -7,6 +7,7 @@ import '../../providers.dart';
 import '../shared/format.dart';
 import '../shared/widgets.dart';
 import 'medicine_editor.dart';
+import 'plan_editor.dart';
 import 'supply.dart';
 
 /// The shared list of medicines and supplements.
@@ -22,7 +23,7 @@ class BankScreen extends ConsumerWidget {
     final error = TextStyle(color: Theme.of(context).colorScheme.error);
     final plans = ref.watch(plansProvider).value ?? const [];
     final members = ref.watch(membersProvider).value ?? const [];
-    void add() => openPage(context, const MedicineEditor());
+    void add() => openPage(context, const MedicineEditor(askWho: true));
     return Scaffold(
       appBar: AppBar(title: Text(l10n.medicineBank)),
       floatingActionButton: supplies.isEmpty
@@ -59,20 +60,28 @@ class BankScreen extends ConsumerWidget {
                       if (context.lowText(s) case final text?)
                         TextSpan(
                           text: ' · $text',
-                          style: s.lowOn(today, warnDays) ? error : null,
+                          style: s.low(warnDays) ? error : null,
                         ),
                     ],
                     if (s.forecast.uncounted)
                       TextSpan(text: '\n${l10n.stockUncounted}', style: error),
-                    if (context.expiryText(s, today) case final text?)
+                    for (final date in s.expiryDates)
                       TextSpan(
-                        text: '\n$text',
-                        style: s.expiresSoon(today, warnDays) ? error : null,
+                        text: '\n${context.expiryText(date, today)}',
+                        style: s.isSoon(date, warnDays) ? error : null,
                       ),
                   ],
                 ),
               ),
               onTap: () => openPage(context, MedicineEditor(medicine: m)),
+              trailing: members.isEmpty
+                  ? null
+                  : IconButton(
+                      tooltip: l10n.linkPeople(m.name),
+                      icon: const Icon(Icons.person_add_alt),
+                      onPressed: () =>
+                          openPage(context, PlanEditor(medicineId: m.id)),
+                    ),
             ),
         ],
       ),
