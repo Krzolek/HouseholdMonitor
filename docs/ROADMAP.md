@@ -12,11 +12,11 @@ languages, and CI is green, including the Android and Windows builds.
 | M4 | Portability | Backup, restore, view profiles, folder sync; **MVP release** | Done |
 | M5 | Reminders | Android notifications, nothing revealed on the lock screen | Done |
 | M5.1 | First feedback | Stock, expiry, name hints, shortcuts, choice of giver | Done |
-| M6 | Google Drive | Sign-in, sync, optional passphrase encryption | Planned |
-| M7 | Polish | Charts, doctor report (PDF/CSV), app lock, iOS build | Planned |
+| M6 | Google Drive | Sign-in, sync, optional passphrase encryption | Postponed |
+| M7 | Insight and polish | Charts, doctor report (PDF), app lock, several packages, linking several people | Done |
+| M8 | iOS | iPhone build, once someone in the household needs it | Planned |
 
 ## Later ideas
 
-Linking one medicine to several people at once, several packages with their own
-expiry dates, Android widget, allergies per member, WebDAV,
+Android widget, allergies per member, WebDAV,
 percentiles for children, more languages.

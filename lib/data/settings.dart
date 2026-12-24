@@ -20,6 +20,7 @@ class DeviceSettings {
     this.syncFolder,
     this.reminders = false,
     this.warnDays = 14,
+    this.appLock = false,
   });
 
   factory DeviceSettings.fromJson(Map<String, dynamic> json) => DeviceSettings(
@@ -33,6 +34,7 @@ class DeviceSettings {
     syncFolder: json['syncFolder'] as String?,
     reminders: json['reminders'] as bool? ?? false,
     warnDays: json['warnDays'] as int? ?? 14,
+    appLock: json['appLock'] as bool? ?? false,
   );
 
   /// Null follows the device.
@@ -48,6 +50,9 @@ class DeviceSettings {
   /// How early to point out medicines that run out or expire.
   final int warnDays;
 
+  /// Ask for the device's fingerprint or PIN before showing anything.
+  final bool appLock;
+
   DeviceSettings copyWith({
     String? Function()? language,
     AppTheme? theme,
@@ -58,6 +63,7 @@ class DeviceSettings {
     String? Function()? syncFolder,
     bool? reminders,
     int? warnDays,
+    bool? appLock,
   }) => DeviceSettings(
     language: language == null ? this.language : language(),
     theme: theme ?? this.theme,
@@ -68,6 +74,7 @@ class DeviceSettings {
     syncFolder: syncFolder == null ? this.syncFolder : syncFolder(),
     reminders: reminders ?? this.reminders,
     warnDays: warnDays ?? this.warnDays,
+    appLock: appLock ?? this.appLock,
   );
 
   Map<String, dynamic> _viewJson() => {
@@ -84,6 +91,7 @@ class DeviceSettings {
     'syncFolder': syncFolder,
     'reminders': reminders,
     'warnDays': warnDays,
+    'appLock': appLock,
   };
 
   static const _profileFormat = 'household-monitor-view';
@@ -98,7 +106,12 @@ class DeviceSettings {
       'format': _profileFormat,
       'view': final Map<String, dynamic> view,
     }) {
-      return DeviceSettings.fromJson({...toJson(), ...view});
+      // A file must not be able to turn off the lock.
+      return DeviceSettings.fromJson({
+        ...toJson(),
+        ...view,
+        'appLock': appLock,
+      });
     }
     throw const FormatException('Not a view profile');
   }

@@ -4,6 +4,7 @@ import 'package:package_info_plus/package_info_plus.dart';
 
 import '../../data/settings.dart';
 import '../../providers.dart';
+import '../lock/app_lock.dart';
 import '../shared/format.dart';
 import '../shared/giver_field.dart';
 import '../shared/widgets.dart';
@@ -83,6 +84,8 @@ class SettingsScreen extends ConsumerWidget {
             ],
             onChanged: (days) => change((s) => s.copyWith(warnDays: days)),
           ),
+          const SizedBox(height: 8),
+          const AppLockSwitch(),
           const ReminderSection(),
           const DataSection(),
           SectionTitle(l10n.about),

@@ -40,3 +40,5 @@ Medicine name hints come from
 [Rejestr Produktów Leczniczych](https://dane.gov.pl/pl/dataset/397) by Centrum
 e-Zdrowia, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), reduced to
 names of products sold in pharmacies.
+
+The PDF report uses [Roboto](https://github.com/googlefonts/roboto-2), Apache License 2.0.

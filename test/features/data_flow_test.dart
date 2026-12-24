@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:household_monitor/data/files.dart';
@@ -16,6 +18,13 @@ class FakeFiles implements FileDialogs {
   Future<String?> folder() async => null;
   @override
   Future<String?> open() async => toOpen;
+  Uint8List? savedBytes;
+  @override
+  Future<bool> saveBytes(String name, Uint8List bytes, String type) async {
+    savedBytes = bytes;
+    return true;
+  }
+
   @override
   Future<bool> save(String name, String text) async {
     saved = text;

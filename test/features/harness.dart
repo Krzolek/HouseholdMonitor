@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:household_monitor/app.dart';
 import 'package:household_monitor/data/settings.dart';
+import 'package:household_monitor/features/lock/device_lock.dart';
 import 'package:household_monitor/features/reminders/notifier.dart';
 import 'package:household_monitor/providers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -29,6 +30,24 @@ class NoNotifications implements Notifications {
   }) async {}
 }
 
+class FakeLock implements DeviceLock {
+  bool exists = true;
+  bool opens = true;
+  int asked = 0;
+  bool? hidden;
+
+  @override
+  Future<bool> get available async => exists;
+  @override
+  Future<bool> unlock({required String reason, required String cancel}) async {
+    asked++;
+    return opens;
+  }
+
+  @override
+  Future<void> hideInRecents(bool hide) async => hidden = hide;
+}
+
 /// Runs the whole app on a phone-sized screen with an in-memory database.
 class AppHarness {
   AppHarness(
@@ -42,6 +61,7 @@ class AppHarness {
   final WidgetTester tester;
   final List<Override> overrides;
   final Notifications notifications;
+  final lock = FakeLock();
   final device = TestDevice('phone');
 
   Future<void> start({
@@ -68,6 +88,7 @@ class AppHarness {
           settingsStoreProvider.overrideWithValue(store),
           repositoryProvider.overrideWithValue(device.repo),
           notificationsProvider.overrideWithValue(notifications),
+          deviceLockProvider.overrideWithValue(lock),
           ...overrides,
         ],
         child: const RepaintBoundary(key: screen, child: HouseholdApp()),
